@@ -60,7 +60,9 @@ function makeLicense(
     id: 'lic-1',
     key: 'ABCD-EFGH-IJKL-MNOP',
     status: 'active' as CanonicalLicenseStatus,
-    expiry: '2027-01-01T00:00:00Z',
+    // Relative, never a literal date: a fixed '2027-01-01' crossed into the 30-day
+    // expiry-warning window on 2026-12-02 and four unrelated tests went red.
+    expiry: new Date(Date.now() + 365 * 24 * 60 * 60 * 1000).toISOString(),
     maxMachines: 5,
     activationCount: 0,
     machines: [],
