@@ -1050,7 +1050,6 @@ export function CheckoutClient({
           </li>
         </ul>
         <p className="mt-3 text-xs text-muted-foreground">
-          {t('summary.refundPromise')}{' '}
           <Link href="/refunds" className="underline underline-offset-4">
             {t('summary.refundLink')}
           </Link>

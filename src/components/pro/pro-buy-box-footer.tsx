@@ -3,7 +3,6 @@ import {
   CreditCard,
   Download,
   MonitorPlay,
-  ShieldCheck,
 } from 'lucide-react'
 import { Link } from '@/i18n/navigation'
 import { TextLink } from '@/components/ui/text-link'
@@ -41,14 +40,10 @@ export function ProBuyBoxFooter({ t }: { t: TranslateFn }) {
             <Bitcoin className="h-4 w-4" aria-hidden />
           </span>
         </p>
-        <p className="flex items-center gap-2 text-xs">
-          <ShieldCheck className="h-4 w-4 shrink-0" aria-hidden />
-          <span>
-            {t('checkout.summary.refundPromise')}{' '}
-            <TextLink asChild>
-              <Link href="/refunds">{t('checkout.summary.refundLink')}</Link>
-            </TextLink>
-          </span>
+        <p className="text-xs">
+          <TextLink asChild>
+            <Link href="/refunds">{t('checkout.summary.refundLink')}</Link>
+          </TextLink>
         </p>
       </div>
       <p className="mt-4 text-center text-xs text-muted-foreground">
