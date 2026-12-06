@@ -987,7 +987,7 @@ describe('CheckoutClient', () => {
     expect(container.querySelector('.text-destructive')).toBeNull()
   })
 
-  it('states what the yearly plan buys and the refund promise in the summary', () => {
+  it('states what the yearly plan buys in the summary, with the refund policy link and no refund promise', () => {
     mockFetch.mockReturnValue(new Promise(() => {}))
     renderSignedIn()
 
@@ -1000,8 +1000,8 @@ describe('CheckoutClient', () => {
       within(summary).getByText('Use on 2 sites — one live, one development')
     ).toBeInTheDocument()
     expect(
-      within(summary).getByText(/we will fix it or refund you\./)
-    ).toBeInTheDocument()
+      within(summary).queryByText(/we will fix it or refund you\./)
+    ).not.toBeInTheDocument()
     expect(
       within(summary).getByRole('link', { name: 'Refund policy' })
     ).toHaveAttribute('href', '/refunds')

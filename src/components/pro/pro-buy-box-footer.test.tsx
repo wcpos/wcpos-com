@@ -46,11 +46,11 @@ describe('ProBuyBoxFooter', () => {
     ).toBeTruthy()
   })
 
-  it('states the refund promise and links to the refund policy', () => {
+  it('links to the refund policy without a refund promise beside the buy button', () => {
     render(<ProBuyBoxFooter t={t} />)
     expect(
-      screen.getByText(/we will fix it or refund you\./)
-    ).toBeInTheDocument()
+      screen.queryByText(/we will fix it or refund you\./)
+    ).not.toBeInTheDocument()
     expect(
       screen.getByRole('link', { name: 'Refund policy' })
     ).toHaveAttribute('href', '/refunds')
