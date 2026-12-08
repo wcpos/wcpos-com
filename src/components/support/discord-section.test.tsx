@@ -81,6 +81,13 @@ describe('DiscordSection', () => {
     expect(email.closest('p')?.textContent).toBe('Prefer email? Write to support@wcpos.com.')
   })
 
+  it('says what to send with a problem report, linking the docs', () => {
+    renderWithIntl(<DiscordSection />)
+    const guide = screen.getByRole('link', { name: 'See what to send' })
+    expect(guide).toHaveAttribute('href', 'https://docs.wcpos.com/troubleshooting/contact-support#what-to-send')
+    expect(guide.closest('p')?.textContent).toContain('any error code and your debug info')
+  })
+
   it('puts the link before the widget box', () => {
     renderWithIntl(<DiscordSection />)
     const link = screen.getByRole('link', { name: 'Open Discord' })
@@ -96,6 +103,8 @@ describe('DiscordSection', () => {
     )
     const link = screen.getByRole('link', { name: all.support.discord.open })
     expect(link.textContent).not.toContain('support.discord')
+    expect(document.body.textContent).not.toContain('support.discord.whatToSend')
+    expect(screen.getAllByRole('link').some((a) => a.getAttribute('href')?.endsWith('#what-to-send'))).toBe(true)
     expect(screen.getByRole('link', { name: 'support@wcpos.com' })).toHaveAttribute('href', 'mailto:support@wcpos.com')
   })
 })

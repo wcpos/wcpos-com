@@ -1919,6 +1919,7 @@
       "subtitle": "加入店主和团队所在的实时 Discord 社区。",
       "open": "打开 Discord",
       "emailLine": "更喜欢用电子邮件？请发送电子邮件至 <email>support@wcpos.com</email>。",
+      "whatToSend": "要报告问题？请说明您做了什么、发生了什么，并附上错误代码和调试信息。<guide>查看需要发送的内容</guide>。",
       "embedTitle": "Discord 聊天"
     },
     "guides": {
