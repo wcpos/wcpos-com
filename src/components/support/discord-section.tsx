@@ -46,6 +46,11 @@ export function DiscordSection() {
             email: (chunks) => <TextLink href="mailto:support@wcpos.com">{chunks}</TextLink>,
           })}
         </p>
+        <p className="mt-3 text-sm text-muted-foreground">
+          {t.rich('whatToSend', {
+            guide: (chunks) => <TextLink href="https://docs.wcpos.com/troubleshooting/contact-support#what-to-send">{chunks}</TextLink>,
+          })}
+        </p>
       </div>
       <div ref={boxRef} role="region" aria-labelledby="discord-chat-title" className="mx-auto h-[600px] max-w-3xl overflow-hidden rounded-md border">
         {inView ? <DiscordWidget /> : <Skeleton className="h-full w-full" />}

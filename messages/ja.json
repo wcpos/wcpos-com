@@ -1919,6 +1919,7 @@
       "subtitle": "店舗オーナーとチームが参加するライブDiscordコミュニティに参加してください。",
       "open": "Discordを開く",
       "emailLine": "メールをご希望ですか？<email>support@wcpos.com</email> までメールでご連絡ください。",
+      "whatToSend": "問題を報告しますか？行った操作と起きたことを書き、エラーコードとデバッグ情報を添えてください。<guide>送る内容を確認する</guide>。",
       "embedTitle": "Discordチャット"
     },
     "guides": {

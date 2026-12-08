@@ -1919,6 +1919,7 @@
       "subtitle": "Tritt Ladenbesitzern und dem Team in unserer Live-Discord-Community bei.",
       "open": "Discord öffnen",
       "emailLine": "Lieber per E-Mail? Schreib uns an <email>support@wcpos.com</email>.",
+      "whatToSend": "Du meldest ein Problem? Schreib, was du getan hast und was passiert ist, und füge den Fehlercode und deine Debug-Informationen hinzu. <guide>Was du mitschicken solltest</guide>.",
       "embedTitle": "Discord-Chat"
     },
     "guides": {

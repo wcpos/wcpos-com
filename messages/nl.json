@@ -1919,6 +1919,7 @@
       "subtitle": "Sluit je aan bij winkeleigenaren en het team in onze live Discord-community.",
       "open": "Discord openen",
       "emailLine": "Liever e-mail? Mail ons via <email>support@wcpos.com</email>.",
+      "whatToSend": "Meld je een probleem? Vertel wat je deed en wat er gebeurde, en voeg de foutcode en je debug-informatie toe. <guide>Bekijk wat je moet meesturen</guide>.",
       "embedTitle": "Discord-chat"
     },
     "guides": {

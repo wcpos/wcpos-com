@@ -1919,6 +1919,7 @@
       "subtitle": "매장 운영자와 팀이 함께하는 실시간 Discord 커뮤니티에 참여하세요.",
       "open": "Discord 열기",
       "emailLine": "이메일이 더 편하신가요? <email>support@wcpos.com</email>으로 이메일을 보내 주세요.",
+      "whatToSend": "문제를 신고하시나요? 무엇을 했고 어떤 일이 일어났는지 적고, 오류 코드와 디버그 정보를 함께 보내 주세요. <guide>보낼 내용 확인하기</guide>.",
       "embedTitle": "Discord 채팅"
     },
     "guides": {
