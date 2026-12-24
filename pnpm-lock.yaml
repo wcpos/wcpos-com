@@ -37,8 +37,8 @@ importers:
         specifier: ^22.0.1
         version: 22.0.1
       '@paypal/react-paypal-js':
-        specifier: ^10.6.2
-        version: 10.6.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^11.0.0
+        version: 11.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@pdf-lib/fontkit':
         specifier: 1.1.1
         version: 1.1.1
@@ -1219,11 +1219,11 @@ packages:
     resolution: {integrity: sha512-7FNeNl8NCE7aINx7WXiKQrPYZWC/hvrTsmk6zmxbI7LTXE7hVek/n8AfVgpe2y82zl3w0HvCHN0bVKMBoJcC0w==}
     engines: {node: '>= 10.0.0'}
 
-  '@paypal/paypal-js@11.3.1':
-    resolution: {integrity: sha512-rIOu9x2L5Fqxj1bbnxoNLcnfN4e4P9fB+sc0Cltt0c7Jzgfse3pT7ShU81HAgy2N4KimOMkSon8IvXO7rQBqMA==}
+  '@paypal/paypal-js@12.0.0':
+    resolution: {integrity: sha512-H3KhjayvAVF0rjPZ6eTO6ioYhdMUl1M31HC56JVXLWLPc00dBtV4GRRru8cFngXhxSzmhsoSs4u1K9P0EMkltg==}
 
-  '@paypal/react-paypal-js@10.6.2':
-    resolution: {integrity: sha512-xScRFICdDrK2ZPudlKaLailfnKGUUCeo+SsQzAuwEzQWlPQjDqASJUX1n4SoOVfdX3qkJc/fy20kQz0Cn41lXg==}
+  '@paypal/react-paypal-js@11.0.0':
+    resolution: {integrity: sha512-8tNOvVQXO7IURvaevie6nSnvJekJV2TV5Xfi6aY6v/tkIzg18NLS5CoZhtJ6NexsL0zASNTAFZz3jaXKm21Qfg==}
     peerDependencies:
       react: ^16.8.0 || ^17 || ^18 || ^19
       react-dom: ^16.8.0 || ^17 || ^18 || ^19
@@ -2723,6 +2723,11 @@ packages:
     engines: {node: '>=6.0.0'}
     hasBin: true
 
+  baseline-browser-mapping@2.11.46:
+    resolution: {integrity: sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==}
+    engines: {node: '>=6.0.0'}
+    hasBin: true
+
   bcp-47-match@3.0.0:
     resolution: {integrity: sha512-uwPxc1+D4ARZZXFRL5PDUv4QwUXVTXM58FarV9lL0I1iOmSBqWEaRyjxYHtDAb5ine+cOmX2WxqJAz1JRQ8yyQ==}
 
@@ -2757,6 +2762,11 @@ packages:
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
+  browserslist@4.30.0:
+    resolution: {integrity: sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==}
+    engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
+    hasBin: true
+
   buffer-from@1.1.2:
     resolution: {integrity: sha512-E+XQCRwSbaaiChtv6k6Dwgc+bx+Bs6vuKJHHl5kox/BaKbhiXzqQOwK4cO22yElGp2OCmjwVhT3HmxgyPGnJfQ==}
 
@@ -2774,6 +2784,9 @@ packages:
   call-bound@1.0.4:
     resolution: {integrity: sha512-+ys997U96po4Kx/ABpBCqhA9EuxJaQWDQg7295H4hBphv3IZg0boBKuwYpt4YXp6MZ5AmZQnU/tyMTlRpaSejg==}
     engines: {node: '>= 0.4'}
+
+  caniuse-lite@1.0.30001835:
+    resolution: {integrity: sha512-IG9v1v4TDMba/t3JZ1D1z1N+t2WIkFg3OnHbYwKR0tgbFbDK86BjYKUF1tPV4AzSESzvrSEDCPHvNs6oL5oyww==}
 
   caniuse-lite@1.0.30001835:
     resolution: {integrity: sha512-IG9v1v4TDMba/t3JZ1D1z1N+t2WIkFg3OnHbYwKR0tgbFbDK86BjYKUF1tPV4AzSESzvrSEDCPHvNs6oL5oyww==}
@@ -2960,6 +2973,9 @@ packages:
 
   electron-to-chromium@1.5.478:
     resolution: {integrity: sha512-pftG+ma5Lm8O6/p45bhYT6StBN5ziQymaRzmCZwFl8DwWHKPPD93FdOmP1aqftcepolQYvrcyTLa17kE8Yf+jg==}
+
+  electron-to-chromium@1.5.513:
+    resolution: {integrity: sha512-JVZ/CPo464h3W7kSoNzxEa4ddkBcHN+7g7Fb0TggXL/pWBDrAVqs01AH3eYrvUIsRxARl05Y2C42QYVVqFgYvA==}
 
   electron-to-chromium@1.5.513:
     resolution: {integrity: sha512-JVZ/CPo464h3W7kSoNzxEa4ddkBcHN+7g7Fb0TggXL/pWBDrAVqs01AH3eYrvUIsRxARl05Y2C42QYVVqFgYvA==}
@@ -4058,6 +4074,10 @@ packages:
 
   node-releases@2.0.63:
     resolution: {integrity: sha512-6li2QanLsAXpIH2R6j77MzRyvOyrvdTqlKtO4CgBdHGNvN99ZZfyxszHc5o5+IZBWD5u6Hzwg83JoGXmqZNG9Q==}
+    engines: {node: '>=18'}
+
+  node-releases@2.0.70:
+    resolution: {integrity: sha512-y/7KPRPlbPTIQqq+nXYiP3FPcnKP/9jGrMDENgjy72T2S6XhtnSjry0wbQhi7h/CR5BuR5Q4gN7zURnq9BEWIA==}
     engines: {node: '>=18'}
 
   node-releases@2.0.70:
@@ -5908,13 +5928,13 @@ snapshots:
       '@parcel/watcher-win32-arm64': 2.6.0
       '@parcel/watcher-win32-x64': 2.6.0
 
-  '@paypal/paypal-js@11.3.1':
+  '@paypal/paypal-js@12.0.0':
     dependencies:
       promise-polyfill: 8.3.0
 
-  '@paypal/react-paypal-js@10.6.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@paypal/react-paypal-js@11.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@paypal/paypal-js': 11.3.1
+      '@paypal/paypal-js': 12.0.0
       '@paypal/sdk-constants': 1.0.159
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -7263,6 +7283,8 @@ snapshots:
 
   baseline-browser-mapping@2.11.46: {}
 
+  baseline-browser-mapping@2.11.46: {}
+
   bcp-47-match@3.0.0: {}
 
   bcp-47@3.0.1:
@@ -7306,6 +7328,14 @@ snapshots:
       node-releases: 2.0.70
       update-browserslist-db: 1.4.0(browserslist@4.30.0)
 
+  browserslist@4.30.0:
+    dependencies:
+      baseline-browser-mapping: 2.11.46
+      caniuse-lite: 1.0.30001835
+      electron-to-chromium: 1.5.513
+      node-releases: 2.0.70
+      update-browserslist-db: 1.4.0(browserslist@4.30.0)
+
   buffer-from@1.1.2: {}
 
   cacheable@2.5.0:
@@ -7332,6 +7362,8 @@ snapshots:
     dependencies:
       call-bind-apply-helpers: 1.0.2
       get-intrinsic: 1.3.0
+
+  caniuse-lite@1.0.30001835: {}
 
   caniuse-lite@1.0.30001835: {}
 
@@ -7491,6 +7523,8 @@ snapshots:
       gopd: 1.2.0
 
   electron-to-chromium@1.5.478: {}
+
+  electron-to-chromium@1.5.513: {}
 
   electron-to-chromium@1.5.513: {}
 
@@ -8956,6 +8990,8 @@ snapshots:
 
   node-releases@2.0.70: {}
 
+  node-releases@2.0.70: {}
+
   object-assign@4.1.1: {}
 
   object-inspect@1.14.0: {}
@@ -9807,6 +9843,12 @@ snapshots:
   update-browserslist-db@1.3.4(browserslist@4.29.5):
     dependencies:
       browserslist: 4.29.5
+      escalade: 3.2.0
+      picocolors: 1.1.1
+
+  update-browserslist-db@1.4.0(browserslist@4.30.0):
+    dependencies:
+      browserslist: 4.30.0
       escalade: 3.2.0
       picocolors: 1.1.1
 
