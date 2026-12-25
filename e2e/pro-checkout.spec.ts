@@ -23,8 +23,9 @@ import {
  * Scope: the three-step checkout (account / billing / payment) up to the
  * payment method selector. Bitcoin (BTCPay) is enabled in the mocked build
  * (plain redirect — no client SDK) and exercised end-to-end in
- * e2e/pro-checkout-journeys.spec.ts. Stripe Elements / PayPal SDK cannot run
- * against a mock backend; card entry and payment confirmation are covered by
+ * e2e/pro-checkout-journeys.spec.ts. Stripe Elements and PayPal SDK rendering
+ * are covered by e2e/pro-checkout-payment-rows.spec.ts. Card entry and
+ * payment confirmation are covered by
  * e2e/pro-checkout-integration.spec.ts (@integration — real backends and
  * real Stripe test keys).
  */
