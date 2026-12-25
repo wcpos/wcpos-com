@@ -726,12 +726,11 @@ const server = createServer(async (req, res) => {
         id: `payses_${collection.id}_${providerId}`,
         provider_id: providerId,
         status: 'pending',
-        // Shaped like a Stripe PaymentIntent client secret; the mocked suite
-        // never mounts Stripe Elements (no NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY
-        // at build time), so this is only ever read, not used.
+        // The secret format must satisfy Stripe.js because
+        // e2e/pro-checkout-payment-rows.spec.ts mounts Elements with it.
         data:
           providerId === 'pp_stripe_stripe'
-            ? { client_secret: `pi_e2e_${collection.id}_secret_e2e` }
+            ? { client_secret: `pi_e2e${collection.id.replace(/[^A-Za-z0-9]/g, '')}_secret_e2e` }
             : providerId === 'pp_btcpay_btcpay'
               ? {
                   // Points at this mock's own BTCPay simulator so the mocked
