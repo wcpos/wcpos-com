@@ -9,6 +9,7 @@ import { getAnalyticsConfig } from '@/lib/analytics/config'
 import { getRequestStoreEnvironment } from '@/lib/store-environment'
 import { filterPaymentsByBackendProviders } from '@/lib/checkout-payments'
 import { getCartPaymentProviderContext } from '@/services/core/external/medusa-client'
+import { buildCountryOptions } from '@/lib/billing-countries'
 import { billingPrefillFromCustomer } from '@/lib/billing-profile'
 import type { ProCheckoutVariant } from '@/services/core/analytics/posthog-service'
 import type { Locale } from '@/i18n/config'
@@ -121,6 +122,7 @@ export async function CheckoutContent({
       customerEmail={customer?.email}
       initialBillingAddress={prefill.address}
       initialTaxNumber={prefill.taxNumber}
+      serverCountryOptions={buildCountryOptions(locale, true)}
       promoCode={promoCode || undefined}
       selectedOfferHandle={selectedOffer?.handle}
       offerSummary={

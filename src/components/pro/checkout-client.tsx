@@ -199,6 +199,7 @@ interface CheckoutClientProps {
   initialBillingAddress?: BillingAddress | null
   /** Saved profile tax registration (ABN/VAT/EIN…) to prefill. */
   initialTaxNumber?: string
+  serverCountryOptions?: Array<[string, string]>
   /** Hidden promotion supplied by the checkout URL. */
   promoCode?: string
   selectedOfferHandle?: string
@@ -268,6 +269,7 @@ export function CheckoutClient({
   customerEmail,
   initialBillingAddress,
   initialTaxNumber,
+  serverCountryOptions,
   promoCode,
   selectedOfferHandle,
   cartRegionId,
@@ -885,6 +887,7 @@ export function CheckoutClient({
             <BillingStep
               initialAddress={billingAddress ?? initialBillingAddress ?? null}
               initialTaxNumber={taxNumber ?? initialTaxNumber}
+              serverCountryOptions={serverCountryOptions}
               onSubmit={handleBillingSubmit}
             />
           )}

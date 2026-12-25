@@ -46,6 +46,8 @@ interface BillingStepProps {
   initialAddress?: BillingAddress | null
   /** Prefill for the optional tax field (customer profile's taxNumber). */
   initialTaxNumber?: string
+  /** Built by the server page: browser ICU names differ and break hydration. */
+  serverCountryOptions?: Array<[string, string]>
   /** Resolves when the address is persisted; rejections keep the step open. */
   onSubmit: (
     address: BillingAddress,
@@ -56,6 +58,7 @@ interface BillingStepProps {
 export function BillingStep({
   initialAddress,
   initialTaxNumber,
+  serverCountryOptions,
   onSubmit,
 }: BillingStepProps) {
   const locale = useLocale()
@@ -79,11 +82,11 @@ export function BillingStep({
   const [error, setError] = useState<string | null>(null)
   const billingCountries = useMemo(
     () =>
-      buildCountryOptions(locale, true).map(([code, label]) => ({
+      (serverCountryOptions ?? buildCountryOptions(locale, true)).map(([code, label]) => ({
         code,
         label,
       })),
-    [locale]
+    [locale, serverCountryOptions]
   )
 
   async function submit(event: React.FormEvent) {

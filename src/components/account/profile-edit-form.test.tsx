@@ -56,6 +56,7 @@ describe('ProfileEditForm', () => {
     render(
       <ProfileEditForm
         customer={{ email: 'dk@example.com', metadata: {} }}
+        serverCountryOptions={[['DK', 'Server name']]}
         billingDetails={{
           company: 'Analytical Engines ApS',
           countryCode: 'DK',
@@ -72,6 +73,7 @@ describe('ProfileEditForm', () => {
     expect(
       (screen.getByLabelText('Country') as HTMLSelectElement).value
     ).toBe('DK')
+    expect(screen.getByRole('option', { name: 'Server name' })).toBeInTheDocument()
     expect(screen.getByLabelText('Company')).toHaveValue(
       'Analytical Engines ApS'
     )

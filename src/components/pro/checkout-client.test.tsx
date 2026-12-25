@@ -358,6 +358,12 @@ describe('CheckoutClient', () => {
     )
   })
 
+  it('shows the country names the server sent', async () => {
+    mockSuccessfulCheckoutInit()
+    renderSignedIn({ serverCountryOptions: [['us', 'Server name']] })
+    expect(await screen.findByRole('option', { name: 'Server name' })).toBeInTheDocument()
+  })
+
   it('does not create a payment session before billing is submitted', async () => {
     mockSuccessfulCheckoutInit()
     renderSignedIn()

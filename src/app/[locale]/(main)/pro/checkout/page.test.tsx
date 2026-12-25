@@ -153,5 +153,9 @@ describe('CheckoutContent', () => {
     })
 
     expect(result.props.promoCode).toBe('x'.repeat(64))
+    expect(result.props.serverCountryOptions).toContainEqual([
+      'us',
+      'United States',
+    ])
   })
 })

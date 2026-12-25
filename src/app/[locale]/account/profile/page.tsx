@@ -6,6 +6,7 @@ import { getCustomerAuthMethods } from '@/lib/auth-methods'
 import { getPrimarySignInProvider } from '@/lib/auth-providers/metadata'
 import { projectProfileMetadataForClient } from '@/lib/customer-profile-metadata'
 import { supportedBaseLocale } from '@/lib/locale-preferences'
+import { buildCountryOptions } from '@/lib/billing-countries'
 import { billingDetailsFromCustomer } from '@/lib/billing-profile'
 import { formatDateForLocale } from '@/lib/date-format'
 import { redirectToLoginClearingSession } from '@/lib/login-redirect'
@@ -81,6 +82,7 @@ async function ProfileContent({ locale }: { locale: Locale }) {
           metadata: projectProfileMetadataForClient(customer.metadata),
         }}
         billingDetails={billingDetailsFromCustomer(customer)}
+        serverCountryOptions={buildCountryOptions(locale)}
         savedLocale={savedLocale}
         memberSince={formatDateForLocale(customer.created_at, locale)}
         connections={{
