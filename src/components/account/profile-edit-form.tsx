@@ -48,6 +48,8 @@ interface ProfileEditFormProps {
   /** Projected from the default billing customer address (the single source
    * of truth for billing details) by the server component. */
   billingDetails: BillingDetails
+  /** Built by the server page: browser ICU names differ and break hydration. */
+  serverCountryOptions?: Array<[string, string]>
   /** The customer's saved language preference (`customer.metadata.locale`),
    * validated by the server component. May differ from the locale the page
    * is being viewed in — e.g. staff inspecting a profile in English. */
@@ -170,6 +172,7 @@ function getAvatarDefaults(metadata: Record<string, unknown> | undefined): {
 export function ProfileEditForm({
   customer,
   billingDetails,
+  serverCountryOptions,
   savedLocale,
   memberSince,
   connections,
@@ -246,7 +249,10 @@ export function ProfileEditForm({
     },
     []
   )
-  const countryOptions = useMemo(() => buildCountryOptions(locale), [locale])
+  const countryOptions = useMemo(
+    () => serverCountryOptions ?? buildCountryOptions(locale),
+    [locale, serverCountryOptions]
+  )
 
   // Email is not editable: the profile API deliberately never forwards it to
   // Medusa (the store update-customer endpoint rejects unknown fields).

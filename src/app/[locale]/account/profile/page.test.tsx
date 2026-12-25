@@ -69,6 +69,11 @@ describe('ProfilePage', () => {
     const profile = await renderContent(content.props)
     const cards = Children.toArray(profile.props.children)
 
+    expect(cards[0]).toMatchObject({
+      props: {
+        serverCountryOptions: expect.arrayContaining([['US', 'United States']]),
+      },
+    })
     expect(cards[1]).toMatchObject({ props: { hasPassword: false } })
   })
 })
