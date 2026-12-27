@@ -14,4 +14,9 @@ updates:
     groups:
       minor-and-patch:
         update-types: ["minor", "patch"]
+    ignore:
+      # posthog-node 6 sends only to /i/v1/analytics/events, which our self-hosted PostHog does not route yet.
+      # Remove this when a POST to https://ph.wcpos.com/i/v1/analytics/events answers as capture, not the Django 403.
+      - dependency-name: "posthog-node"
+        versions: ["6.x"]
 
