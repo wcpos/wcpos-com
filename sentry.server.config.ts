@@ -25,6 +25,8 @@ if (SENTRY_DSN) {
       genAI: { inputs: false, outputs: false },
       databaseQueryData: false,
     },
+    // Console lines can carry a visitor's IP; without this the SDK attaches recent ones to the next error.
+    integrations: (defaults) => defaults.filter((integration) => integration.name !== 'Console'),
 
     // Filter out sensitive data
     beforeSend(event) {

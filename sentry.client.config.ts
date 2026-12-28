@@ -27,7 +27,9 @@ if (SENTRY_DSN) {
       databaseQueryData: false,
     },
 
-    integrations: (defaults) => defaults.filter((integration) => integration.name !== 'BrowserSession'),
+    // Console lines can carry a visitor's IP; without this the SDK attaches recent ones to the next error.
+    integrations: (defaults) =>
+      defaults.filter((integration) => !['BrowserSession', 'Console'].includes(integration.name)),
 
     // Filter out sensitive data
     beforeSend(event) {

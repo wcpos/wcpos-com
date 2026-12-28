@@ -37,7 +37,9 @@ describe('Sentry configs', () => {
     for (const key of ['tracesSampleRate', 'replaysSessionSampleRate', 'replaysOnErrorSampleRate']) {
       expect(options).not.toHaveProperty(key)
     }
-    expect(options.integrations([{ name: 'BrowserSession' }, { name: 'Dedupe' }])).toEqual([{ name: 'Dedupe' }])
+    expect(options.integrations([{ name: 'BrowserSession' }, { name: 'Console' }, { name: 'Dedupe' }])).toEqual([
+      { name: 'Dedupe' },
+    ])
     const message = 'jane@example.com +61 412 345 678'
     const event = options.beforeSend({ message, exception: { values: [{ value: `Error: ${message}` }] } }, {})
     expect(event.message).toBe('[EMAIL] [PHONE]')
@@ -55,6 +57,7 @@ describe('Sentry configs', () => {
     const options = init.mock.calls[0][0]
     expect(options).not.toHaveProperty('tracesSampleRate')
     expect(options).not.toHaveProperty('profilesSampleRate')
+    expect(options.integrations([{ name: 'Console' }, { name: 'Dedupe' }])).toEqual([{ name: 'Dedupe' }])
     expect(options.beforeSend({ message: 'jane@example.com failed' }, {}).message).toBe('[EMAIL] failed')
     expect(options.beforeBreadcrumb({ message: 'jane@example.com' }, {})).toEqual({ message: '[EMAIL]' })
   })
