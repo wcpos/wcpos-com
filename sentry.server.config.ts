@@ -3,7 +3,6 @@ import { stripRequest } from '@/lib/sentry-scrub/request'
 import { scrubBreadcrumb, scrubEvent } from '@/lib/sentry-scrub/scrub'
 
 const SENTRY_DSN = process.env.SENTRY_DSN || process.env.NEXT_PUBLIC_SENTRY_DSN
-const PII_KEYS = ['forwarded', '-ip', 'remote-', 'via', '-user']
 
 if (SENTRY_DSN) {
   Sentry.init({
@@ -15,14 +14,14 @@ if (SENTRY_DSN) {
     // Setting this option to true will print useful information to the console while you're setting up Sentry.
     debug: false,
 
-    // v11 collects everything and attaches message stacks by default; these keep the v10 behaviour. With stacks on, every log-sink message would share the sink's stack and could merge into one issue.
+    // v11 collects everything by default; off here at the source, stripRequest is the second layer. With stacks on, every log-sink message would share the sink's stack and could merge into one issue.
     attachStacktrace: false,
     dataCollection: {
       userInfo: false,
-      cookies: { deny: PII_KEYS },
-      httpHeaders: { request: { deny: PII_KEYS }, response: { deny: PII_KEYS } },
+      cookies: false,
+      httpHeaders: { request: { allow: ['user-agent'] }, response: false },
       httpBodies: [],
-      urlQueryParams: { deny: PII_KEYS },
+      urlQueryParams: false,
       genAI: { inputs: false, outputs: false },
       databaseQueryData: false,
     },

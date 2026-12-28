@@ -79,7 +79,7 @@ describe('Sentry configs', () => {
     })
   })
 
-  it.each(Object.entries(configs))('%s config keeps the v10 data collection defaults', async (_name, load) => {
+  it.each(Object.entries(configs))('%s config collects no user, cookie, query or body data', async (_name, load) => {
     vi.stubEnv('SENTRY_DSN', DSN)
     vi.stubEnv('NEXT_PUBLIC_SENTRY_DSN', DSN)
     await load()
@@ -87,10 +87,10 @@ describe('Sentry configs', () => {
     expect(options.attachStacktrace).toBe(false)
     expect(options.dataCollection).toEqual({
       userInfo: false,
-      cookies: { deny: ['forwarded', '-ip', 'remote-', 'via', '-user'] },
-      httpHeaders: { request: { deny: ['forwarded', '-ip', 'remote-', 'via', '-user'] }, response: { deny: ['forwarded', '-ip', 'remote-', 'via', '-user'] } },
+      cookies: false,
+      httpHeaders: { request: { allow: ['user-agent'] }, response: false },
       httpBodies: [],
-      urlQueryParams: { deny: ['forwarded', '-ip', 'remote-', 'via', '-user'] },
+      urlQueryParams: false,
       genAI: { inputs: false, outputs: false },
       databaseQueryData: false,
     })
