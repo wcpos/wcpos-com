@@ -1,4 +1,4 @@
-import { beforeEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { NextRequest } from 'next/server'
 
 const mockGetCustomer = vi.fn()
@@ -91,6 +91,9 @@ describe('POST /api/account/downloads/token', () => {
     mockConsume.mockResolvedValue({ success: true, remaining: 29 })
   })
 
+  afterEach(() => {
+    expect([...mockDownloadWarn.mock.calls, ...mockDownloadError.mock.calls].flat()).not.toContain('1.2.3.4')
+  })
 
   it.each(['active', 'expired', 'unknown'])('authorizes beta downloads for %s licences', async (status) => {
     const beta = { ...makeRelease('2.0.0-beta.1', '2024-01-01'), prerelease: true }

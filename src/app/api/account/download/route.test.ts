@@ -1,4 +1,4 @@
-import { beforeEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { NextRequest } from 'next/server'
 
 const mockGetCustomer = vi.fn()
@@ -84,6 +84,7 @@ function servedAsset() {
 const ACTIVE_LICENCE = { status: 'active', expiry: null }
 
 const DISTINCT_ID = '01890f3e-8b3a-4cc2-98c4-dc0c0c0c0c0c'
+const ADDRESS = '203.0.113.9'
 
 function downloadRequest({
   token = 'test',
@@ -99,6 +100,7 @@ function downloadRequest({
 
   return new NextRequest(url, {
     headers: {
+      'x-forwarded-for': ADDRESS,
       ...(cookie ? { cookie } : {}),
       ...(userAgent ? { 'user-agent': userAgent } : {}),
     },
@@ -114,6 +116,9 @@ describe('GET /api/account/download', () => {
     mockTrackServerEvent.mockResolvedValue(undefined)
   })
 
+  afterEach(() => {
+    expect([...mockDownloadWarn.mock.calls, ...mockDownloadError.mock.calls].flat()).not.toContain(ADDRESS)
+  })
 
   it.each(['active', 'expired', 'unknown'])('authorizes beta downloads for %s licences', async (status) => {
     const beta = { ...makeRelease('2.0.0-beta.1', '2024-01-01'), prerelease: true }
@@ -196,12 +201,10 @@ describe('GET /api/account/download', () => {
     await expect(response.json()).resolves.toEqual({ errorCode: 'invalid_token' })
     expect(mockDownloadWarn.mock.calls[0][0]).toEqual([
       'Download denied: invalid/mismatched token. customer=',
-      ' ip=',
       '',
     ])
     expect(mockDownloadWarn.mock.calls[0].slice(1)).toEqual([
       'cust_1',
-      'unknown',
     ])
     expect(mockGetProPluginReleases).not.toHaveBeenCalled()
     expect(mockTrackServerEvent).not.toHaveBeenCalled()
@@ -229,13 +232,11 @@ describe('GET /api/account/download', () => {
     expect(mockDownloadWarn.mock.calls[0][0]).toEqual([
       'Download denied: release not found. version=',
       ' customer=',
-      ' ip=',
       '',
     ])
     expect(mockDownloadWarn.mock.calls[0].slice(1)).toEqual([
       '9.9.9',
       'cust_1',
-      'unknown',
     ])
     expect(mockFetchReleaseAsset).not.toHaveBeenCalled()
     expect(mockTrackServerEvent).not.toHaveBeenCalled()
@@ -264,13 +265,11 @@ describe('GET /api/account/download', () => {
     expect(mockDownloadWarn.mock.calls[0][0]).toEqual([
       'Download denied: not entitled. version=',
       ' customer=',
-      ' ip=',
       '',
     ])
     expect(mockDownloadWarn.mock.calls[0].slice(1)).toEqual([
       '1.9.0',
       'cust_1',
-      'unknown',
     ])
     expect(mockFetchReleaseAsset).not.toHaveBeenCalled()
     expect(mockTrackServerEvent).not.toHaveBeenCalled()
@@ -317,7 +316,7 @@ describe('GET /api/account/download', () => {
       'cust_1',
       '1.9.0',
       'woocommerce-pos-pro-1.9.0.zip',
-      'unknown',
+      ADDRESS,
       'private-browser-agent',
     ])
     expect(mockVerifyDownloadToken).toHaveBeenCalledWith(
@@ -447,7 +446,11 @@ describe('GET /api/account/download', () => {
 
     expect(response.status).toBe(502)
     await expect(response.json()).resolves.toEqual({ errorCode: 'asset_unavailable' })
-    expect(mockDownloadError).toHaveBeenCalled()
+    expect(mockDownloadError).toHaveBeenCalledWith(
+      ['Failed to fetch release asset after retries. version=', ' customer=', ''],
+      '1.9.0',
+      'cust_1'
+    )
     expect(mockTrackServerEvent).not.toHaveBeenCalled()
   })
 })

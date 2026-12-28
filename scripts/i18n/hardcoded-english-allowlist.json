@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedBy": "scripts/i18n/hardcoded-english.ts --update",
-  "updatedAt": "2026-11-28T05:34:48.842Z",
+  "updatedAt": "2026-12-28T10:28:14.635Z",
   "scope": [
     "src/app",
     "src/components",
@@ -1946,11 +1946,11 @@
       "count": 1
     },
     {
-      "id": "2593c11c366d91c5",
+      "id": "71aaff2e48ed7af4",
       "file": "src/app/api/support/ask/route.ts",
       "category": "route/page",
       "attr": null,
-      "text": "Support ask got an empty answer from the gateway. ip=",
+      "text": "Support ask got an empty answer from the gateway.",
       "count": 1
     },
     {

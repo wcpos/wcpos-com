@@ -57,7 +57,7 @@ export async function GET(request: NextRequest) {
 
   const payload = verifyDownloadToken(token, secret)
   if (!payload || payload.customerId !== customer.id) {
-    downloadLogger.warn`Download denied: invalid/mismatched token. customer=${customer.id} ip=${ip}`
+    downloadLogger.warn`Download denied: invalid/mismatched token. customer=${customer.id}`
     return errorResponse('invalid_token', 403)
   }
 
@@ -75,10 +75,10 @@ export async function GET(request: NextRequest) {
   })
   if (!selection.ok) {
     if (selection.reason === 'not_found') {
-      downloadLogger.warn`Download denied: release not found. version=${payload.version} customer=${customer.id} ip=${ip}`
+      downloadLogger.warn`Download denied: release not found. version=${payload.version} customer=${customer.id}`
       return errorResponse('release_not_found', 404)
     }
-    downloadLogger.warn`Download denied: not entitled. version=${payload.version} customer=${customer.id} ip=${ip}`
+    downloadLogger.warn`Download denied: not entitled. version=${payload.version} customer=${customer.id}`
     return errorResponse('forbidden', 403)
   }
 
@@ -87,7 +87,7 @@ export async function GET(request: NextRequest) {
   if (!served) {
     // All sources failed for an entitled customer — delivery is broken. error →
     // Discord (download category bypasses the rate limit, never throttled).
-    downloadLogger.error`Failed to fetch release asset after retries. version=${release.version} customer=${customer.id} ip=${ip}`
+    downloadLogger.error`Failed to fetch release asset after retries. version=${release.version} customer=${customer.id}`
     return errorResponse('asset_unavailable', 502)
   }
 

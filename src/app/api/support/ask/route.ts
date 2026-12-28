@@ -93,7 +93,7 @@ export async function POST(request: Request): Promise<NextResponse> {
     // The contract guarantees a non-empty answer (escalations carry the
     // hand-off message), so an empty one is a malformed gateway payload.
     if (!answer) {
-      apiLogger.error`Support ask got an empty answer from the gateway. ip=${ip}`
+      apiLogger.error`Support ask got an empty answer from the gateway.`
       return errorResponse('empty_answer', 502)
     }
     return NextResponse.json(
@@ -106,19 +106,19 @@ export async function POST(request: Request): Promise<NextResponse> {
     const code = gatewayError?.code ?? 'unknown'
     // Only rate_limited means the hourly cap; treat other gateway 429s as busy.
     if (status === 429 && code === 'rate_limited') {
-      apiLogger.warn`Support ask rate-limited by the gateway. status=${status} code=${code} ip=${ip}`
+      apiLogger.warn`Support ask rate-limited by the gateway. status=${status} code=${code}`
       return errorResponse('gateway_rate_limited', 429)
     }
     if (status === 429) {
-      apiLogger.warn`Support ask gateway busy. status=${status} code=${code} ip=${ip}`
+      apiLogger.warn`Support ask gateway busy. status=${status} code=${code}`
       return errorResponse('gateway_busy', 429)
     }
     if (status === 413 || (status === 400 && (code === 'missing_question' || code === 'question_too_long'))) {
-      apiLogger.warn`Support ask invalid question. status=${status} code=${code} ip=${ip}`
+      apiLogger.warn`Support ask invalid question. status=${status} code=${code}`
       return errorResponse('invalid_question', 400)
     }
     // A 401 means the site's token is wrong, not the visitor's credentials.
-    apiLogger.error`Support ask failed. status=${status} code=${code} ip=${ip} error=${err}`
+    apiLogger.error`Support ask failed. status=${status} code=${code} error=${err}`
     if (code === 'timeout' || status === 504) {
       return errorResponse('timeout', 504)
     }
