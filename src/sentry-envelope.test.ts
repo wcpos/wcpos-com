@@ -21,20 +21,22 @@ const build = (condition: 'edge' | 'browser') =>
 const plant = (...parts: string[]) => parts.join('')
 const COOKIE = plant('planted', 'cookiesecret')
 const BEARER = plant('planted', 'bearersecret')
+const CART = plant('planted', 'cartsecret'), NOTE = plant('planted', 'notesecret')
 const TOKEN = plant('planted', 'querysecret')
 const PASSWORD = plant('planted', 'passwordsecret')
 const EMAIL = plant('jane', '@example.com')
 const CLIENT_IP = plant('203.0', '.113.9')
 const LOOPBACK = plant('127.0', '.0.1')
-const PLANTED = [COOKIE, BEARER, TOKEN, PASSWORD, EMAIL, encodeURIComponent(EMAIL), CLIENT_IP, LOOPBACK]
+const PLANTED = [COOKIE, BEARER, CART, NOTE, TOKEN, PASSWORD, EMAIL, encodeURIComponent(EMAIL), CLIENT_IP, LOOPBACK]
 
-const COOKIE_HEADER = `medusa-token=eyJhbGciOiJIUzI1NiJ9.${COOKIE}.signature`
+const COOKIE_HEADER = `medusa-token=eyJhbGciOiJIUzI1NiJ9.${COOKIE}.signature; cart=${CART}`
 const TARGET = `/api/auth/login?email=${encodeURIComponent(EMAIL)}&token=${TOKEN}`
 const HEADERS = {
   Host: 'wcpos.com',
   Cookie: COOKIE_HEADER,
   Authorization: `Bearer ${BEARER}`,
   'X-Forwarded-For': CLIENT_IP,
+  'X-Note': NOTE,
   'User-Agent': 'UA/1',
 }
 const BODY = JSON.stringify({ email: EMAIL, password: PASSWORD })
@@ -128,6 +130,7 @@ it('edge sends no cookie, credential, query, body or IP', async () => {
 
 it('client sends no cookie, query or IP', async () => {
   document.cookie = COOKIE_HEADER
+  document.cookie = `cart=${CART}`
   window.history.replaceState(null, '', TARGET)
   try {
     await start(build('browser'), () => import('../sentry.client.config'))
@@ -136,5 +139,6 @@ it('client sends no cookie, query or IP', async () => {
   } finally {
     window.history.replaceState(null, '', '/')
     document.cookie = 'medusa-token=; max-age=0'
+    document.cookie = 'cart=; max-age=0'
   }
 })
