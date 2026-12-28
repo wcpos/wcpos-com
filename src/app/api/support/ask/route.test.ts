@@ -1,4 +1,4 @@
-import { describe, it, expect, vi, beforeEach } from 'vitest'
+import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
 
 const { infoMock, errorMock, warnMock } = vi.hoisted(() => ({
   infoMock: vi.fn(),
@@ -26,16 +26,20 @@ import { consumeDailyBudget, consumeRateLimit } from '@/lib/support/rate-limit'
 import { askAide, OpenclawError } from '@/lib/openclaw/client'
 
 const SESSION_ID = '3f2b8c4e-9d1a-4b6f-8e2c-7a5d0c1b9e34'
+const ADDRESS = '203.0.113.9'
 
 function req(body: unknown) {
   return new Request('http://localhost/api/support/ask', {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers: { 'Content-Type': 'application/json', 'x-forwarded-for': ADDRESS },
     body: JSON.stringify(body),
   })
 }
 
 beforeEach(() => vi.clearAllMocks())
+afterEach(() => {
+  expect([...warnMock.mock.calls, ...errorMock.mock.calls].flat()).not.toContain(ADDRESS)
+})
 
 describe('POST /api/support/ask', () => {
   it('400 on an empty question', async () => {
@@ -61,7 +65,7 @@ describe('POST /api/support/ask', () => {
     vi.mocked(askAide).mockResolvedValue({ answer: 'Do X.', model: 'sonnet', answered: true, sources: [] })
     const res = await POST(req({ question: 'How?', turnstileToken: '' }))
     expect(res.status).toBe(200)
-    expect(verifyTurnstile).toHaveBeenCalledWith('', null, 'unknown')
+    expect(verifyTurnstile).toHaveBeenCalledWith('', null, ADDRESS)
   })
 
   it('429 when rate limited', async () => {
@@ -70,6 +74,7 @@ describe('POST /api/support/ask', () => {
     const res = await POST(req({ question: 'hi', turnstileToken: 't' }))
     expect(res.status).toBe(429)
     expect(await res.json()).toEqual({ errorCode: 'rate_limited' })
+    expect(infoMock).toHaveBeenCalledWith(expect.anything(), ADDRESS)
   })
 
   it('429 when the daily support budget is exhausted', async () => {
@@ -127,6 +132,7 @@ describe('POST /api/support/ask', () => {
     expect(res.status).toBe(502)
     expect(await res.json()).toEqual({ errorCode: 'empty_answer' })
     expect(errorMock).toHaveBeenCalledTimes(1)
+    expect(errorMock.mock.calls).toEqual([[['Support ask got an empty answer from the gateway.']]])
   })
 
   it('passes a gateway 429 through with its message, logged at warn not error', async () => {
@@ -150,6 +156,12 @@ describe('POST /api/support/ask', () => {
     // Gateway failures go through the logging seam (not console.error) so
     // they reach Loki/Discord like every other route failure.
     expect(errorMock).toHaveBeenCalledTimes(1)
+    expect(errorMock).toHaveBeenCalledWith(
+      ['Support ask failed. status=', ' code=', ' error=', ''],
+      502,
+      'runtime_error',
+      expect.any(OpenclawError)
+    )
   })
 
   it('passes busy 429 through as gateway_busy, logged at warn not error', async () => {
@@ -159,7 +171,7 @@ describe('POST /api/support/ask', () => {
     expect(res.status).toBe(429)
     expect(await res.json()).toEqual({ errorCode: 'gateway_busy' })
     expect(warnMock).toHaveBeenCalledTimes(1)
-    expect(warnMock).toHaveBeenCalledWith(expect.anything(), 429, 'busy', 'unknown')
+    expect(warnMock).toHaveBeenCalledWith(expect.anything(), 429, 'busy')
     expect(errorMock).not.toHaveBeenCalled()
   })
 
@@ -218,7 +230,7 @@ describe('POST /api/support/ask', () => {
     expect(res.status).toBe(503)
     expect(await res.json()).toEqual({ errorCode: 'unavailable' })
     expect(errorMock).toHaveBeenCalledTimes(1)
-    expect(errorMock).toHaveBeenCalledWith(expect.anything(), 401, 'unauthorized', 'unknown', expect.any(OpenclawError))
+    expect(errorMock).toHaveBeenCalledWith(expect.anything(), 401, 'unauthorized', expect.any(OpenclawError))
   })
 
   it('maps gateway_unreachable to unavailable 503', async () => {
@@ -237,7 +249,7 @@ describe('POST /api/support/ask', () => {
     expect(res.status).toBe(502)
     expect(await res.json()).toEqual({ errorCode: 'unavailable' })
     expect(errorMock).toHaveBeenCalledTimes(1)
-    expect(errorMock).toHaveBeenCalledWith(expect.anything(), 'unknown', 'unknown', 'unknown', expect.any(Error))
+    expect(errorMock).toHaveBeenCalledWith(expect.anything(), 'unknown', 'unknown', expect.any(Error))
   })
 
   it('replaces a malformed sessionId with a fresh UUID', async () => {

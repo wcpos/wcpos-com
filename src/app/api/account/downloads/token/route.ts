@@ -53,7 +53,7 @@ export async function POST(request: NextRequest) {
 
     const { success } = await limiter.consume(customer.id)
     if (!success) {
-      downloadLogger.warn`Download token rate limited. customer=${customer.id} ip=${ip}`
+      downloadLogger.warn`Download token rate limited. customer=${customer.id}`
       return errorResponse('rate_limited', 429)
     }
 
@@ -72,10 +72,10 @@ export async function POST(request: NextRequest) {
 
     if (!selection.ok) {
       if (selection.reason === 'not_found') {
-        downloadLogger.warn`Download token requested for missing release version=${version} customer=${customer.id} ip=${ip}`
+        downloadLogger.warn`Download token requested for missing release version=${version} customer=${customer.id}`
         return errorResponse('release_not_found', 404)
       }
-      downloadLogger.warn`Download token forbidden. version=${version} customer=${customer.id} ip=${ip}`
+      downloadLogger.warn`Download token forbidden. version=${version} customer=${customer.id}`
       return errorResponse('forbidden', 403)
     }
 
