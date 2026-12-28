@@ -78,4 +78,21 @@ describe('Sentry configs', () => {
       headers: { 'User-Agent': 'UA/1' },
     })
   })
+
+  it.each(Object.entries(configs))('%s config collects no user, cookie, query or body data', async (_name, load) => {
+    vi.stubEnv('SENTRY_DSN', DSN)
+    vi.stubEnv('NEXT_PUBLIC_SENTRY_DSN', DSN)
+    await load()
+    const options = init.mock.calls[0][0]
+    expect(options.attachStacktrace).toBe(false)
+    expect(options.dataCollection).toEqual({
+      userInfo: false,
+      cookies: false,
+      httpHeaders: { request: { allow: ['user-agent'] }, response: false },
+      httpBodies: [],
+      urlQueryParams: false,
+      genAI: { inputs: false, outputs: false },
+      databaseQueryData: false,
+    })
+  })
 })

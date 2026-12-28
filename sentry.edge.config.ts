@@ -14,6 +14,18 @@ if (SENTRY_DSN) {
     // Setting this option to true will print useful information to the console while you're setting up Sentry.
     debug: false,
 
+    // v11 collects everything by default; off here at the source, stripRequest is the second layer. With stacks on, every log-sink message would share the sink's stack and could merge into one issue.
+    attachStacktrace: false,
+    dataCollection: {
+      userInfo: false,
+      cookies: false,
+      httpHeaders: { request: { allow: ['user-agent'] }, response: false },
+      httpBodies: [],
+      urlQueryParams: false,
+      genAI: { inputs: false, outputs: false },
+      databaseQueryData: false,
+    },
+
     beforeSend(event) {
       return scrubEvent(stripRequest(event))
     },
