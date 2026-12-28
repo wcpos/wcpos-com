@@ -37,8 +37,8 @@ importers:
         specifier: ^22.0.1
         version: 22.0.1
       '@paypal/react-paypal-js':
-        specifier: ^10.6.2
-        version: 10.6.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^11.0.0
+        version: 11.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@pdf-lib/fontkit':
         specifier: 1.1.1
         version: 1.1.1
@@ -1219,11 +1219,11 @@ packages:
     resolution: {integrity: sha512-7FNeNl8NCE7aINx7WXiKQrPYZWC/hvrTsmk6zmxbI7LTXE7hVek/n8AfVgpe2y82zl3w0HvCHN0bVKMBoJcC0w==}
     engines: {node: '>= 10.0.0'}
 
-  '@paypal/paypal-js@11.3.1':
-    resolution: {integrity: sha512-rIOu9x2L5Fqxj1bbnxoNLcnfN4e4P9fB+sc0Cltt0c7Jzgfse3pT7ShU81HAgy2N4KimOMkSon8IvXO7rQBqMA==}
+  '@paypal/paypal-js@12.0.0':
+    resolution: {integrity: sha512-H3KhjayvAVF0rjPZ6eTO6ioYhdMUl1M31HC56JVXLWLPc00dBtV4GRRru8cFngXhxSzmhsoSs4u1K9P0EMkltg==}
 
-  '@paypal/react-paypal-js@10.6.2':
-    resolution: {integrity: sha512-xScRFICdDrK2ZPudlKaLailfnKGUUCeo+SsQzAuwEzQWlPQjDqASJUX1n4SoOVfdX3qkJc/fy20kQz0Cn41lXg==}
+  '@paypal/react-paypal-js@11.0.0':
+    resolution: {integrity: sha512-8tNOvVQXO7IURvaevie6nSnvJekJV2TV5Xfi6aY6v/tkIzg18NLS5CoZhtJ6NexsL0zASNTAFZz3jaXKm21Qfg==}
     peerDependencies:
       react: ^16.8.0 || ^17 || ^18 || ^19
       react-dom: ^16.8.0 || ^17 || ^18 || ^19
@@ -5905,13 +5905,13 @@ snapshots:
       '@parcel/watcher-win32-arm64': 2.6.0
       '@parcel/watcher-win32-x64': 2.6.0
 
-  '@paypal/paypal-js@11.3.1':
+  '@paypal/paypal-js@12.0.0':
     dependencies:
       promise-polyfill: 8.3.0
 
-  '@paypal/react-paypal-js@10.6.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@paypal/react-paypal-js@11.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@paypal/paypal-js': 11.3.1
+      '@paypal/paypal-js': 12.0.0
       '@paypal/sdk-constants': 1.0.159
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
