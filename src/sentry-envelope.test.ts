@@ -19,22 +19,19 @@ const build = (condition: 'edge' | 'browser') =>
 
 // Events carry source lines of this file, so planted values are spelled so that source never matches them.
 const plant = (...parts: string[]) => parts.join('')
-const COOKIE = plant('planted', 'cookiesecret')
-const BEARER = plant('planted', 'bearersecret')
 const CART = plant('planted', 'cartsecret'), NOTE = plant('planted', 'notesecret')
-const TOKEN = plant('planted', 'querysecret')
 const PASSWORD = plant('planted', 'passwordsecret')
 const EMAIL = plant('jane', '@example.com')
 const CLIENT_IP = plant('203.0', '.113.9')
 const LOOPBACK = plant('127.0', '.0.1')
-const PLANTED = [COOKIE, BEARER, CART, NOTE, TOKEN, PASSWORD, EMAIL, encodeURIComponent(EMAIL), CLIENT_IP, LOOPBACK]
+// Each value was seen on the wire from at least one runtime with our options and scrubber removed. Names the SDK masks itself (token, authorization) are left out: they would pass whatever our config says.
+const PLANTED = [CART, NOTE, PASSWORD, EMAIL, encodeURIComponent(EMAIL), CLIENT_IP]
 
-const COOKIE_HEADER = `medusa-token=eyJhbGciOiJIUzI1NiJ9.${COOKIE}.signature; cart=${CART}`
-const TARGET = `/api/auth/login?email=${encodeURIComponent(EMAIL)}&token=${TOKEN}`
+const COOKIE_HEADER = `cart=${CART}`
+const TARGET = `/api/auth/login?email=${encodeURIComponent(EMAIL)}`
 const HEADERS = {
   Host: 'wcpos.com',
   Cookie: COOKIE_HEADER,
-  Authorization: `Bearer ${BEARER}`,
   'X-Forwarded-For': CLIENT_IP,
   'X-Note': NOTE,
   'User-Agent': 'UA/1',
@@ -97,7 +94,7 @@ afterEach(async () => {
   vi.unstubAllEnvs()
 })
 
-it('server sends no cookie, credential, query, body or IP', async () => {
+it('server sends no cookie, header, query, body or IP', async () => {
   const real = load(nodeRequire.resolve('@sentry/nextjs'))
   await start(real, () => import('../sentry.server.config'))
   const server = http.createServer(async (req, res) => {
@@ -118,7 +115,7 @@ it('server sends no cookie, credential, query, body or IP', async () => {
   expect((await sentEvents(['login handler failed', 'login route failed'])).some(isLoginPost)).toBe(true)
 })
 
-it('edge sends no cookie, credential, query, body or IP', async () => {
+it('edge sends no cookie, header, query or IP', async () => {
   vi.stubGlobal('AsyncLocalStorage', AsyncLocalStorage) // a global in the edge runtime
   const real = build('edge')
   await start(real, () => import('../sentry.edge.config'))
@@ -128,9 +125,7 @@ it('edge sends no cookie, credential, query, body or IP', async () => {
   expect((await sentEvents(['login handler failed', 'login route failed'])).some(isLoginPost)).toBe(true)
 })
 
-it('client sends no cookie, query or IP', async () => {
-  document.cookie = COOKIE_HEADER
-  document.cookie = `cart=${CART}`
+it('client sends no query or IP', async () => {
   window.history.replaceState(null, '', TARGET)
   try {
     await start(build('browser'), () => import('../sentry.client.config'))
@@ -138,7 +133,5 @@ it('client sends no cookie, query or IP', async () => {
     await sentEvents(['login page failed'])
   } finally {
     window.history.replaceState(null, '', '/')
-    document.cookie = 'medusa-token=; max-age=0'
-    document.cookie = 'cart=; max-age=0'
   }
 })
