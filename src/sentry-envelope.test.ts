@@ -9,7 +9,11 @@ import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 // Loads each real config against the real SDK build for its runtime and reads what goes on the wire.
 type SDK = typeof import('@sentry/nextjs')
 type SentRequest = { method?: string; headers?: Record<string, string> }
-type SentEvent = { exception?: { values: { value: string }[] }; request?: SentRequest }
+type SentEvent = {
+  exception?: { values: { value: string }[] }
+  request?: SentRequest
+  breadcrumbs?: { message?: string; category?: string }[]
+}
 
 const nodeRequire = createRequire(import.meta.url)
 const packageJson = nodeRequire.resolve('@sentry/nextjs/package.json')
@@ -23,9 +27,10 @@ const CART = plant('planted', 'cartsecret'), NOTE = plant('planted', 'notesecret
 const PASSWORD = plant('planted', 'passwordsecret')
 const EMAIL = plant('jane', '@example.com')
 const CLIENT_IP = plant('203.0', '.113.9')
+const CONSOLE_MARKER = plant('planted', 'consoleline')
 const LOOPBACK = plant('127.0', '.0.1')
 // Each value was seen on the wire from at least one runtime with our options and scrubber removed. Names the SDK masks itself (token, authorization) are left out: they would pass whatever our config says.
-const PLANTED = [CART, NOTE, PASSWORD, EMAIL, encodeURIComponent(EMAIL), CLIENT_IP]
+const PLANTED = [CART, NOTE, PASSWORD, EMAIL, encodeURIComponent(EMAIL), CLIENT_IP, CONSOLE_MARKER]
 
 const COOKIE_HEADER = `cart=${CART}`
 const TARGET = `/api/auth/login?email=${encodeURIComponent(EMAIL)}`
@@ -134,4 +139,22 @@ it('client sends no query or IP', async () => {
   } finally {
     window.history.replaceState(null, '', '/')
   }
+})
+
+it.each(['server', 'edge', 'client'])('%s error after a console line with an IP carries neither', async (runtime) => {
+  if (runtime === 'server') {
+    await start(load(nodeRequire.resolve('@sentry/nextjs')), () => import('../sentry.server.config'))
+  } else if (runtime === 'edge') {
+    vi.stubGlobal('AsyncLocalStorage', AsyncLocalStorage)
+    await start(build('edge'), () => import('../sentry.edge.config'))
+  } else {
+    await start(build('browser'), () => import('../sentry.client.config'))
+  }
+
+  console.info(`${CONSOLE_MARKER} ip=${CLIENT_IP}`)
+  sdk?.addBreadcrumb({ message: 'kept' })
+  sdk?.captureException(raised('later error'))
+  const [event] = await sentEvents(['later error'])
+  expect(event.breadcrumbs).toContainEqual(expect.objectContaining({ message: 'kept' }))
+  expect(event.breadcrumbs).not.toContainEqual(expect.objectContaining({ category: 'console' }))
 })
