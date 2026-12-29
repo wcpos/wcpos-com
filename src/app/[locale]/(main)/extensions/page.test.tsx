@@ -47,77 +47,77 @@ vi.mock('@/i18n/navigation', () => ({
 const EXPECTED = [
   {
     name: 'Email Invoice Gateway',
-    docsUrl: 'https://docs.wcpos.com/payment/gateways/email-invoice',
+    docsUrl: 'https://docs.wcpos.com/sell/take-payment/email-invoice',
     pro: true,
   },
   {
     name: 'Mercado Pago Terminal for WooCommerce',
-    docsUrl: 'https://docs.wcpos.com/payment/gateways/mercadopago-terminal',
+    docsUrl: 'https://docs.wcpos.com/hardware/card-readers/mercado-pago',
     pro: true,
   },
   {
     name: 'Mollie Terminal for WooCommerce',
-    docsUrl: 'https://docs.wcpos.com/payment/gateways/mollie-terminal',
+    docsUrl: 'https://docs.wcpos.com/hardware/card-readers/mollie',
     pro: true,
   },
   {
     name: 'PayArc Terminal for WooCommerce',
-    docsUrl: 'https://docs.wcpos.com/payment/gateways/payarc-terminal',
+    docsUrl: 'https://docs.wcpos.com/hardware/card-readers/payarc',
     pro: true,
   },
   {
     name: 'PayPal Reader for WooCommerce',
-    docsUrl: 'https://docs.wcpos.com/payment/gateways/paypal-reader',
+    docsUrl: 'https://docs.wcpos.com/hardware/card-readers/paypal-zettle',
     pro: true,
   },
   {
     name: 'Square Terminal for WooCommerce',
-    docsUrl: 'https://docs.wcpos.com/payment/gateways/square-terminal',
+    docsUrl: 'https://docs.wcpos.com/hardware/card-readers/square-terminal',
     pro: true,
   },
   {
     name: 'Stripe Terminal for WooCommerce',
-    docsUrl: 'https://docs.wcpos.com/payment/gateways/stripe-terminal',
+    docsUrl: 'https://docs.wcpos.com/hardware/card-readers/stripe-terminal',
     pro: true,
   },
   {
     name: 'SumUp Terminal for WooCommerce',
-    docsUrl: 'https://docs.wcpos.com/payment/gateways/sumup-terminal',
+    docsUrl: 'https://docs.wcpos.com/hardware/card-readers/sumup',
     pro: true,
   },
   {
     name: 'WCPOS ATUM Integration',
-    docsUrl: 'https://docs.wcpos.com/extensions/atum',
+    docsUrl: 'https://docs.wcpos.com/manage-store/stores/atum-locations',
     pro: true,
   },
   {
     name: 'WCPOS Polylang',
-    docsUrl: 'https://docs.wcpos.com/extensions/polylang',
+    docsUrl: 'https://docs.wcpos.com/settings/languages/polylang',
     pro: false,
   },
   {
     name: 'WCPOS StoreApps Smart Coupons',
-    docsUrl: 'https://docs.wcpos.com/extensions/storeapps-smart-coupons',
+    docsUrl: 'https://docs.wcpos.com/manage-store/coupons/smart-coupons',
     pro: true,
   },
   {
     name: 'WCPOS Vipps MobilePay',
-    docsUrl: 'https://docs.wcpos.com/payment/gateways/vipps-mobilepay',
+    docsUrl: 'https://docs.wcpos.com/sell/take-payment/vipps-mobilepay',
     pro: true,
   },
   {
     name: 'WCPOS WP Multilang',
-    docsUrl: 'https://docs.wcpos.com/extensions/wp-multilang',
+    docsUrl: 'https://docs.wcpos.com/settings/languages/wp-multilang',
     pro: false,
   },
   {
     name: 'WCPOS WPML',
-    docsUrl: 'https://docs.wcpos.com/extensions/wpml',
+    docsUrl: 'https://docs.wcpos.com/settings/languages/wpml',
     pro: false,
   },
   {
     name: 'Windcave Terminal for WooCommerce',
-    docsUrl: 'https://docs.wcpos.com/payment/gateways/windcave-terminal',
+    docsUrl: 'https://docs.wcpos.com/hardware/card-readers/windcave',
     pro: true,
   },
 ]
@@ -282,7 +282,7 @@ describe('ExtensionsPage', () => {
     expect(jsonLd['@type']).toBe('ItemList')
     expect(jsonLd.itemListElement).toHaveLength(15)
     expect(jsonLd.itemListElement[0].url).toBe(
-      'https://docs.wcpos.com/payment/gateways/email-invoice'
+      'https://docs.wcpos.com/sell/take-payment/email-invoice'
     )
     expect(jsonLd.itemListElement[14].position).toBe(15)
   })

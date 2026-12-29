@@ -1,7 +1,7 @@
 // JSON copied from wcpos/extensions catalog.json at source.commit, with no runtime fetch.
 import catalog from './extensions-catalog.json'
 
-export const EXTENSIONS_DOCS_URL = 'https://docs.wcpos.com/extensions'
+export const EXTENSIONS_DOCS_URL = 'https://docs.wcpos.com/manage-store/add-ons'
 
 export interface CatalogExtension {
   slug: string
@@ -13,21 +13,21 @@ export interface CatalogExtension {
 }
 
 const DOCS_PATHS: Record<string, string> = {
-  'email-invoice-gateway': '/payment/gateways/email-invoice',
-  'mercadopago-terminal-for-woocommerce': '/payment/gateways/mercadopago-terminal',
-  'mollie-terminal-for-woocommerce': '/payment/gateways/mollie-terminal',
-  'payarc-terminal-for-woocommerce': '/payment/gateways/payarc-terminal',
-  'paypal-reader-for-woocommerce': '/payment/gateways/paypal-reader',
-  'square-terminal-for-woocommerce': '/payment/gateways/square-terminal',
-  'stripe-terminal-for-woocommerce': '/payment/gateways/stripe-terminal',
-  'sumup-terminal-for-woocommerce': '/payment/gateways/sumup-terminal',
-  'windcave-terminal-for-woocommerce': '/payment/gateways/windcave-terminal',
-  'wcpos-vipps': '/payment/gateways/vipps-mobilepay',
-  'wcpos-atum': '/extensions/atum',
-  'wcpos-polylang': '/extensions/polylang',
-  'wcpos-storeapps-smart-coupons': '/extensions/storeapps-smart-coupons',
-  'wcpos-wp-multilang': '/extensions/wp-multilang',
-  'wcpos-wpml': '/extensions/wpml',
+  'email-invoice-gateway': '/sell/take-payment/email-invoice',
+  'mercadopago-terminal-for-woocommerce': '/hardware/card-readers/mercado-pago',
+  'mollie-terminal-for-woocommerce': '/hardware/card-readers/mollie',
+  'payarc-terminal-for-woocommerce': '/hardware/card-readers/payarc',
+  'paypal-reader-for-woocommerce': '/hardware/card-readers/paypal-zettle',
+  'square-terminal-for-woocommerce': '/hardware/card-readers/square-terminal',
+  'stripe-terminal-for-woocommerce': '/hardware/card-readers/stripe-terminal',
+  'sumup-terminal-for-woocommerce': '/hardware/card-readers/sumup',
+  'windcave-terminal-for-woocommerce': '/hardware/card-readers/windcave',
+  'wcpos-vipps': '/sell/take-payment/vipps-mobilepay',
+  'wcpos-atum': '/manage-store/stores/atum-locations',
+  'wcpos-polylang': '/settings/languages/polylang',
+  'wcpos-storeapps-smart-coupons': '/manage-store/coupons/smart-coupons',
+  'wcpos-wp-multilang': '/settings/languages/wp-multilang',
+  'wcpos-wpml': '/settings/languages/wpml',
 }
 
 export const EXTENSIONS_CATALOG_SOURCE: {
