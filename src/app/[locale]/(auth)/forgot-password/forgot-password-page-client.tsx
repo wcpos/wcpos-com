@@ -133,7 +133,7 @@ export function ForgotPasswordPageClient() {
         <CardFooter className="justify-center">
           <p className="text-sm text-muted-foreground">
             {t('remembered')}{' '}
-            <Link href="/login" className="text-primary hover:underline">
+            <Link href="/login" className="text-primary underline underline-offset-4 hover:text-foreground">
               {tCommon('signIn')}
             </Link>
           </p>

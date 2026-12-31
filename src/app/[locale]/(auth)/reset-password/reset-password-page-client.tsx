@@ -178,7 +178,7 @@ function ResetPasswordPageInner() {
             {linkIsValid ? t('linkExpired') : t('needFreshLink')}{' '}
             <Link
               href="/forgot-password"
-              className="text-primary hover:underline"
+              className="text-primary underline underline-offset-4 hover:text-foreground"
             >
               {t('requestNew')}
             </Link>

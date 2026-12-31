@@ -159,4 +159,13 @@ describe('LoginPageClient', () => {
       '/api/auth/google?locale=fr&redirect=%2Faccount'
     )
   })
+
+  // Colour alone does not tell the link from the text around it.
+  it('always underlines the link inside the footer sentence', () => {
+    renderLogin()
+
+    expect(
+      screen.getByRole('link', { name: messages.auth.common.signUp })
+    ).toHaveClass('underline')
+  })
 })

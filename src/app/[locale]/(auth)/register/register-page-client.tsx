@@ -229,7 +229,7 @@ function RegisterPageInner() {
             {t('hasAccount')}{' '}
             <Link
               href={`/login?redirect=${encodeURIComponent(redirectTo)}`}
-              className="text-primary hover:underline"
+              className="text-primary underline underline-offset-4 hover:text-foreground"
             >
               {tCommon('signIn')}
             </Link>
