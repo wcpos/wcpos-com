@@ -85,4 +85,13 @@ describe('ResetPasswordPageClient', () => {
     await waitFor(() => expect(mockPush).toHaveBeenCalledWith('/login'))
     expect(mockAssign).not.toHaveBeenCalled()
   })
+
+  // Colour alone does not tell the link from the text around it.
+  it('always underlines the link inside the footer sentence', () => {
+    const view = renderResetPassword()
+
+    expect(
+      view.getByRole('link', { name: messages.auth.resetPassword.requestNew })
+    ).toHaveClass('underline')
+  })
 })

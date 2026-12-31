@@ -323,4 +323,13 @@ describe('RegisterPageClient', () => {
       'The browser security check couldn’t finish'
     )
   })
+
+  // Colour alone does not tell the link from the text around it.
+  it('always underlines the link inside the footer sentence', () => {
+    renderRegister()
+
+    expect(
+      screen.getByRole('link', { name: messages.auth.common.signIn })
+    ).toHaveClass('underline')
+  })
 })

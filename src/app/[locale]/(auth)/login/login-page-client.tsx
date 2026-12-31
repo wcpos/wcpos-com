@@ -228,7 +228,7 @@ function LoginPageInner() {
             {t('noAccount')}{' '}
             <Link
               href={`/register?redirect=${encodeURIComponent(redirectTo)}`}
-              className="text-primary hover:underline"
+              className="text-primary underline underline-offset-4 hover:text-foreground"
             >
               {tCommon('signUp')}
             </Link>
