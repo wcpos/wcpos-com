@@ -22,8 +22,8 @@ importers:
         specifier: 5.3.2
         version: 5.3.2
       '@fontsource-variable/noto-sans-tc':
-        specifier: 5.3.2
-        version: 5.3.2
+        specifier: 6.0.0
+        version: 6.0.0
       '@logtape/logtape':
         specifier: ^2.4.3
         version: 2.4.3
@@ -560,8 +560,8 @@ packages:
   '@fontsource-variable/noto-sans-sc@5.3.2':
     resolution: {integrity: sha512-mb8U97YKhpQdxfVJMRQr0jVWtP5yXObNSHzKTQ4NzwOd/A20pi0cOl1UFX1ZffqQ+HkBu/WplAZtMN/yjh4P8A==}
 
-  '@fontsource-variable/noto-sans-tc@5.3.2':
-    resolution: {integrity: sha512-aNag5M9caPp/WveA3mzC3fjGBDDPoQmV20lDEk9QuXqEb9q7iEyVM095J2RZ8tyagcJVPfShAyKeOHbeljQVBw==}
+  '@fontsource-variable/noto-sans-tc@6.0.0':
+    resolution: {integrity: sha512-Y0QVinX6hqwY0rfvG7i1P7STAGylEu654PUwlkNHoCTuUJNVGuIivsUHoeQxiw+/TD1FuJt4CN9QBPO1QctcRQ==}
 
   '@formatjs/fast-memoize@3.1.8':
     resolution: {integrity: sha512-Y9YFFfeBDkAWmLWD3LVNHbHlyELsP2lYRNoY6+QhtPh1/ujCiX5QYBzAqe0cWdkCxKVezHLt0qjWz1veEUV7UA==}
@@ -4992,7 +4992,7 @@ snapshots:
 
   '@fontsource-variable/noto-sans-sc@5.3.2': {}
 
-  '@fontsource-variable/noto-sans-tc@5.3.2': {}
+  '@fontsource-variable/noto-sans-tc@6.0.0': {}
 
   '@formatjs/fast-memoize@3.1.8': {}
 
