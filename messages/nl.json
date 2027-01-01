@@ -1958,7 +1958,7 @@
       },
       "woocommerceCard": {
         "title": "WCPOS vs de officiële POS van WooCommerce",
-        "description": "De POS van WooCommerce is gratis in de mobiele app, ontworpen voor tablets in tien landen, zonder offline modus; WCPOS werkt in elke browser en als desktop-, iOS- en Android-app, en contant verkopen werkt ook offline.",
+        "description": "De POS van WooCommerce is gratis in de mobiele app, voor tablets en iPhones in tien landen, zonder offline modus; WCPOS werkt in elke browser en als desktop-, iOS- en Android-app, en contant verkopen werkt ook offline.",
         "cta": "Lees de vergelijking"
       },
       "squareCard": {
@@ -2230,11 +2230,11 @@
       "shortAnswer": {
         "title": "Het korte antwoord",
         "wcpos": "WCPOS werkt in elke moderne browser, als desktopapps voor Windows, macOS en Linux en als iOS- en Android-apps (bèta). Het is offline-first, de gratis versie heeft geen limieten op producten, bestellingen of klanten en Pro voegt beheer van meerdere winkels, integraties met pinterminals en de andere WooCommerce-betaalgateways van je winkel toe voor een eenmalige betaling, zonder dat functies ooit worden uitgeschakeld.",
-        "woocommerce": "De officiële POS van WooCommerce zit in de mobiele WooCommerce-app (“WooCommerce: Store & POS”). De POS-software is gratis, gemaakt door WooCommerce zelf en accepteert contant geld en kaarten via WooPayments of Stripe met een Bluetooth-kaartlezer. Hij is ontworpen voor tablets, is beschikbaar voor winkels in tien landen, verkoopt geen abonnementen of downloadbare producten, heeft geen offline modus en ondersteunt nog geen meerdere locaties."
+        "woocommerce": "De officiële POS van WooCommerce zit in de mobiele WooCommerce-app (“WooCommerce: Store & POS”). De POS-software is gratis, gemaakt door WooCommerce zelf en accepteert contant geld en kaarten via WooPayments of Stripe met een Bluetooth-kaartlezer. Hij werkt op tablets en iPhones, is beschikbaar voor winkels in tien landen, verkoopt geen abonnementen of downloadbare producten, heeft geen offline modus en ondersteunt nog geen meerdere locaties."
       },
       "glance": {
         "title": "In één oogopslag",
-        "caption": "Feiten over de officiële POS van WooCommerce geverifieerd op 2026-10-06 op woocommerce.com; WCPOS-feiten van wcpos.com/pro.",
+        "caption": "Feiten over de officiële POS van WooCommerce geverifieerd op 2026-10-06 op woocommerce.com, landen en apparaten opnieuw gecontroleerd op 2027-01-01; WCPOS-feiten van wcpos.com/pro.",
         "colWcpos": "WCPOS",
         "colWoocommerce": "Officiële POS van WooCommerce",
         "rows": {
@@ -2246,12 +2246,12 @@
           "devices": {
             "label": "Apparaten",
             "wcpos": "Web, desktopapps (Windows, macOS en Linux), iOS- en Android-apps (bèta); onbeperkt apparaten en kassamedewerkers, één kassa in de gratis versie, meer met Pro",
-            "woocommerce": "Ontworpen voor tablets — iPad en Android-tablets"
+            "woocommerce": "iPad, iPhone en Android-tablets; nog niet op Android-telefoons"
           },
           "countries": {
             "label": "Landen",
             "wcpos": "Geen landenbeperking",
-            "woocommerce": "10 landen: Australië, Canada, Finland, Ierland, Luxemburg, Nederland, Nieuw-Zeeland, Singapore, Verenigd Koninkrijk, Verenigde Staten — en de winkel moet de valuta van dat land gebruiken"
+            "woocommerce": "10 landen: Australië, Canada, Finland, Ierland, Luxemburg, Nederland, Nieuw-Zeeland, Singapore, Verenigd Koninkrijk, Verenigde Staten (inclusief Puerto Rico) — en de winkel moet de valuta van dat land gebruiken"
           },
           "price": {
             "label": "Prijs",
@@ -2292,7 +2292,7 @@
       },
       "devices": {
         "title": "Waar kun je het gebruiken?",
-        "woocommerce": "De POS van WooCommerce is een modus van de mobiele WooCommerce-app. WooCommerce beschrijft hem als ontworpen voor tablets — iPad en Android-tablets — en hij is beschikbaar voor winkels in tien landen: Australië, Canada, Finland, Ierland, Luxemburg, Nederland, Nieuw-Zeeland, Singapore, het Verenigd Koninkrijk en de Verenigde Staten, mits die winkels de valuta van hun eigen land gebruiken.",
+        "woocommerce": "De POS van WooCommerce is een modus van de mobiele WooCommerce-app. Hij werkt op iPad, iPhone en Android-tablets, nog niet op Android-telefoons, en is beschikbaar voor winkels in tien landen: Australië, Canada, Finland, Ierland, Luxemburg, Nederland, Nieuw-Zeeland, Singapore, het Verenigd Koninkrijk en de Verenigde Staten (inclusief Puerto Rico), mits die winkels de valuta van hun eigen land gebruiken.",
         "wcpos": "WCPOS werkt in elke moderne browser, als desktopapps voor Windows, macOS en Linux en als iOS- en Android-apps (bèta), met onbeperkt apparaten en kassamedewerkers per licentie. Gebruik de computer die je al aan de toonbank hebt, een tablet of allebei."
       },
       "payments": {
@@ -2311,9 +2311,9 @@
       },
       "limits": {
         "title": "Wat de POS van WooCommerce (nog) niet kan",
-        "intro": "Zoals geverifieerd op 2026-10-06, heeft de POS van WooCommerce deze beperkingen:",
-        "tablets": "Ontworpen voor tablets: iPad en Android-tablets.",
-        "countries": "Alleen winkels in tien landen: Australië, Canada, Finland, Ierland, Luxemburg, Nederland, Nieuw-Zeeland, Singapore, het Verenigd Koninkrijk en de Verenigde Staten, mits die winkels de valuta van hun eigen land gebruiken.",
+        "intro": "Zoals geverifieerd op 2026-10-06 (landen en apparaten opnieuw gecontroleerd op 2027-01-01), heeft de POS van WooCommerce deze beperkingen:",
+        "tablets": "Nog niet op Android-telefoons: hij werkt op iPad, iPhone en Android-tablets.",
+        "countries": "Alleen winkels in tien landen: Australië, Canada, Finland, Ierland, Luxemburg, Nederland, Nieuw-Zeeland, Singapore, het Verenigd Koninkrijk en de Verenigde Staten (inclusief Puerto Rico), mits die winkels de valuta van hun eigen land gebruiken.",
         "products": "Geen abonnementen of downloadbare producten.",
         "offline": "Geen offline modus: een actieve internetverbinding is nodig.",
         "multiLocation": "Nog geen ondersteuning voor meerdere locaties.",
@@ -2326,7 +2326,7 @@
         "price": "De POS-software is gratis, zonder enige licentie — WCPOS Pro kost $129 of meer.",
         "official": "Hij is gemaakt door WooCommerce zelf, in de mobiele WooCommerce-app die je misschien al gebruikt om je winkel te beheren.",
         "wooPayments": "Ingebouwde WooPayments-betalingen ter plaatse tegen een lager tarief dan WooPayments online (in de Verenigde Staten 2.70% + $0.10 tegenover 2.90% + $0.30). WCPOS heeft geen WooPayments-integratie voor betalingen ter plaatse.",
-        "outro": "Als je winkel in een van zijn tien landen ligt en de valuta van dat land gebruikt, je vanaf een tablet verkoopt, kaarten via WooPayments of Stripe accepteert en geen offline modus, meerdere locaties of abonnementen en downloadbare producten aan de kassa nodig hebt, is de POS van WooCommerce gratis software en misschien alles wat je nodig hebt."
+        "outro": "Als je winkel in een van zijn tien landen ligt en de valuta van dat land gebruikt, je vanaf een tablet of iPhone verkoopt, kaarten via WooPayments of Stripe accepteert en geen offline modus, meerdere locaties of abonnementen en downloadbare producten aan de kassa nodig hebt, is de POS van WooCommerce gratis software en misschien alles wat je nodig hebt."
       },
       "choose": {
         "title": "Welke moet je kiezen?",
@@ -2336,7 +2336,7 @@
         },
         "woocommerce": {
           "title": "Kies de POS van WooCommerce als:",
-          "body": "Je winkel in een van zijn tien landen ligt en de valuta van dat land gebruikt, je vanaf een iPad of Android-tablet verkoopt, kaarten via WooPayments of Stripe accepteert en geen offline modus, meerdere locaties of andere betaalgateways nodig hebt."
+          "body": "Je winkel in een van zijn tien landen ligt en de valuta van dat land gebruikt, je vanaf een iPad, iPhone of Android-tablet verkoopt, kaarten via WooPayments of Stripe accepteert en geen offline modus, meerdere locaties of andere betaalgateways nodig hebt."
         }
       },
       "faq": {
@@ -2347,7 +2347,7 @@
         },
         "countries": {
           "question": "Welke landen ondersteunt de POS van WooCommerce?",
-          "answer": "Per 2026-10-06 winkels in tien landen: Australië, Canada, Finland, Ierland, Luxemburg, Nederland, Nieuw-Zeeland, Singapore, het Verenigd Koninkrijk en de Verenigde Staten. De winkel moet ook de valuta van dat land gebruiken. WCPOS heeft geen landenbeperking."
+          "answer": "Per 2027-01-01 winkels in tien landen: Australië, Canada, Finland, Ierland, Luxemburg, Nederland, Nieuw-Zeeland, Singapore, het Verenigd Koninkrijk en de Verenigde Staten (inclusief Puerto Rico). De winkel moet ook de valuta van dat land gebruiken. WCPOS heeft geen landenbeperking."
         },
         "offline": {
           "question": "Werkt de POS van WooCommerce offline?",
@@ -2355,7 +2355,7 @@
         },
         "devices": {
           "question": "Op welke apparaten werkt de POS van WooCommerce?",
-          "answer": "WooCommerce beschrijft zijn POS als ontworpen voor tablets — iPad en Android-tablets — in de mobiele WooCommerce-app. WCPOS werkt in elke moderne browser, als desktopapps voor Windows, macOS en Linux en als iOS- en Android-apps (bèta)."
+          "answer": "De POS van WooCommerce werkt op iPad, iPhone en Android-tablets, in de mobiele WooCommerce-app. Hij werkt nog niet op Android-telefoons. WCPOS werkt in elke moderne browser, als desktopapps voor Windows, macOS en Linux en als iOS- en Android-apps (bèta)."
         },
         "tapToPay": {
           "question": "Ondersteunt WCPOS Tap to Pay?",
@@ -2367,7 +2367,7 @@
         }
       },
       "footer": {
-        "factsDated": "Feiten over de POS van WooCommerce geverifieerd op 2026-10-06 aan de hand van WooCommerce's eigen pagina's (de POS-documentatie, de POS-pagina en de WooPayments-kostenpagina); WCPOS-feiten komen van wcpos.com en hebben betrekking op WCPOS 2.0, uitgebracht op 2026-11-09, waarvoor zowel de app als de plugin op versie 2.0 moeten staan.",
+        "factsDated": "Feiten over de POS van WooCommerce geverifieerd op 2026-10-06 aan de hand van WooCommerce's eigen pagina's (de POS-documentatie, de POS-pagina en de WooPayments-kostenpagina), landen en apparaten opnieuw gecontroleerd op 2027-01-01; WCPOS-feiten komen van wcpos.com en hebben betrekking op WCPOS 2.0, uitgebracht op 2026-11-09, waarvoor zowel de app als de plugin op versie 2.0 moeten staan.",
         "corrections": "Een fout gezien? Mail naar support@wcpos.com — we corrigeren snel en leggen elke wijziging vast."
       }
     },

@@ -1958,7 +1958,7 @@
       },
       "woocommerceCard": {
         "title": "WCPOS vs WooCommerce 官方 POS",
-        "description": "WooCommerce 官方 POS 在其移动应用内免费，专为 10 个国家的平板设计，没有离线模式；WCPOS 可在浏览器、桌面和移动应用中运行，现金销售可离线进行。",
+        "description": "WooCommerce 官方 POS 在其移动应用内免费，面向 10 个国家的平板和 iPhone，没有离线模式；WCPOS 可在浏览器、桌面和移动应用中运行，现金销售可离线进行。",
         "cta": "阅读对比"
       },
       "squareCard": {
@@ -2230,11 +2230,11 @@
       "shortAnswer": {
         "title": "简短结论",
         "wcpos": "WCPOS 可在任何现代浏览器、Windows、macOS 和 Linux 桌面应用以及 iOS 和 Android 应用（测试版）中运行。它采用离线优先设计，免费版不限制商品、订单或客户数量；Pro 版通过一次性付款提供多店铺管理、刷卡终端集成和你店铺的其他 WooCommerce 支付网关，到期后功能也永不关闭。",
-        "woocommerce": "WooCommerce 官方 POS 位于 WooCommerce 移动应用（“WooCommerce: Store & POS”）中。POS 软件免费，由 WooCommerce 自己开发，接受现金，也通过 WooPayments 或 Stripe 配合 Bluetooth 读卡器接受银行卡支付。它专为平板设计，面向 10 个国家的店铺开放，不能销售订阅商品或可下载商品，没有离线模式，目前尚不支持多地点。"
+        "woocommerce": "WooCommerce 官方 POS 位于 WooCommerce 移动应用（“WooCommerce: Store & POS”）中。POS 软件免费，由 WooCommerce 自己开发，接受现金，也通过 WooPayments 或 Stripe 配合 Bluetooth 读卡器接受银行卡支付。它可在平板和 iPhone 上运行，面向 10 个国家的店铺开放，不能销售订阅商品或可下载商品，没有离线模式，目前尚不支持多地点。"
       },
       "glance": {
         "title": "一览对比",
-        "caption": "WooCommerce 官方 POS 信息已于 2026-10-06 在 woocommerce.com 核实；WCPOS 信息来自 wcpos.com/pro。",
+        "caption": "WooCommerce 官方 POS 信息已于 2026-10-06 在 woocommerce.com 核实，国家和设备已于 2027-01-01 再次核实；WCPOS 信息来自 wcpos.com/pro。",
         "colWcpos": "WCPOS",
         "colWoocommerce": "WooCommerce 官方 POS",
         "rows": {
@@ -2246,12 +2246,12 @@
           "devices": {
             "label": "设备",
             "wcpos": "网页、桌面应用（Windows、macOS 和 Linux）、iOS 和 Android 应用（测试版）；设备和收银员数量不限，免费版提供一个收银台，Pro 版提供更多收银台",
-            "woocommerce": "专为平板设计——iPad 和 Android 平板"
+            "woocommerce": "iPad、iPhone 和 Android 平板；暂不支持 Android 手机"
           },
           "countries": {
             "label": "国家",
             "wcpos": "无国家限制",
-            "woocommerce": "10 个国家：澳大利亚、加拿大、芬兰、爱尔兰、卢森堡、荷兰、新西兰、新加坡、英国、美国——且店铺必须使用所在国家的货币"
+            "woocommerce": "10 个国家：澳大利亚、加拿大、芬兰、爱尔兰、卢森堡、荷兰、新西兰、新加坡、英国、美国（包括波多黎各）——且店铺必须使用所在国家的货币"
           },
           "price": {
             "label": "价格",
@@ -2292,7 +2292,7 @@
       },
       "devices": {
         "title": "在哪里可以使用？",
-        "woocommerce": "WooCommerce 的 POS 是 WooCommerce 移动应用的一种模式。WooCommerce 称其专为平板设计——iPad 和 Android 平板——面向 10 个国家的店铺开放：澳大利亚、加拿大、芬兰、爱尔兰、卢森堡、荷兰、新西兰、新加坡、英国和美国，且店铺必须使用所在国家的货币。",
+        "woocommerce": "WooCommerce 的 POS 是 WooCommerce 移动应用的一种模式。它可在 iPad、iPhone 和 Android 平板上运行，暂不支持 Android 手机，面向 10 个国家的店铺开放：澳大利亚、加拿大、芬兰、爱尔兰、卢森堡、荷兰、新西兰、新加坡、英国和美国（包括波多黎各），且店铺必须使用所在国家的货币。",
         "wcpos": "WCPOS 可在任何现代浏览器、Windows、macOS 和 Linux 桌面应用以及 iOS 和 Android 应用（测试版）中运行，每个许可证的设备和收银员数量不限。用你柜台上已有的电脑、平板，或者两者一起使用。"
       },
       "payments": {
@@ -2311,9 +2311,9 @@
       },
       "limits": {
         "title": "WooCommerce 的 POS（目前）做不到什么",
-        "intro": "截至 2026-10-06 经核实，WooCommerce 的 POS 有以下限制：",
-        "tablets": "专为平板设计：iPad 和 Android 平板。",
-        "countries": "仅面向以下 10 个国家的店铺：澳大利亚、加拿大、芬兰、爱尔兰、卢森堡、荷兰、新西兰、新加坡、英国和美国，且店铺必须使用所在国家的货币。",
+        "intro": "截至 2026-10-06 经核实（国家和设备已于 2027-01-01 再次核实），WooCommerce 的 POS 有以下限制：",
+        "tablets": "暂不支持 Android 手机：可在 iPad、iPhone 和 Android 平板上运行。",
+        "countries": "仅面向以下 10 个国家的店铺：澳大利亚、加拿大、芬兰、爱尔兰、卢森堡、荷兰、新西兰、新加坡、英国和美国（包括波多黎各），且店铺必须使用所在国家的货币。",
         "products": "不销售订阅商品或可下载商品。",
         "offline": "无离线模式：需要有效的互联网连接。",
         "multiLocation": "目前尚不支持多地点。",
@@ -2326,7 +2326,7 @@
         "price": "它的 POS 软件免费，无需任何许可证——WCPOS Pro 至少要 $129。",
         "official": "它由 WooCommerce 自己开发，就在你可能已经用来管理店铺的 WooCommerce 移动应用中。",
         "wooPayments": "原生 WooPayments 线下支付，费率低于 WooPayments 线上支付（美国线下为 2.70% + $0.10，线上为 2.90% + $0.30）。WCPOS 没有 WooPayments 线下支付集成。",
-        "outro": "如果你的店铺位于其支持的 10 个国家之一并使用该国货币，使用平板销售，通过 WooPayments 或 Stripe 接受银行卡，并且不需要离线模式、多地点或在收银台销售订阅商品和可下载商品，WooCommerce 的 POS 是免费软件，可能就足够了。"
+        "outro": "如果你的店铺位于其支持的 10 个国家之一并使用该国货币，使用平板或 iPhone 销售，通过 WooPayments 或 Stripe 接受银行卡，并且不需要离线模式、多地点或在收银台销售订阅商品和可下载商品，WooCommerce 的 POS 是免费软件，可能就足够了。"
       },
       "choose": {
         "title": "你该选哪一个？",
@@ -2336,7 +2336,7 @@
         },
         "woocommerce": {
           "title": "选择 WooCommerce 的 POS，如果：",
-          "body": "你的店铺位于其支持的 10 个国家之一并使用该国货币，使用 iPad 或 Android 平板销售，通过 WooPayments 或 Stripe 接受银行卡，并且不需要离线模式、多地点或其他支付网关。"
+          "body": "你的店铺位于其支持的 10 个国家之一并使用该国货币，使用 iPad、iPhone 或 Android 平板销售，通过 WooPayments 或 Stripe 接受银行卡，并且不需要离线模式、多地点或其他支付网关。"
         }
       },
       "faq": {
@@ -2347,7 +2347,7 @@
         },
         "countries": {
           "question": "WooCommerce 的 POS 支持哪些国家？",
-          "answer": "截至 2026-10-06，面向以下 10 个国家的店铺：澳大利亚、加拿大、芬兰、爱尔兰、卢森堡、荷兰、新西兰、新加坡、英国和美国。店铺还必须使用所在国家的货币。WCPOS 没有国家限制。"
+          "answer": "截至 2027-01-01，面向以下 10 个国家的店铺：澳大利亚、加拿大、芬兰、爱尔兰、卢森堡、荷兰、新西兰、新加坡、英国和美国（包括波多黎各）。店铺还必须使用所在国家的货币。WCPOS 没有国家限制。"
         },
         "offline": {
           "question": "WooCommerce 的 POS 支持离线使用吗？",
@@ -2355,7 +2355,7 @@
         },
         "devices": {
           "question": "WooCommerce 的 POS 可在哪些设备上运行？",
-          "answer": "WooCommerce 称其移动应用中的 POS 专为平板设计——iPad 和 Android 平板。WCPOS 可在任何现代浏览器、Windows、macOS 和 Linux 桌面应用以及 iOS 和 Android 应用（测试版）中运行。"
+          "answer": "WooCommerce 的 POS 在其移动应用中运行，支持 iPad、iPhone 和 Android 平板，暂不支持 Android 手机。WCPOS 可在任何现代浏览器、Windows、macOS 和 Linux 桌面应用以及 iOS 和 Android 应用（测试版）中运行。"
         },
         "tapToPay": {
           "question": "WCPOS 支持 Tap to Pay 吗？",
@@ -2367,7 +2367,7 @@
         }
       },
       "footer": {
-        "factsDated": "有关 WooCommerce 官方 POS 的信息已于 2026-10-06 对照 WooCommerce 自身的页面（POS 文档、POS 页面和 WooPayments 费用页面）核实；WCPOS 的信息来自 wcpos.com。WCPOS 信息适用于 2026-11-09 发布的 WCPOS 2.0，应用和插件均需为 2.0 版本。",
+        "factsDated": "有关 WooCommerce 官方 POS 的信息已于 2026-10-06 对照 WooCommerce 自身的页面（POS 文档、POS 页面和 WooPayments 费用页面）核实，国家和设备已于 2027-01-01 再次核实；WCPOS 的信息来自 wcpos.com。WCPOS 信息适用于 2026-11-09 发布的 WCPOS 2.0，应用和插件均需为 2.0 版本。",
         "corrections": "发现错误？发邮件到 support@wcpos.com——我们会尽快更正并记录每次修改。"
       }
     },

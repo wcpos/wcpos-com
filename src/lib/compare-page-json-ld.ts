@@ -9,7 +9,7 @@ import type { Locale } from '@/i18n/config'
  */
 export const COMPARE_FACTS_VERIFIED = {
   'oliver-pos': '2026-07-08',
-  'woocommerce-pos': '2026-10-06',
+  'woocommerce-pos': '2027-01-01',
   square: '2026-11-18',
   jovvie: '2026-07-09',
   vitepos: '2026-10-07',

@@ -111,7 +111,7 @@ describe('WoocommerceComparePage', () => {
       'https://wcpos.com/compare/woocommerce-pos'
     )
     expect(webPage['@type']).toBe('WebPage')
-    expect(webPage.dateModified).toBe('2026-10-06')
+    expect(webPage.dateModified).toBe('2027-01-01')
     expect(webPage.url).toMatch(/\/compare\/woocommerce-pos$/)
   })
 

@@ -1958,7 +1958,7 @@
       },
       "woocommerceCard": {
         "title": "WCPOS vs WooCommerce 공식 POS",
-        "description": "WooCommerce 공식 POS는 모바일 앱에서 무료이고 10개국 태블릿용이며 오프라인 모드가 없습니다. WCPOS는 브라우저, 데스크톱, 모바일 앱에서 작동하며 현금 판매는 오프라인에서도 가능합니다.",
+        "description": "WooCommerce 공식 POS는 모바일 앱에서 무료이고 10개국의 태블릿과 iPhone용이며 오프라인 모드가 없습니다. WCPOS는 브라우저, 데스크톱, 모바일 앱에서 작동하며 현금 판매는 오프라인에서도 가능합니다.",
         "cta": "비교 읽기"
       },
       "squareCard": {
@@ -2230,11 +2230,11 @@
       "shortAnswer": {
         "title": "간단한 결론",
         "wcpos": "WCPOS는 모든 최신 브라우저, Windows, macOS와 Linux 데스크톱 앱, iOS와 Android 앱(베타)에서 작동합니다. 오프라인 우선으로 설계되었고 무료 버전에는 제품, 주문, 고객 수에 제한이 없습니다. Pro는 일회성 결제로 다중 매장 관리, 카드 단말기 연동, 매장의 다른 WooCommerce 결제 게이트웨이를 추가하며, 만료 후에도 기능이 꺼지지 않습니다.",
-        "woocommerce": "WooCommerce 공식 POS는 WooCommerce 모바일 앱(“WooCommerce: Store & POS”)에 들어 있습니다. POS 소프트웨어는 무료이며 WooCommerce가 직접 만들었고, 현금과 함께 Bluetooth 카드 리더기를 사용한 WooPayments 또는 Stripe 카드 결제를 받습니다. 태블릿용으로 설계되었으며 10개국의 매장에서 이용할 수 있습니다. 구독 상품이나 다운로드 상품을 판매하지 못하고 오프라인 모드가 없으며 다중 위치는 아직 지원하지 않습니다."
+        "woocommerce": "WooCommerce 공식 POS는 WooCommerce 모바일 앱(“WooCommerce: Store & POS”)에 들어 있습니다. POS 소프트웨어는 무료이며 WooCommerce가 직접 만들었고, 현금과 함께 Bluetooth 카드 리더기를 사용한 WooPayments 또는 Stripe 카드 결제를 받습니다. 태블릿과 iPhone에서 작동하며 10개국의 매장에서 이용할 수 있습니다. 구독 상품이나 다운로드 상품을 판매하지 못하고 오프라인 모드가 없으며 다중 위치는 아직 지원하지 않습니다."
       },
       "glance": {
         "title": "한눈에 보기",
-        "caption": "WooCommerce 공식 POS 정보는 2026-10-06에 woocommerce.com에서 확인했으며, WCPOS 정보는 wcpos.com/pro 기준입니다.",
+        "caption": "WooCommerce 공식 POS 정보는 2026-10-06에 woocommerce.com에서 확인했고 국가와 기기는 2027-01-01에 다시 확인했으며, WCPOS 정보는 wcpos.com/pro 기준입니다.",
         "colWcpos": "WCPOS",
         "colWoocommerce": "WooCommerce 공식 POS",
         "rows": {
@@ -2246,12 +2246,12 @@
           "devices": {
             "label": "기기",
             "wcpos": "웹, 데스크톱 앱(Windows, macOS와 Linux), iOS와 Android 앱(베타); 기기와 계산원 무제한, 무료 버전은 계산대 1대, Pro는 추가 계산대 지원",
-            "woocommerce": "태블릿용으로 설계 — iPad와 Android 태블릿"
+            "woocommerce": "iPad, iPhone, Android 태블릿(Android 휴대폰은 아직 미지원)"
           },
           "countries": {
             "label": "국가",
             "wcpos": "국가 제한 없음",
-            "woocommerce": "10개국: 호주, 캐나다, 핀란드, 아일랜드, 룩셈부르크, 네덜란드, 뉴질랜드, 싱가포르, 영국, 미국 — 매장은 해당 국가의 통화를 사용해야 합니다"
+            "woocommerce": "10개국: 호주, 캐나다, 핀란드, 아일랜드, 룩셈부르크, 네덜란드, 뉴질랜드, 싱가포르, 영국, 미국(푸에르토리코 포함) — 매장은 해당 국가의 통화를 사용해야 합니다"
           },
           "price": {
             "label": "가격",
@@ -2292,7 +2292,7 @@
       },
       "devices": {
         "title": "어디에서 사용할 수 있나요?",
-        "woocommerce": "WooCommerce의 POS는 WooCommerce 모바일 앱의 한 모드입니다. WooCommerce는 이를 iPad와 Android 태블릿용으로 설계되었다고 설명하며, 호주, 캐나다, 핀란드, 아일랜드, 룩셈부르크, 네덜란드, 뉴질랜드, 싱가포르, 영국, 미국의 10개국에서 해당 국가의 통화를 사용하는 매장에서 이용할 수 있습니다.",
+        "woocommerce": "WooCommerce의 POS는 WooCommerce 모바일 앱의 한 모드입니다. iPad, iPhone, Android 태블릿에서 작동하고 Android 휴대폰은 아직 지원하지 않으며, 호주, 캐나다, 핀란드, 아일랜드, 룩셈부르크, 네덜란드, 뉴질랜드, 싱가포르, 영국, 미국(푸에르토리코 포함)의 10개국에서 해당 국가의 통화를 사용하는 매장에서 이용할 수 있습니다.",
         "wcpos": "WCPOS는 모든 최신 브라우저, Windows, macOS와 Linux 데스크톱 앱, iOS와 Android 앱(베타)에서 작동하며 라이선스당 기기와 계산원 수에 제한이 없습니다. 이미 계산대에 있는 컴퓨터나 태블릿, 또는 둘 다 사용하세요."
       },
       "payments": {
@@ -2311,9 +2311,9 @@
       },
       "limits": {
         "title": "WooCommerce의 POS가 (아직) 하지 못하는 것",
-        "intro": "2026-10-06에 확인한 WooCommerce 공식 POS의 제한 사항은 다음과 같습니다:",
-        "tablets": "태블릿용으로 설계: iPad와 Android 태블릿.",
-        "countries": "다음 10개국의 매장만: 호주, 캐나다, 핀란드, 아일랜드, 룩셈부르크, 네덜란드, 뉴질랜드, 싱가포르, 영국, 미국. 매장은 해당 국가의 통화를 사용해야 합니다.",
+        "intro": "2026-10-06에 확인한(국가와 기기는 2027-01-01에 다시 확인) WooCommerce 공식 POS의 제한 사항은 다음과 같습니다:",
+        "tablets": "Android 휴대폰은 아직 미지원: iPad, iPhone, Android 태블릿에서 작동합니다.",
+        "countries": "다음 10개국의 매장만: 호주, 캐나다, 핀란드, 아일랜드, 룩셈부르크, 네덜란드, 뉴질랜드, 싱가포르, 영국, 미국(푸에르토리코 포함). 매장은 해당 국가의 통화를 사용해야 합니다.",
         "products": "구독 상품이나 다운로드 상품은 판매할 수 없음.",
         "offline": "오프라인 모드 없음: 활성 인터넷 연결이 필요합니다.",
         "multiLocation": "다중 위치는 아직 지원하지 않습니다.",
@@ -2326,7 +2326,7 @@
         "price": "POS 소프트웨어는 라이선스 비용 없이 무료입니다 — WCPOS Pro는 $129 이상입니다.",
         "official": "WooCommerce가 직접 만들었으며 이미 매장 운영에 사용 중일 수 있는 WooCommerce 모바일 앱에 들어 있습니다.",
         "wooPayments": "WooPayments의 기본 대면 결제를 지원하며 WooPayments 온라인 결제보다 요율이 낮습니다(미국에서는 대면 2.70% + $0.10, 온라인 2.90% + $0.30). WCPOS에는 WooPayments 대면 결제 연동이 없습니다.",
-        "outro": "매장이 지원 대상 10개국 중 하나에 있고 해당 국가의 통화를 사용하며 태블릿으로 판매하며 WooPayments 또는 Stripe로 카드를 받고 오프라인 모드, 다중 위치 또는 계산대에서 구독 상품과 다운로드 상품 판매가 필요 없다면 WooCommerce의 POS는 무료 소프트웨어이며 그것만으로 충분할 수 있습니다."
+        "outro": "매장이 지원 대상 10개국 중 하나에 있고 해당 국가의 통화를 사용하며 태블릿이나 iPhone으로 판매하며 WooPayments 또는 Stripe로 카드를 받고 오프라인 모드, 다중 위치 또는 계산대에서 구독 상품과 다운로드 상품 판매가 필요 없다면 WooCommerce의 POS는 무료 소프트웨어이며 그것만으로 충분할 수 있습니다."
       },
       "choose": {
         "title": "무엇을 선택해야 할까요?",
@@ -2336,7 +2336,7 @@
         },
         "woocommerce": {
           "title": "이런 경우 WooCommerce의 POS를 선택하세요:",
-          "body": "매장이 지원 대상 10개국 중 하나에 있고 해당 국가의 통화를 사용하며 iPad 또는 Android 태블릿으로 판매하며 WooPayments 또는 Stripe로 카드를 받고 오프라인 모드, 다중 위치 또는 다른 결제 게이트웨이가 필요 없다면."
+          "body": "매장이 지원 대상 10개국 중 하나에 있고 해당 국가의 통화를 사용하며 iPad, iPhone 또는 Android 태블릿으로 판매하며 WooPayments 또는 Stripe로 카드를 받고 오프라인 모드, 다중 위치 또는 다른 결제 게이트웨이가 필요 없다면."
         }
       },
       "faq": {
@@ -2347,7 +2347,7 @@
         },
         "countries": {
           "question": "WooCommerce의 POS는 어느 국가를 지원하나요?",
-          "answer": "2026-10-06 기준, 호주, 캐나다, 핀란드, 아일랜드, 룩셈부르크, 네덜란드, 뉴질랜드, 싱가포르, 영국, 미국의 10개국 매장에서 이용할 수 있습니다. 매장은 해당 국가의 통화도 사용해야 합니다. WCPOS에는 국가 제한이 없습니다."
+          "answer": "2027-01-01 기준, 호주, 캐나다, 핀란드, 아일랜드, 룩셈부르크, 네덜란드, 뉴질랜드, 싱가포르, 영국, 미국(푸에르토리코 포함)의 10개국 매장에서 이용할 수 있습니다. 매장은 해당 국가의 통화도 사용해야 합니다. WCPOS에는 국가 제한이 없습니다."
         },
         "offline": {
           "question": "WooCommerce의 POS는 오프라인에서 작동하나요?",
@@ -2355,7 +2355,7 @@
         },
         "devices": {
           "question": "WooCommerce의 POS는 어떤 기기에서 작동하나요?",
-          "answer": "WooCommerce는 모바일 앱 안의 POS가 iPad와 Android 태블릿용으로 설계되었다고 설명합니다. WCPOS는 모든 최신 브라우저, Windows, macOS와 Linux 데스크톱 앱, iOS와 Android 앱(베타)에서 작동합니다."
+          "answer": "WooCommerce의 POS는 WooCommerce 모바일 앱의 기능으로, iPad, iPhone, Android 태블릿에서 작동합니다. Android 휴대폰은 아직 지원하지 않습니다. WCPOS는 모든 최신 브라우저, Windows, macOS와 Linux 데스크톱 앱, iOS와 Android 앱(베타)에서 작동합니다."
         },
         "tapToPay": {
           "question": "WCPOS는 Tap to Pay를 지원하나요?",
@@ -2367,7 +2367,7 @@
         }
       },
       "footer": {
-        "factsDated": "WooCommerce의 POS에 관한 정보는 2026-10-06에 WooCommerce 자체 페이지(POS 문서, POS 페이지, WooPayments 수수료 페이지)에서 확인했습니다. WCPOS 정보는 wcpos.com에서 가져왔습니다. WCPOS 정보는 2026-11-09에 출시된 WCPOS 2.0 기준이며, 앱과 플러그인 모두 버전 2.0이어야 합니다.",
+        "factsDated": "WooCommerce의 POS에 관한 정보는 2026-10-06에 WooCommerce 자체 페이지(POS 문서, POS 페이지, WooPayments 수수료 페이지)에서 확인했고, 국가와 기기는 2027-01-01에 다시 확인했습니다. WCPOS 정보는 wcpos.com에서 가져왔습니다. WCPOS 정보는 2026-11-09에 출시된 WCPOS 2.0 기준이며, 앱과 플러그인 모두 버전 2.0이어야 합니다.",
         "corrections": "오류를 발견하셨나요? support@wcpos.com으로 알려 주세요. 빠르게 수정하고 모든 변경을 기록합니다."
       }
     },

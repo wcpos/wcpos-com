@@ -1958,7 +1958,7 @@
       },
       "woocommerceCard": {
         "title": "WCPOS vs el TPV oficial de WooCommerce",
-        "description": "El TPV de WooCommerce es gratuito en su aplicación móvil, para tabletas en diez países, sin modo sin conexión; WCPOS funciona en cualquier navegador y en escritorio, iOS y Android, y vende en efectivo sin conexión.",
+        "description": "El TPV de WooCommerce es gratuito en su aplicación móvil, para tabletas y iPhone en diez países, sin modo sin conexión; WCPOS funciona en cualquier navegador y en escritorio, iOS y Android, y vende en efectivo sin conexión.",
         "cta": "Leer la comparativa"
       },
       "squareCard": {
@@ -2230,11 +2230,11 @@
       "shortAnswer": {
         "title": "La respuesta corta",
         "wcpos": "WCPOS funciona en cualquier navegador moderno, como aplicación de escritorio para Windows, macOS y Linux y como aplicación para iOS y Android (beta). Está diseñado para funcionar primero sin conexión, su versión gratuita no tiene topes de productos, pedidos ni clientes, y Pro añade gestión multitienda, integraciones con terminales de tarjeta y las demás pasarelas de pago de WooCommerce de su tienda mediante un pago único que nunca desactiva las funciones.",
-        "woocommerce": "El TPV oficial de WooCommerce está dentro de la aplicación móvil de WooCommerce (“WooCommerce: Store & POS”). El software de TPV es gratuito, lo desarrolla el propio WooCommerce y acepta efectivo, además de tarjetas mediante WooPayments o Stripe con un lector de tarjetas Bluetooth. Está diseñado para tabletas, está disponible para tiendas de diez países, no vende suscripciones ni productos descargables, no tiene modo sin conexión y todavía no admite varias ubicaciones."
+        "woocommerce": "El TPV oficial de WooCommerce está dentro de la aplicación móvil de WooCommerce (“WooCommerce: Store & POS”). El software de TPV es gratuito, lo desarrolla el propio WooCommerce y acepta efectivo, además de tarjetas mediante WooPayments o Stripe con un lector de tarjetas Bluetooth. Funciona en tabletas y iPhone, está disponible para tiendas de diez países, no vende suscripciones ni productos descargables, no tiene modo sin conexión y todavía no admite varias ubicaciones."
       },
       "glance": {
         "title": "De un vistazo",
-        "caption": "Datos del TPV de WooCommerce verificados el 2026-10-06 en woocommerce.com; datos de WCPOS procedentes de wcpos.com/pro.",
+        "caption": "Datos del TPV de WooCommerce verificados el 2026-10-06 en woocommerce.com, países y dispositivos comprobados de nuevo el 2027-01-01; datos de WCPOS procedentes de wcpos.com/pro.",
         "colWcpos": "WCPOS",
         "colWoocommerce": "TPV de WooCommerce (oficial)",
         "rows": {
@@ -2246,12 +2246,12 @@
           "devices": {
             "label": "Dispositivos",
             "wcpos": "Web, aplicaciones de escritorio (Windows, macOS y Linux), aplicaciones para iOS y Android (beta); dispositivos y cajeros ilimitados, una caja en la versión gratuita, más con Pro",
-            "woocommerce": "Diseñado para tabletas — iPad y tabletas Android"
+            "woocommerce": "iPad, iPhone y tabletas Android; todavía no en teléfonos Android"
           },
           "countries": {
             "label": "Países",
             "wcpos": "Sin restricciones por país",
-            "woocommerce": "10 países: Australia, Canadá, Finlandia, Irlanda, Luxemburgo, Países Bajos, Nueva Zelanda, Singapur, Reino Unido, Estados Unidos — y la tienda debe utilizar la moneda de ese país"
+            "woocommerce": "10 países: Australia, Canadá, Finlandia, Irlanda, Luxemburgo, Países Bajos, Nueva Zelanda, Singapur, Reino Unido, Estados Unidos (incluido Puerto Rico) — y la tienda debe utilizar la moneda de ese país"
           },
           "price": {
             "label": "Precio",
@@ -2292,7 +2292,7 @@
       },
       "devices": {
         "title": "¿Dónde puede usarlo?",
-        "woocommerce": "El TPV de WooCommerce es un modo de la aplicación móvil de WooCommerce. WooCommerce lo describe como diseñado para tabletas — iPad y tabletas Android — y está disponible para tiendas de diez países: Australia, Canadá, Finlandia, Irlanda, Luxemburgo, los Países Bajos, Nueva Zelanda, Singapur, el Reino Unido y Estados Unidos, siempre que las tiendas utilicen la moneda de su país.",
+        "woocommerce": "El TPV de WooCommerce es un modo de la aplicación móvil de WooCommerce. Funciona en iPad, iPhone y tabletas Android, todavía no en teléfonos Android, y está disponible para tiendas de diez países: Australia, Canadá, Finlandia, Irlanda, Luxemburgo, los Países Bajos, Nueva Zelanda, Singapur, el Reino Unido y Estados Unidos (incluido Puerto Rico), siempre que las tiendas utilicen la moneda de su país.",
         "wcpos": "WCPOS funciona en cualquier navegador moderno, como aplicación de escritorio para Windows, macOS y Linux y como aplicación para iOS y Android (beta), con dispositivos y cajeros ilimitados por licencia. Use el ordenador que ya tiene en el mostrador, una tableta o ambos."
       },
       "payments": {
@@ -2311,9 +2311,9 @@
       },
       "limits": {
         "title": "Lo que el TPV de WooCommerce (todavía) no hace",
-        "intro": "Según lo verificado el 2026-10-06, el TPV de WooCommerce tiene estas limitaciones:",
-        "tablets": "Diseñado para tabletas: iPad y tabletas Android.",
-        "countries": "Solo tiendas en diez países: Australia, Canadá, Finlandia, Irlanda, Luxemburgo, los Países Bajos, Nueva Zelanda, Singapur, el Reino Unido y Estados Unidos, siempre que las tiendas utilicen la moneda de su país.",
+        "intro": "Según lo verificado el 2026-10-06 (países y dispositivos comprobados de nuevo el 2027-01-01), el TPV de WooCommerce tiene estas limitaciones:",
+        "tablets": "Todavía no en teléfonos Android: funciona en iPad, iPhone y tabletas Android.",
+        "countries": "Solo tiendas en diez países: Australia, Canadá, Finlandia, Irlanda, Luxemburgo, los Países Bajos, Nueva Zelanda, Singapur, el Reino Unido y Estados Unidos (incluido Puerto Rico), siempre que las tiendas utilicen la moneda de su país.",
         "products": "No admite suscripciones ni productos descargables.",
         "offline": "Sin modo sin conexión: requiere una conexión activa a internet.",
         "multiLocation": "Todavía no admite varias ubicaciones.",
@@ -2326,7 +2326,7 @@
         "price": "Su software de TPV es gratuito, sin necesidad de licencia — WCPOS Pro cuesta $129 o más.",
         "official": "Lo desarrolla el propio WooCommerce, dentro de la aplicación móvil de WooCommerce que quizá ya use para gestionar su tienda.",
         "wooPayments": "Pagos presenciales nativos con WooPayments, a una tarifa inferior a la de WooPayments en línea (en Estados Unidos, 2.70% + $0.10 frente a 2.90% + $0.30). WCPOS no tiene integración con WooPayments para pagos presenciales.",
-        "outro": "Si su tienda está en uno de sus diez países y utiliza la moneda de ese país, vende desde una tableta, acepta tarjetas mediante WooPayments o Stripe y no necesita un modo sin conexión, varias ubicaciones ni vender suscripciones y productos descargables en la caja, el TPV de WooCommerce es software gratuito y puede ser todo lo que necesite."
+        "outro": "Si su tienda está en uno de sus diez países y utiliza la moneda de ese país, vende desde una tableta o un iPhone, acepta tarjetas mediante WooPayments o Stripe y no necesita un modo sin conexión, varias ubicaciones ni vender suscripciones y productos descargables en la caja, el TPV de WooCommerce es software gratuito y puede ser todo lo que necesite."
       },
       "choose": {
         "title": "¿Cuál debería elegir?",
@@ -2336,7 +2336,7 @@
         },
         "woocommerce": {
           "title": "Elija el TPV de WooCommerce si:",
-          "body": "Su tienda está en uno de sus diez países y utiliza la moneda de ese país, vende desde un iPad o una tableta Android, acepta tarjetas mediante WooPayments o Stripe y no necesita un modo sin conexión, varias ubicaciones ni otras pasarelas de pago."
+          "body": "Su tienda está en uno de sus diez países y utiliza la moneda de ese país, vende desde un iPad, un iPhone o una tableta Android, acepta tarjetas mediante WooPayments o Stripe y no necesita un modo sin conexión, varias ubicaciones ni otras pasarelas de pago."
         }
       },
       "faq": {
@@ -2347,7 +2347,7 @@
         },
         "countries": {
           "question": "¿En qué países funciona el TPV de WooCommerce?",
-          "answer": "A fecha de 2026-10-06, tiendas en diez países: Australia, Canadá, Finlandia, Irlanda, Luxemburgo, los Países Bajos, Nueva Zelanda, Singapur, el Reino Unido y Estados Unidos. La tienda también debe utilizar la moneda de ese país. WCPOS no tiene restricciones por país."
+          "answer": "A fecha de 2027-01-01, tiendas en diez países: Australia, Canadá, Finlandia, Irlanda, Luxemburgo, los Países Bajos, Nueva Zelanda, Singapur, el Reino Unido y Estados Unidos (incluido Puerto Rico). La tienda también debe utilizar la moneda de ese país. WCPOS no tiene restricciones por país."
         },
         "offline": {
           "question": "¿Funciona sin conexión el TPV de WooCommerce?",
@@ -2355,7 +2355,7 @@
         },
         "devices": {
           "question": "¿En qué dispositivos funciona el TPV de WooCommerce?",
-          "answer": "WooCommerce describe su TPV como diseñado para tabletas — iPad y tabletas Android — dentro de la aplicación móvil de WooCommerce. WCPOS funciona en cualquier navegador moderno, como aplicación de escritorio para Windows, macOS y Linux y como aplicación para iOS y Android (beta)."
+          "answer": "El TPV de WooCommerce funciona en iPad, iPhone y tabletas Android, dentro de la aplicación móvil de WooCommerce. Todavía no funciona en teléfonos Android. WCPOS funciona en cualquier navegador moderno, como aplicación de escritorio para Windows, macOS y Linux y como aplicación para iOS y Android (beta)."
         },
         "tapToPay": {
           "question": "¿Admite WCPOS Tap to Pay?",
@@ -2367,7 +2367,7 @@
         }
       },
       "footer": {
-        "factsDated": "Datos sobre el TPV de WooCommerce verificados el 2026-10-06 con las propias páginas de WooCommerce (su documentación del TPV, su página del TPV y la página de comisiones de WooPayments); los datos de WCPOS proceden de wcpos.com y corresponden a WCPOS 2.0, publicado el 2026-11-09, que requiere que tanto la aplicación como el plugin estén en la versión 2.0.",
+        "factsDated": "Datos sobre el TPV de WooCommerce verificados el 2026-10-06 con las propias páginas de WooCommerce (su documentación del TPV, su página del TPV y la página de comisiones de WooPayments), países y dispositivos comprobados de nuevo el 2027-01-01; los datos de WCPOS proceden de wcpos.com y corresponden a WCPOS 2.0, publicado el 2026-11-09, que requiere que tanto la aplicación como el plugin estén en la versión 2.0.",
         "corrections": "¿Detecta un error? Escriba a support@wcpos.com — corregimos rápido y dejamos constancia de cada cambio."
       }
     },
