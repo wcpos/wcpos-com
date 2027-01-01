@@ -2215,7 +2215,7 @@
       },
       "footer": {
         "factsVerified": "Datos verificados el July 8, 2026 contra oliverpos.com/pricing, wordpress.org/plugins/woocommerce-pos/, wordpress.org/plugins/oliver-pos/ y wcpos.com. Los datos de WCPOS corresponden a WCPOS 2.0, publicado el 2026-11-09, que requiere que tanto la aplicación como el plugin estén en la versión 2.0.",
-        "corrections": "¿Detecta un error? Escriba a support@wcpos.com — corregimos rápido y dejamos constancia de cada cambio."
+        "corrections": "¿Detecta un error? Escriba a support@wcpos.com — corregimos rápido."
       }
     },
     "woocommerce": {
@@ -2230,11 +2230,11 @@
       "shortAnswer": {
         "title": "La respuesta corta",
         "wcpos": "WCPOS funciona en cualquier navegador moderno, como aplicación de escritorio para Windows, macOS y Linux y como aplicación para iOS y Android (beta). Está diseñado para funcionar primero sin conexión, su versión gratuita no tiene topes de productos, pedidos ni clientes, y Pro añade gestión multitienda, integraciones con terminales de tarjeta y las demás pasarelas de pago de WooCommerce de su tienda mediante un pago único que nunca desactiva las funciones.",
-        "woocommerce": "El TPV oficial de WooCommerce está dentro de la aplicación móvil de WooCommerce (“WooCommerce: Store & POS”). El software de TPV es gratuito, lo desarrolla el propio WooCommerce y acepta efectivo, además de tarjetas mediante WooPayments o Stripe con un lector de tarjetas Bluetooth. Funciona en tabletas y iPhone, está disponible para tiendas de diez países, no vende suscripciones ni productos descargables, no tiene modo sin conexión y todavía no admite varias ubicaciones."
+        "woocommerce": "El TPV oficial de WooCommerce está dentro de la aplicación móvil de WooCommerce (“WooCommerce: Store & POS”). El software de TPV es gratuito, lo desarrolla el propio WooCommerce y acepta efectivo, además de tarjetas mediante WooPayments o, en la mayoría de los países, Stripe, con un lector de tarjetas Bluetooth o, en algunos países, Tap to Pay. Funciona en tabletas y iPhone, está disponible para tiendas de diez países, no vende suscripciones ni productos descargables, no tiene modo sin conexión y todavía no admite varias ubicaciones."
       },
       "glance": {
         "title": "De un vistazo",
-        "caption": "Datos del TPV de WooCommerce verificados el 2026-10-06 en woocommerce.com, países y dispositivos comprobados de nuevo el 2027-01-01; datos de WCPOS procedentes de wcpos.com/pro.",
+        "caption": "Datos del TPV de WooCommerce verificados el 2026-10-06 en woocommerce.com, países, dispositivos y pagos comprobados de nuevo el 2027-01-01; datos de WCPOS procedentes de wcpos.com/pro.",
         "colWcpos": "WCPOS",
         "colWoocommerce": "TPV de WooCommerce (oficial)",
         "rows": {
@@ -2261,12 +2261,12 @@
           "cardPayments": {
             "label": "Pagos con tarjeta",
             "wcpos": "Gratuito: ventas en efectivo y ventas con tarjeta cobradas en su propio terminal de pago independiente, registradas en el pedido. Integraciones de terminales Pro: Stripe Terminal, SumUp, PayPal Reader (Zettle), Square Terminal, Mollie Terminal, Mercado Pago, PayArc, Windcave; Vipps MobilePay por código QR o notificación push",
-            "woocommerce": "WooPayments o Stripe, con un lector de tarjetas Bluetooth"
+            "woocommerce": "WooPayments o, en la mayoría de los países, Stripe, con un lector de tarjetas Bluetooth o, en algunos países, Tap to Pay"
           },
           "gateways": {
             "label": "Pasarelas de pago",
             "wcpos": "Efectivo y tarjetas en un terminal independiente en la versión gratuita; las demás pasarelas de pago de WooCommerce de su tienda con Pro",
-            "woocommerce": "Efectivo, además de WooPayments o Stripe para tarjetas"
+            "woocommerce": "Efectivo, además de WooPayments o Stripe (solo WooPayments en Canadá, Australia y Puerto Rico) para tarjetas"
           },
           "fees": {
             "label": "Comisiones por tarjeta",
@@ -2297,7 +2297,7 @@
       },
       "payments": {
         "title": "¿Cómo funcionan los pagos con tarjeta?",
-        "woocommerce": "El TPV de WooCommerce acepta efectivo y tarjetas mediante WooPayments o Stripe con un lector de tarjetas Bluetooth conectado a la tableta. Con WooPayments, los pagos presenciales con tarjeta cuestan menos que los realizados en línea: en Estados Unidos, 2.70% + $0.10 frente a 2.90% + $0.30 en línea. Un lector de tarjetas cuesta $5.00 / £5.00 por lector activo al mes.",
+        "woocommerce": "El TPV de WooCommerce acepta efectivo y tarjetas mediante WooPayments o Stripe (solo WooPayments en Canadá, Australia y Puerto Rico). Las tarjetas requieren un lector de tarjetas Bluetooth o Tap to Pay en iPhone, que funciona en Estados Unidos (no en Puerto Rico), el Reino Unido, Finlandia, Irlanda, Luxemburgo, los Países Bajos, Nueva Zelanda y Singapur. En Estados Unidos, Canadá y el Reino Unido, un teléfono Android puede servir de lector de tarjetas para una tableta Android. Con WooPayments, los pagos presenciales con tarjeta cuestan menos que los realizados en línea: en Estados Unidos, 2.70% + $0.10 frente a 2.90% + $0.30 en línea. Un lector de tarjetas cuesta $5.00 / £5.00 por lector activo al mes.",
         "wcpos": "WCPOS 2.0 tiene su propio proceso de pago: un panel de cobro junto al carrito acepta efectivo, registra los pagos con tarjeta realizados en un terminal independiente y puede dividir un pedido entre varios pagos. Con Pro, puede activar las demás pasarelas de pago de WooCommerce de su tienda en la caja y añadir integraciones con terminales de tarjeta para Stripe Terminal, SumUp, PayPal Reader (Zettle), Square Terminal, Mollie Terminal, Mercado Pago, PayArc y Windcave, además de Vipps MobilePay por código QR o notificación push, todas instaladas desde el catálogo de extensiones. Tap to Pay en iPhone y Android aún no está disponible en WCPOS; llegará en una actualización de la aplicación. WCPOS no admite pagos presenciales con WooPayments."
       },
       "pricing": {
@@ -2311,13 +2311,13 @@
       },
       "limits": {
         "title": "Lo que el TPV de WooCommerce (todavía) no hace",
-        "intro": "Según lo verificado el 2026-10-06 (países y dispositivos comprobados de nuevo el 2027-01-01), el TPV de WooCommerce tiene estas limitaciones:",
+        "intro": "Según lo verificado el 2026-10-06 (países, dispositivos y pagos comprobados de nuevo el 2027-01-01), el TPV de WooCommerce tiene estas limitaciones:",
         "tablets": "Todavía no en teléfonos Android: funciona en iPad, iPhone y tabletas Android.",
         "countries": "Solo tiendas en diez países: Australia, Canadá, Finlandia, Irlanda, Luxemburgo, los Países Bajos, Nueva Zelanda, Singapur, el Reino Unido y Estados Unidos (incluido Puerto Rico), siempre que las tiendas utilicen la moneda de su país.",
         "products": "No admite suscripciones ni productos descargables.",
         "offline": "Sin modo sin conexión: requiere una conexión activa a internet.",
         "multiLocation": "Todavía no admite varias ubicaciones.",
-        "gateways": "Los pagos con tarjeta requieren WooPayments o Stripe.",
+        "gateways": "Los pagos con tarjeta requieren WooPayments o, en la mayoría de los países, Stripe.",
         "outro": "WooCommerce sigue añadiendo funciones de TPV al núcleo de WooCommerce, así que cabe esperar que esta lista se acorte — al pie de la página figura cuándo se comprobó por última vez."
       },
       "woocommerceBetter": {
@@ -2326,17 +2326,17 @@
         "price": "Su software de TPV es gratuito, sin necesidad de licencia — WCPOS Pro cuesta $129 o más.",
         "official": "Lo desarrolla el propio WooCommerce, dentro de la aplicación móvil de WooCommerce que quizá ya use para gestionar su tienda.",
         "wooPayments": "Pagos presenciales nativos con WooPayments, a una tarifa inferior a la de WooPayments en línea (en Estados Unidos, 2.70% + $0.10 frente a 2.90% + $0.30). WCPOS no tiene integración con WooPayments para pagos presenciales.",
-        "outro": "Si su tienda está en uno de sus diez países y utiliza la moneda de ese país, vende desde una tableta o un iPhone, acepta tarjetas mediante WooPayments o Stripe y no necesita un modo sin conexión, varias ubicaciones ni vender suscripciones y productos descargables en la caja, el TPV de WooCommerce es software gratuito y puede ser todo lo que necesite."
+        "outro": "Si su tienda está en uno de sus diez países y utiliza la moneda de ese país, vende desde una tableta o un iPhone, acepta tarjetas mediante WooPayments o, en la mayoría de los países, Stripe y no necesita un modo sin conexión, varias ubicaciones ni vender suscripciones y productos descargables en la caja, el TPV de WooCommerce es software gratuito y puede ser todo lo que necesite."
       },
       "choose": {
         "title": "¿Cuál debería elegir?",
         "wcpos": {
           "title": "Elija WCPOS si:",
-          "body": "Su tienda está fuera de los diez países que admite el TPV de WooCommerce o no utiliza la moneda de su país, quiere una caja en un navegador web o en aplicaciones de escritorio para Windows, macOS y Linux, quiere seguir realizando ventas en efectivo sin conexión, gestiona más de una tienda, usa una pasarela de pago distinta de WooPayments o Stripe, o quiere terminales de tarjeta de SumUp, PayPal, Square, Mollie o Vipps MobilePay."
+          "body": "Su tienda está fuera de los diez países que admite el TPV de WooCommerce o no utiliza la moneda de su país, quiere una caja en un navegador web o en aplicaciones de escritorio para Windows, macOS y Linux, quiere seguir realizando ventas en efectivo sin conexión, gestiona más de una tienda, usa una pasarela de pago distinta de WooPayments o, en la mayoría de los países, Stripe, o quiere terminales de tarjeta de SumUp, PayPal, Square, Mollie o Vipps MobilePay."
         },
         "woocommerce": {
           "title": "Elija el TPV de WooCommerce si:",
-          "body": "Su tienda está en uno de sus diez países y utiliza la moneda de ese país, vende desde un iPad, un iPhone o una tableta Android, acepta tarjetas mediante WooPayments o Stripe y no necesita un modo sin conexión, varias ubicaciones ni otras pasarelas de pago."
+          "body": "Su tienda está en uno de sus diez países y utiliza la moneda de ese país, vende desde un iPad, un iPhone o una tableta Android, acepta tarjetas mediante WooPayments o, en la mayoría de los países, Stripe y no necesita un modo sin conexión, varias ubicaciones ni otras pasarelas de pago."
         }
       },
       "faq": {
@@ -2367,8 +2367,8 @@
         }
       },
       "footer": {
-        "factsDated": "Datos sobre el TPV de WooCommerce verificados el 2026-10-06 con las propias páginas de WooCommerce (su documentación del TPV, su página del TPV y la página de comisiones de WooPayments), países y dispositivos comprobados de nuevo el 2027-01-01; los datos de WCPOS proceden de wcpos.com y corresponden a WCPOS 2.0, publicado el 2026-11-09, que requiere que tanto la aplicación como el plugin estén en la versión 2.0.",
-        "corrections": "¿Detecta un error? Escriba a support@wcpos.com — corregimos rápido y dejamos constancia de cada cambio."
+        "factsDated": "Datos sobre el TPV de WooCommerce verificados el 2026-10-06 con las propias páginas de WooCommerce (su documentación del TPV, su página del TPV y la página de comisiones de WooPayments), países, dispositivos y pagos comprobados de nuevo el 2027-01-01; los datos de WCPOS proceden de wcpos.com y corresponden a WCPOS 2.0, publicado el 2026-11-09, que requiere que tanto la aplicación como el plugin estén en la versión 2.0.",
+        "corrections": "¿Detecta un error? Escriba a support@wcpos.com — corregimos rápido."
       }
     },
     "square": {
@@ -2539,7 +2539,7 @@
       },
       "footer": {
         "factsDated": "Datos de Square comprobados el 2026-10-06 y comprobados de nuevo el 2026-11-18 en las propias páginas de Square (su página de comisiones, su anuncio de precios y sus artículos de ayuda sobre pagos sin conexión, Tap to Pay, dispositivos y disponibilidad internacional) y en la documentación de WooCommerce sobre la extensión Square for WooCommerce; los datos de WCPOS proceden de wcpos.com y docs.wcpos.com y corresponden a WCPOS 2.0, publicado el 2026-11-09, que requiere que tanto la aplicación como el plugin estén en la versión 2.0.",
-        "corrections": "¿Detecta un error? Escriba a support@wcpos.com — corregimos rápido y dejamos constancia de cada cambio."
+        "corrections": "¿Detecta un error? Escriba a support@wcpos.com — corregimos rápido."
       }
     },
     "jovvie": {
@@ -2652,7 +2652,7 @@
       },
       "footer": {
         "factsDated": "Los datos sobre Jovvie proceden de nuestra propia investigación sobre la competencia a fecha de 2026-07-09 y no se han vuelto a comprobar desde entonces; consulte jovvie.com para conocer los precios actuales antes de decidir. Los datos sobre WCPOS proceden de wcpos.com, docs.wcpos.com y WordPress.org y corresponden a WCPOS 2.0, publicado el 2026-11-09, que requiere que tanto la aplicación como el plugin estén en la versión 2.0.",
-        "corrections": "¿Detecta un error? Escriba a support@wcpos.com — corregimos rápido y dejamos constancia de cada cambio."
+        "corrections": "¿Detecta un error? Escriba a support@wcpos.com — corregimos rápido."
       }
     },
     "vitepos": {
@@ -2794,7 +2794,7 @@
       },
       "footer": {
         "factsDated": "Los datos sobre Vitepos se consultaron en vitepos.com y su ficha de WordPress.org el 2026-10-07 (véanse las fuentes); consulte vitepos.com para conocer los precios actuales antes de decidir. Los datos sobre WCPOS proceden de wcpos.com, docs.wcpos.com y WordPress.org y corresponden a WCPOS 2.0, publicado el 2026-11-09, que requiere que tanto la aplicación como el plugin estén en la versión 2.0.",
-        "corrections": "¿Detecta un error? Escriba a support@wcpos.com — corregimos rápido y dejamos constancia de cada cambio."
+        "corrections": "¿Detecta un error? Escriba a support@wcpos.com — corregimos rápido."
       }
     },
     "yith": {
@@ -2939,7 +2939,7 @@
       },
       "footer": {
         "factsDated": "Los datos sobre YITH Point of Sale se consultaron en yithemes.com y docs.yithemes.com el 2026-10-07 (véanse las Fuentes); consulte el precio actual en yithemes.com antes de decidir. Los datos sobre WCPOS proceden de wcpos.com, docs.wcpos.com y WordPress.org y corresponden a WCPOS 2.0, publicado el 2026-11-09, que requiere que tanto la aplicación como el plugin estén en la versión 2.0.",
-        "corrections": "¿Detecta un error? Escriba a support@wcpos.com — corregimos rápido y dejamos constancia de cada cambio."
+        "corrections": "¿Detecta un error? Escriba a support@wcpos.com — corregimos rápido."
       }
     },
     "foosales": {
@@ -3085,7 +3085,7 @@
       },
       "footer": {
         "factsDated": "Los datos sobre FooSales se consultaron en foosales.com, help.foosales.com y su ficha del App Store el 2026-10-07 (véanse las fuentes); consulte foosales.com para conocer los precios actuales antes de decidir. Los datos sobre WCPOS proceden de wcpos.com, docs.wcpos.com y WordPress.org y corresponden a WCPOS 2.0, publicado el 2026-11-09, que requiere que tanto la aplicación como el plugin estén en la versión 2.0.",
-        "corrections": "¿Detecta un error? Escriba a support@wcpos.com — corregimos rápido y dejamos constancia de cada cambio."
+        "corrections": "¿Detecta un error? Escriba a support@wcpos.com — corregimos rápido."
       }
     }
   }

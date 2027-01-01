@@ -2215,7 +2215,7 @@
       },
       "footer": {
         "factsVerified": "事实核验于 2026 年 7 月 8 日，依据 oliverpos.com/pricing、wordpress.org/plugins/woocommerce-pos/、wordpress.org/plugins/oliver-pos/ 和 wcpos.com。WCPOS 信息适用于 2026-11-09 发布的 WCPOS 2.0，应用和插件均需为 2.0 版本。",
-        "corrections": "发现错误？发邮件到 support@wcpos.com——我们会尽快更正并记录每次修改。"
+        "corrections": "发现错误？发邮件到 support@wcpos.com——我们会尽快更正。"
       }
     },
     "woocommerce": {
@@ -2230,11 +2230,11 @@
       "shortAnswer": {
         "title": "简短结论",
         "wcpos": "WCPOS 可在任何现代浏览器、Windows、macOS 和 Linux 桌面应用以及 iOS 和 Android 应用（测试版）中运行。它采用离线优先设计，免费版不限制商品、订单或客户数量；Pro 版通过一次性付款提供多店铺管理、刷卡终端集成和你店铺的其他 WooCommerce 支付网关，到期后功能也永不关闭。",
-        "woocommerce": "WooCommerce 官方 POS 位于 WooCommerce 移动应用（“WooCommerce: Store & POS”）中。POS 软件免费，由 WooCommerce 自己开发，接受现金，也通过 WooPayments 或 Stripe 配合 Bluetooth 读卡器接受银行卡支付。它可在平板和 iPhone 上运行，面向 10 个国家的店铺开放，不能销售订阅商品或可下载商品，没有离线模式，目前尚不支持多地点。"
+        "woocommerce": "WooCommerce 官方 POS 位于 WooCommerce 移动应用（“WooCommerce: Store & POS”）中。POS 软件免费，由 WooCommerce 自己开发，接受现金，也通过 WooPayments 或在大多数国家可用的 Stripe 接受银行卡支付，需配合 Bluetooth 读卡器，在部分国家也可使用 Tap to Pay。它可在平板和 iPhone 上运行，面向 10 个国家的店铺开放，不能销售订阅商品或可下载商品，没有离线模式，目前尚不支持多地点。"
       },
       "glance": {
         "title": "一览对比",
-        "caption": "WooCommerce 官方 POS 信息已于 2026-10-06 在 woocommerce.com 核实，国家和设备已于 2027-01-01 再次核实；WCPOS 信息来自 wcpos.com/pro。",
+        "caption": "WooCommerce 官方 POS 信息已于 2026-10-06 在 woocommerce.com 核实，国家、设备和支付已于 2027-01-01 再次核实；WCPOS 信息来自 wcpos.com/pro。",
         "colWcpos": "WCPOS",
         "colWoocommerce": "WooCommerce 官方 POS",
         "rows": {
@@ -2261,12 +2261,12 @@
           "cardPayments": {
             "label": "银行卡支付",
             "wcpos": "免费：现金销售，以及在你自己的独立支付终端上收取的卡款，均记录在订单上。Pro 版终端集成：Stripe Terminal、SumUp、PayPal Reader (Zettle)、Square Terminal、Mollie Terminal、Mercado Pago、PayArc、Windcave；通过二维码或推送通知收款的 Vipps MobilePay",
-            "woocommerce": "WooPayments 或 Stripe，配合 Bluetooth 读卡器"
+            "woocommerce": "WooPayments 或在大多数国家可用的 Stripe，配合 Bluetooth 读卡器，在部分国家也可使用 Tap to Pay"
           },
           "gateways": {
             "label": "支付网关",
             "wcpos": "免费版支持现金和单独的终端上的银行卡付款；Pro 版支持你店铺的其他 WooCommerce 支付网关",
-            "woocommerce": "现金，以及通过 WooPayments 或 Stripe 接受银行卡"
+            "woocommerce": "现金，以及通过 WooPayments 或 Stripe（在加拿大、澳大利亚和波多黎各仅限 WooPayments）接受银行卡"
           },
           "fees": {
             "label": "银行卡手续费",
@@ -2297,7 +2297,7 @@
       },
       "payments": {
         "title": "银行卡支付如何运作？",
-        "woocommerce": "WooCommerce 的 POS 接受现金，也通过 WooPayments 或 Stripe 配合连接到平板的 Bluetooth 读卡器接受银行卡。使用 WooPayments 时，线下银行卡支付费率低于线上：美国线下为 2.70% + $0.10，线上为 2.90% + $0.30。读卡器每台活跃设备每月收费 $5.00 / £5.00。",
+        "woocommerce": "WooCommerce 的 POS 接受现金，也通过 WooPayments 或 Stripe（在加拿大、澳大利亚和波多黎各仅限 WooPayments）接受银行卡。刷卡需要 Bluetooth 读卡器或 iPhone 上的 Tap to Pay，后者可在美国（不含波多黎各）、英国、芬兰、爱尔兰、卢森堡、荷兰、新西兰和新加坡使用。在美国、加拿大和英国，Android 手机可以充当 Android 平板的读卡器。使用 WooPayments 时，线下银行卡支付费率低于线上：美国线下为 2.70% + $0.10，线上为 2.90% + $0.30。读卡器每台活跃设备每月收费 $5.00 / £5.00。",
         "wcpos": "WCPOS 2.0 有自己的结账流程：购物车旁的收款面板可接受现金、记录在单独的终端上收取的银行卡付款，并可将同一订单拆分为多笔付款。使用 Pro，你可以在收银台启用店铺的其他 WooCommerce 支付网关，并添加 Stripe Terminal、SumUp、PayPal Reader (Zettle)、Square Terminal、Mollie Terminal、Mercado Pago、PayArc 和 Windcave 的刷卡终端集成，以及通过二维码或推送通知收款的 Vipps MobilePay，均从扩展目录安装。WCPOS 目前还没有 iPhone 和 Android 上的 Tap to Pay，将在后续应用更新中提供。WCPOS 不支持 WooPayments 线下支付。"
       },
       "pricing": {
@@ -2311,13 +2311,13 @@
       },
       "limits": {
         "title": "WooCommerce 的 POS（目前）做不到什么",
-        "intro": "截至 2026-10-06 经核实（国家和设备已于 2027-01-01 再次核实），WooCommerce 的 POS 有以下限制：",
+        "intro": "截至 2026-10-06 经核实（国家、设备和支付已于 2027-01-01 再次核实），WooCommerce 的 POS 有以下限制：",
         "tablets": "暂不支持 Android 手机：可在 iPad、iPhone 和 Android 平板上运行。",
         "countries": "仅面向以下 10 个国家的店铺：澳大利亚、加拿大、芬兰、爱尔兰、卢森堡、荷兰、新西兰、新加坡、英国和美国（包括波多黎各），且店铺必须使用所在国家的货币。",
         "products": "不销售订阅商品或可下载商品。",
         "offline": "无离线模式：需要有效的互联网连接。",
         "multiLocation": "目前尚不支持多地点。",
-        "gateways": "银行卡支付需要 WooPayments 或 Stripe。",
+        "gateways": "银行卡支付需要 WooPayments 或在大多数国家可用的 Stripe。",
         "outro": "WooCommerce 持续向 WooCommerce 核心添加 POS 功能，因此预计这份清单会缩短——页面底部注明了最后一次核实的日期。"
       },
       "woocommerceBetter": {
@@ -2326,17 +2326,17 @@
         "price": "它的 POS 软件免费，无需任何许可证——WCPOS Pro 至少要 $129。",
         "official": "它由 WooCommerce 自己开发，就在你可能已经用来管理店铺的 WooCommerce 移动应用中。",
         "wooPayments": "原生 WooPayments 线下支付，费率低于 WooPayments 线上支付（美国线下为 2.70% + $0.10，线上为 2.90% + $0.30）。WCPOS 没有 WooPayments 线下支付集成。",
-        "outro": "如果你的店铺位于其支持的 10 个国家之一并使用该国货币，使用平板或 iPhone 销售，通过 WooPayments 或 Stripe 接受银行卡，并且不需要离线模式、多地点或在收银台销售订阅商品和可下载商品，WooCommerce 的 POS 是免费软件，可能就足够了。"
+        "outro": "如果你的店铺位于其支持的 10 个国家之一并使用该国货币，使用平板或 iPhone 销售，通过 WooPayments 或在大多数国家可用的 Stripe 接受银行卡，并且不需要离线模式、多地点或在收银台销售订阅商品和可下载商品，WooCommerce 的 POS 是免费软件，可能就足够了。"
       },
       "choose": {
         "title": "你该选哪一个？",
         "wcpos": {
           "title": "选择 WCPOS，如果：",
-          "body": "你的店铺不在 WooCommerce 的 POS 支持的 10 个国家内或未使用所在国家的货币，想在网页浏览器或 Windows、macOS 和 Linux 桌面应用中使用收银台，想在离线时继续现金销售，经营多家店铺，使用 WooPayments 或 Stripe 以外的支付网关，或者想用 SumUp、PayPal、Square、Mollie 或 Vipps MobilePay 的刷卡终端。"
+          "body": "你的店铺不在 WooCommerce 的 POS 支持的 10 个国家内或未使用所在国家的货币，想在网页浏览器或 Windows、macOS 和 Linux 桌面应用中使用收银台，想在离线时继续现金销售，经营多家店铺，使用 WooPayments 或在大多数国家可用的 Stripe 以外的支付网关，或者想用 SumUp、PayPal、Square、Mollie 或 Vipps MobilePay 的刷卡终端。"
         },
         "woocommerce": {
           "title": "选择 WooCommerce 的 POS，如果：",
-          "body": "你的店铺位于其支持的 10 个国家之一并使用该国货币，使用 iPad、iPhone 或 Android 平板销售，通过 WooPayments 或 Stripe 接受银行卡，并且不需要离线模式、多地点或其他支付网关。"
+          "body": "你的店铺位于其支持的 10 个国家之一并使用该国货币，使用 iPad、iPhone 或 Android 平板销售，通过 WooPayments 或在大多数国家可用的 Stripe 接受银行卡，并且不需要离线模式、多地点或其他支付网关。"
         }
       },
       "faq": {
@@ -2367,8 +2367,8 @@
         }
       },
       "footer": {
-        "factsDated": "有关 WooCommerce 官方 POS 的信息已于 2026-10-06 对照 WooCommerce 自身的页面（POS 文档、POS 页面和 WooPayments 费用页面）核实，国家和设备已于 2027-01-01 再次核实；WCPOS 的信息来自 wcpos.com。WCPOS 信息适用于 2026-11-09 发布的 WCPOS 2.0，应用和插件均需为 2.0 版本。",
-        "corrections": "发现错误？发邮件到 support@wcpos.com——我们会尽快更正并记录每次修改。"
+        "factsDated": "有关 WooCommerce 官方 POS 的信息已于 2026-10-06 对照 WooCommerce 自身的页面（POS 文档、POS 页面和 WooPayments 费用页面）核实，国家、设备和支付已于 2027-01-01 再次核实；WCPOS 的信息来自 wcpos.com。WCPOS 信息适用于 2026-11-09 发布的 WCPOS 2.0，应用和插件均需为 2.0 版本。",
+        "corrections": "发现错误？发邮件到 support@wcpos.com——我们会尽快更正。"
       }
     },
     "square": {
@@ -2539,7 +2539,7 @@
       },
       "footer": {
         "factsDated": "Square 相关事实于 2026-10-06 根据 Square 自己的页面（费率页面、价格公告，以及关于离线支付、Tap to Pay、设备和国际可用性的帮助文章）和 WooCommerce 的 Square for WooCommerce 扩展文档核实，并于 2026-11-18 再次核实；WCPOS 相关事实来自 wcpos.com 和 docs.wcpos.com。WCPOS 信息适用于 2026-11-09 发布的 WCPOS 2.0，应用和插件均需为 2.0 版本。",
-        "corrections": "发现错误？发邮件到 support@wcpos.com——我们会尽快更正并记录每次修改。"
+        "corrections": "发现错误？发邮件到 support@wcpos.com——我们会尽快更正。"
       }
     },
     "jovvie": {
@@ -2652,7 +2652,7 @@
       },
       "footer": {
         "factsDated": "有关 Jovvie 的信息截至 2026-07-09，来自我们自己的竞品研究，此后未重新核实；决定前请到 jovvie.com 查看当前价格。WCPOS 信息来自 wcpos.com、docs.wcpos.com 和 WordPress.org。WCPOS 信息适用于 2026-11-09 发布的 WCPOS 2.0，应用和插件均需为 2.0 版本。",
-        "corrections": "发现错误？发邮件到 support@wcpos.com——我们会尽快更正并记录每次修改。"
+        "corrections": "发现错误？发邮件到 support@wcpos.com——我们会尽快更正。"
       }
     },
     "vitepos": {
@@ -2794,7 +2794,7 @@
       },
       "footer": {
         "factsDated": "关于 Vitepos 的信息于 2026-10-07 从 vitepos.com 及其 WordPress.org 列表页面查阅（见“来源”）；决定前请在 vitepos.com 查看当前价格。WCPOS 信息来自 wcpos.com、docs.wcpos.com 和 WordPress.org。WCPOS 信息适用于 2026-11-09 发布的 WCPOS 2.0，应用和插件均需为 2.0 版本。",
-        "corrections": "发现错误？发邮件到 support@wcpos.com——我们会尽快更正并记录每次修改。"
+        "corrections": "发现错误？发邮件到 support@wcpos.com——我们会尽快更正。"
       }
     },
     "yith": {
@@ -2939,7 +2939,7 @@
       },
       "footer": {
         "factsDated": "关于 YITH Point of Sale 的信息于 2026-10-07 从 yithemes.com 和 docs.yithemes.com 查阅（见“来源”）；决定前请在 yithemes.com 查看当前价格。WCPOS 信息来自 wcpos.com、docs.wcpos.com 和 WordPress.org。WCPOS 信息适用于 2026-11-09 发布的 WCPOS 2.0，应用和插件均需为 2.0 版本。",
-        "corrections": "发现错误？发邮件到 support@wcpos.com——我们会尽快更正并记录每次修改。"
+        "corrections": "发现错误？发邮件到 support@wcpos.com——我们会尽快更正。"
       }
     },
     "foosales": {
@@ -3085,7 +3085,7 @@
       },
       "footer": {
         "factsDated": "关于 FooSales 的信息于 2026-10-07 从 foosales.com、help.foosales.com 及其 App Store 列表页面查阅（见“来源”）；决定前请在 foosales.com 查看当前价格。WCPOS 信息来自 wcpos.com、docs.wcpos.com 和 WordPress.org。WCPOS 信息适用于 2026-11-09 发布的 WCPOS 2.0，应用和插件均需为 2.0 版本。",
-        "corrections": "发现错误？发邮件到 support@wcpos.com——我们会尽快更正并记录每次修改。"
+        "corrections": "发现错误？发邮件到 support@wcpos.com——我们会尽快更正。"
       }
     }
   }
