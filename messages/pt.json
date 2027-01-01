@@ -2230,11 +2230,11 @@
       "shortAnswer": {
         "title": "A resposta curta",
         "wcpos": "O WCPOS funciona em qualquer navegador moderno, como aplicações de computador para Windows, macOS e Linux e como aplicações iOS e Android (beta). É offline-first, a versão gratuita não tem limites de produtos, encomendas ou clientes, e o Pro acrescenta gestão de várias lojas, integrações com terminais de pagamento e os outros gateways de pagamento WooCommerce da sua loja mediante um pagamento único, sem nunca desativar as funcionalidades.",
-        "woocommerce": "O POS oficial do WooCommerce está na aplicação móvel do WooCommerce (“WooCommerce: Store & POS”). O software POS é gratuito, criado pelo próprio WooCommerce e aceita dinheiro, além de cartões através do WooPayments ou Stripe (apenas WooPayments no Canadá, na Austrália e em Porto Rico), com um leitor de cartões Bluetooth ou, em alguns países, com o Tap to Pay no iPhone ou um telemóvel Android como leitor. Funciona em tablets e iPhone, está disponível para lojas em dez países, não vende subscrições nem produtos descarregáveis, não tem modo offline e ainda não suporta várias localizações."
+        "woocommerce": "O POS oficial do WooCommerce está na aplicação móvel do WooCommerce (“WooCommerce: Store & POS”). O software POS é gratuito, criado pelo próprio WooCommerce e aceita dinheiro, além de cartões através do WooPayments ou, na maioria dos países, Stripe, com um leitor de cartões Bluetooth ou, em alguns países, Tap to Pay. Funciona em tablets e iPhone, está disponível para lojas em dez países, não vende subscrições nem produtos descarregáveis, não tem modo offline e ainda não suporta várias localizações."
       },
       "glance": {
         "title": "Num relance",
-        "caption": "Factos sobre o POS do WooCommerce verificados em 2026-10-06 em woocommerce.com, países e dispositivos verificados novamente em 2027-01-01; factos sobre o WCPOS de wcpos.com/pro.",
+        "caption": "Factos sobre o POS do WooCommerce verificados em 2026-10-06 em woocommerce.com, países, dispositivos e pagamentos verificados novamente em 2027-01-01; factos sobre o WCPOS de wcpos.com/pro.",
         "colWcpos": "WCPOS",
         "colWoocommerce": "POS do WooCommerce (oficial)",
         "rows": {
@@ -2261,7 +2261,7 @@
           "cardPayments": {
             "label": "Pagamentos com cartão",
             "wcpos": "Gratuito: vendas em dinheiro e vendas com cartão feitas no seu próprio terminal de pagamento autónomo, registadas na encomenda. Integrações de terminais Pro: Stripe Terminal, SumUp, PayPal Reader (Zettle), Square Terminal, Mollie Terminal, Mercado Pago, PayArc, Windcave; Vipps MobilePay por código QR ou notificação push",
-            "woocommerce": "WooPayments ou Stripe (apenas WooPayments no Canadá, na Austrália e em Porto Rico), com um leitor de cartões Bluetooth ou, em alguns países, com o Tap to Pay no iPhone ou um telemóvel Android como leitor"
+            "woocommerce": "WooPayments ou, na maioria dos países, Stripe, com um leitor de cartões Bluetooth ou, em alguns países, Tap to Pay"
           },
           "gateways": {
             "label": "Gateways de pagamento",
@@ -2297,7 +2297,7 @@
       },
       "payments": {
         "title": "Como funcionam os pagamentos com cartão?",
-        "woocommerce": "O POS do WooCommerce aceita dinheiro e cartões através do WooPayments ou Stripe (apenas WooPayments no Canadá, na Austrália e em Porto Rico). Precisa de um leitor de cartões Bluetooth ou do Tap to Pay no iPhone, que funciona nos Estados Unidos (não em Porto Rico), no Reino Unido, na Finlândia, na Irlanda, no Luxemburgo, nos Países Baixos, na Nova Zelândia e em Singapura. Nos Estados Unidos, no Canadá e no Reino Unido, um telemóvel Android pode servir de leitor de cartões para um tablet Android. Com o WooPayments, os pagamentos presenciais com cartão custam menos do que os online: nos Estados Unidos, 2.70% + $0.10 contra 2.90% + $0.30 online. Um leitor de cartões custa $5.00 / £5.00 por leitor ativo por mês.",
+        "woocommerce": "O POS do WooCommerce aceita dinheiro e cartões através do WooPayments ou Stripe (apenas WooPayments no Canadá, na Austrália e em Porto Rico). Os cartões requerem um leitor de cartões Bluetooth ou o Tap to Pay no iPhone, que funciona nos Estados Unidos (não em Porto Rico), no Reino Unido, na Finlândia, na Irlanda, no Luxemburgo, nos Países Baixos, na Nova Zelândia e em Singapura. Nos Estados Unidos, no Canadá e no Reino Unido, um telemóvel Android pode servir de leitor de cartões para um tablet Android. Com o WooPayments, os pagamentos presenciais com cartão custam menos do que os online: nos Estados Unidos, 2.70% + $0.10 contra 2.90% + $0.30 online. Um leitor de cartões custa $5.00 / £5.00 por leitor ativo por mês.",
         "wcpos": "O WCPOS 2.0 tem o seu próprio checkout: um painel de pagamentos ao lado do carrinho aceita dinheiro, regista pagamentos com cartão efetuados num terminal separado e permite dividir uma encomenda em vários pagamentos. Com Pro, pode ativar os outros gateways de pagamento WooCommerce da sua loja na caixa e adicionar integrações com terminais de pagamento para Stripe Terminal, SumUp, PayPal Reader (Zettle), Square Terminal, Mollie Terminal, Mercado Pago, PayArc e Windcave, além de Vipps MobilePay por código QR ou notificação push, todas instaladas a partir do catálogo de extensões. O Tap to Pay no iPhone e Android ainda não está disponível no WCPOS; será disponibilizado numa atualização da aplicação. O WCPOS não suporta pagamentos presenciais WooPayments."
       },
       "pricing": {
@@ -2311,13 +2311,13 @@
       },
       "limits": {
         "title": "O que o POS do WooCommerce (ainda) não faz",
-        "intro": "Conforme verificado em 2026-10-06 (países e dispositivos verificados novamente em 2027-01-01), o POS do WooCommerce tem estas limitações:",
+        "intro": "Conforme verificado em 2026-10-06 (países, dispositivos e pagamentos verificados novamente em 2027-01-01), o POS do WooCommerce tem estas limitações:",
         "tablets": "Ainda não em telemóveis Android: funciona em iPad, iPhone e tablets Android.",
         "countries": "Apenas lojas em dez países: Austrália, Canadá, Finlândia, Irlanda, Luxemburgo, Países Baixos, Nova Zelândia, Singapura, Reino Unido e Estados Unidos (incluindo Porto Rico), desde que as lojas usem a moeda do seu país.",
         "products": "Sem subscrições nem produtos descarregáveis.",
         "offline": "Sem modo offline: requer uma ligação ativa à Internet.",
         "multiLocation": "Ainda não suporta várias localizações.",
-        "gateways": "Os pagamentos com cartão requerem WooPayments ou Stripe (apenas WooPayments no Canadá, na Austrália e em Porto Rico).",
+        "gateways": "Os pagamentos com cartão requerem WooPayments ou, na maioria dos países, Stripe.",
         "outro": "O WooCommerce continua a acrescentar funcionalidades POS ao núcleo do WooCommerce, por isso é de esperar que esta lista diminua — o fundo da página indica quando foi verificada pela última vez."
       },
       "woocommerceBetter": {
@@ -2326,17 +2326,17 @@
         "price": "O seu software POS é gratuito, sem qualquer licença — o WCPOS Pro custa $129 ou mais.",
         "official": "É criado pelo próprio WooCommerce, dentro da aplicação móvel do WooCommerce que talvez já utilize para gerir a sua loja.",
         "wooPayments": "Pagamentos presenciais nativos WooPayments, a uma tarifa inferior à do WooPayments online (nos Estados Unidos, 2.70% + $0.10 contra 2.90% + $0.30). O WCPOS não tem integração WooPayments para pagamentos presenciais.",
-        "outro": "Se a sua loja está num dos seus dez países e usa a moeda desse país, vende a partir de um tablet ou iPhone, aceita cartões através do WooPayments ou Stripe (apenas WooPayments no Canadá, na Austrália e em Porto Rico) e não precisa de um modo offline, de várias localizações nem de vender subscrições e produtos descarregáveis na caixa, o POS do WooCommerce é software gratuito e pode ser tudo o que precisa."
+        "outro": "Se a sua loja está num dos seus dez países e usa a moeda desse país, vende a partir de um tablet ou iPhone, aceita cartões através do WooPayments ou, na maioria dos países, Stripe e não precisa de um modo offline, de várias localizações nem de vender subscrições e produtos descarregáveis na caixa, o POS do WooCommerce é software gratuito e pode ser tudo o que precisa."
       },
       "choose": {
         "title": "Qual deve escolher?",
         "wcpos": {
           "title": "Escolha o WCPOS se:",
-          "body": "A sua loja está fora dos dez países suportados pelo POS do WooCommerce ou não usa a moeda do seu país, quer uma caixa num navegador Web ou em aplicações de computador para Windows, macOS e Linux, quer continuar a realizar vendas em dinheiro offline, gere mais de uma loja, usa um gateway de pagamento diferente do WooPayments ou Stripe (apenas WooPayments no Canadá, na Austrália e em Porto Rico), ou quer terminais de pagamento da SumUp, PayPal, Square, Mollie ou Vipps MobilePay."
+          "body": "A sua loja está fora dos dez países suportados pelo POS do WooCommerce ou não usa a moeda do seu país, quer uma caixa num navegador Web ou em aplicações de computador para Windows, macOS e Linux, quer continuar a realizar vendas em dinheiro offline, gere mais de uma loja, usa um gateway de pagamento diferente do WooPayments ou, na maioria dos países, Stripe, ou quer terminais de pagamento da SumUp, PayPal, Square, Mollie ou Vipps MobilePay."
         },
         "woocommerce": {
           "title": "Escolha o POS do WooCommerce se:",
-          "body": "A sua loja está num dos seus dez países e usa a moeda desse país, vende a partir de um iPad, iPhone ou tablet Android, aceita cartões através do WooPayments ou Stripe (apenas WooPayments no Canadá, na Austrália e em Porto Rico) e não precisa de um modo offline, de várias localizações nem de outros gateways de pagamento."
+          "body": "A sua loja está num dos seus dez países e usa a moeda desse país, vende a partir de um iPad, iPhone ou tablet Android, aceita cartões através do WooPayments ou, na maioria dos países, Stripe e não precisa de um modo offline, de várias localizações nem de outros gateways de pagamento."
         }
       },
       "faq": {
@@ -2367,7 +2367,7 @@
         }
       },
       "footer": {
-        "factsDated": "Factos sobre o POS do WooCommerce verificados em 2026-10-06 nas páginas do próprio WooCommerce (a documentação do POS, a página do POS e a página de taxas do WooPayments), países e dispositivos verificados novamente em 2027-01-01; os factos sobre o WCPOS vêm de wcpos.com, e referem-se ao WCPOS 2.0, lançado em 2026-11-09, que requer tanto a aplicação como o plugin na versão 2.0.",
+        "factsDated": "Factos sobre o POS do WooCommerce verificados em 2026-10-06 nas páginas do próprio WooCommerce (a documentação do POS, a página do POS e a página de taxas do WooPayments), países, dispositivos e pagamentos verificados novamente em 2027-01-01; os factos sobre o WCPOS vêm de wcpos.com, e referem-se ao WCPOS 2.0, lançado em 2026-11-09, que requer tanto a aplicação como o plugin na versão 2.0.",
         "corrections": "Encontrou um erro? Envie um email para support@wcpos.com — corrigimos depressa."
       }
     },
