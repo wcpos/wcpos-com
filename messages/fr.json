@@ -2215,7 +2215,7 @@
       },
       "footer": {
         "factsVerified": "Faits vérifiés le July 8, 2026 sur oliverpos.com/pricing, wordpress.org/plugins/woocommerce-pos/, wordpress.org/plugins/oliver-pos/ et wcpos.com. Les faits concernant WCPOS portent sur WCPOS 2.0, publié le 2026-11-09, qui nécessite que l'application et le plugin soient tous deux en version 2.0.",
-        "corrections": "Vous repérez une erreur ? Écrivez à support@wcpos.com — nous corrigeons vite et consignons chaque modification."
+        "corrections": "Vous repérez une erreur ? Écrivez à support@wcpos.com — nous corrigeons vite."
       }
     },
     "woocommerce": {
@@ -2230,7 +2230,7 @@
       "shortAnswer": {
         "title": "La réponse en bref",
         "wcpos": "WCPOS fonctionne dans tout navigateur moderne, sous forme d'applications de bureau pour Windows, macOS et Linux et d'applications iOS et Android (bêta). Il est conçu hors ligne d'abord, sa version gratuite ne limite ni les produits, ni les commandes, ni les clients, et Pro ajoute la gestion multi-boutiques, les intégrations de terminaux de carte et les autres passerelles de paiement WooCommerce de votre boutique moyennant un paiement unique, sans jamais désactiver les fonctionnalités.",
-        "woocommerce": "Le POS officiel de WooCommerce se trouve dans l'application mobile WooCommerce (“WooCommerce: Store & POS”). Le logiciel POS est gratuit, conçu par WooCommerce même, et accepte les espèces ainsi que les cartes via WooPayments ou Stripe avec un lecteur de carte Bluetooth. Il fonctionne sur tablettes et iPhone, est accessible aux boutiques de dix pays, ne vend pas d'abonnements ni de produits téléchargeables, n'a pas de mode hors ligne et ne prend pas encore en charge plusieurs emplacements."
+        "woocommerce": "Le POS officiel de WooCommerce se trouve dans l'application mobile WooCommerce (“WooCommerce: Store & POS”). Le logiciel POS est gratuit, conçu par WooCommerce même, et accepte les espèces ainsi que les cartes via WooPayments ou Stripe (uniquement WooPayments au Canada, en Australie et à Porto Rico), avec un lecteur de carte Bluetooth ou, dans certains pays, avec Tap to Pay sur iPhone ou un téléphone Android comme lecteur. Il fonctionne sur tablettes et iPhone, est accessible aux boutiques de dix pays, ne vend pas d'abonnements ni de produits téléchargeables, n'a pas de mode hors ligne et ne prend pas encore en charge plusieurs emplacements."
       },
       "glance": {
         "title": "En un coup d'œil",
@@ -2261,12 +2261,12 @@
           "cardPayments": {
             "label": "Paiements par carte",
             "wcpos": "Gratuit : ventes en espèces et ventes par carte encaissées sur votre propre terminal de paiement autonome, enregistrées dans la commande. Intégrations de terminaux Pro : Stripe Terminal, SumUp, PayPal Reader (Zettle), Square Terminal, Mollie Terminal, Mercado Pago, PayArc, Windcave; Vipps MobilePay par QR code ou notification push",
-            "woocommerce": "WooPayments ou Stripe, avec un lecteur de carte Bluetooth"
+            "woocommerce": "WooPayments ou Stripe (uniquement WooPayments au Canada, en Australie et à Porto Rico), avec un lecteur de carte Bluetooth ou, dans certains pays, avec Tap to Pay sur iPhone ou un téléphone Android comme lecteur"
           },
           "gateways": {
             "label": "Passerelles de paiement",
             "wcpos": "Espèces et cartes sur un terminal séparé dans la version gratuite ; les autres passerelles de paiement WooCommerce de votre boutique avec Pro",
-            "woocommerce": "Espèces, plus WooPayments ou Stripe pour les cartes"
+            "woocommerce": "Espèces, plus WooPayments ou Stripe (uniquement WooPayments au Canada, en Australie et à Porto Rico) pour les cartes"
           },
           "fees": {
             "label": "Frais de carte",
@@ -2297,7 +2297,7 @@
       },
       "payments": {
         "title": "Comment fonctionnent les paiements par carte ?",
-        "woocommerce": "Le POS de WooCommerce accepte les espèces et les cartes via WooPayments ou Stripe avec un lecteur de carte Bluetooth connecté à la tablette. Avec WooPayments, les paiements par carte en personne coûtent moins cher qu'en ligne : aux États-Unis, 2.70% + $0.10 contre 2.90% + $0.30 en ligne. Un lecteur de carte coûte $5.00 / £5.00 par lecteur actif et par mois.",
+        "woocommerce": "Le POS de WooCommerce accepte les espèces et les cartes via WooPayments ou Stripe (uniquement WooPayments au Canada, en Australie et à Porto Rico). Il vous faut un lecteur de carte Bluetooth ou Tap to Pay sur iPhone, qui fonctionne aux États-Unis (sauf à Porto Rico), au Royaume-Uni, en Finlande, en Irlande, au Luxembourg, aux Pays-Bas, en Nouvelle-Zélande et à Singapour. Aux États-Unis, au Canada et au Royaume-Uni, un téléphone Android peut servir de lecteur de carte pour une tablette Android. Avec WooPayments, les paiements par carte en personne coûtent moins cher qu'en ligne : aux États-Unis, 2.70% + $0.10 contre 2.90% + $0.30 en ligne. Un lecteur de carte coûte $5.00 / £5.00 par lecteur actif et par mois.",
         "wcpos": "WCPOS 2.0 possède son propre processus de paiement : un panneau d'encaissement à côté du panier accepte les espèces, enregistre les paiements par carte effectués sur un terminal séparé et peut répartir une commande sur plusieurs paiements. Avec Pro, vous pouvez activer les autres passerelles de paiement WooCommerce de votre boutique à la caisse et ajouter des intégrations de terminaux de carte pour Stripe Terminal, SumUp, PayPal Reader (Zettle), Square Terminal, Mollie Terminal, Mercado Pago, PayArc et Windcave, ainsi que Vipps MobilePay par QR code ou notification push, toutes installées depuis le catalogue d'extensions. Tap to Pay sur iPhone et Android n'est pas encore disponible dans WCPOS ; il arrivera dans une mise à jour de l'application. WCPOS ne prend pas en charge les paiements WooPayments en personne."
       },
       "pricing": {
@@ -2317,7 +2317,7 @@
         "products": "Pas d'abonnements ni de produits téléchargeables.",
         "offline": "Aucun mode hors ligne : une connexion Internet active est nécessaire.",
         "multiLocation": "Pas encore de prise en charge de plusieurs emplacements.",
-        "gateways": "Les paiements par carte nécessitent WooPayments ou Stripe.",
+        "gateways": "Les paiements par carte nécessitent WooPayments ou Stripe (uniquement WooPayments au Canada, en Australie et à Porto Rico).",
         "outro": "WooCommerce continue d'ajouter des fonctionnalités POS au cœur de WooCommerce ; cette liste devrait donc raccourcir — le bas de la page indique quand elle a été vérifiée pour la dernière fois."
       },
       "woocommerceBetter": {
@@ -2326,17 +2326,17 @@
         "price": "Son logiciel POS est gratuit, sans aucune licence — WCPOS Pro coûte $129 ou plus.",
         "official": "Il est conçu par WooCommerce même, dans l'application mobile WooCommerce que vous utilisez peut-être déjà pour gérer votre boutique.",
         "wooPayments": "Paiements WooPayments natifs en personne, à un tarif inférieur à celui de WooPayments en ligne (aux États-Unis, 2.70% + $0.10 contre 2.90% + $0.30). WCPOS n'a aucune intégration WooPayments pour les paiements en personne.",
-        "outro": "Si votre boutique se trouve dans l'un de ses dix pays et utilise la devise de ce pays, que vous vendez depuis une tablette ou un iPhone, acceptez les cartes via WooPayments ou Stripe et n'avez pas besoin d'un mode hors ligne, de plusieurs emplacements ni de vendre des abonnements et des produits téléchargeables à la caisse, le POS de WooCommerce est un logiciel gratuit qui peut vous suffire."
+        "outro": "Si votre boutique se trouve dans l'un de ses dix pays et utilise la devise de ce pays, que vous vendez depuis une tablette ou un iPhone, acceptez les cartes via WooPayments ou Stripe (uniquement WooPayments au Canada, en Australie et à Porto Rico) et n'avez pas besoin d'un mode hors ligne, de plusieurs emplacements ni de vendre des abonnements et des produits téléchargeables à la caisse, le POS de WooCommerce est un logiciel gratuit qui peut vous suffire."
       },
       "choose": {
         "title": "Lequel choisir ?",
         "wcpos": {
           "title": "Choisissez WCPOS si :",
-          "body": "Votre boutique se trouve en dehors des dix pays pris en charge par le POS de WooCommerce ou n'utilise pas la devise de son pays, vous souhaitez une caisse dans un navigateur Web ou dans des applications de bureau pour Windows, macOS et Linux, continuer à réaliser des ventes en espèces hors ligne, gérer plus d'une boutique, utiliser une passerelle de paiement autre que WooPayments ou Stripe, ou disposer de terminaux de carte de SumUp, PayPal, Square, Mollie ou Vipps MobilePay."
+          "body": "Votre boutique se trouve en dehors des dix pays pris en charge par le POS de WooCommerce ou n'utilise pas la devise de son pays, vous souhaitez une caisse dans un navigateur Web ou dans des applications de bureau pour Windows, macOS et Linux, continuer à réaliser des ventes en espèces hors ligne, gérer plus d'une boutique, utiliser une passerelle de paiement autre que WooPayments ou Stripe (uniquement WooPayments au Canada, en Australie et à Porto Rico), ou disposer de terminaux de carte de SumUp, PayPal, Square, Mollie ou Vipps MobilePay."
         },
         "woocommerce": {
           "title": "Choisissez le POS de WooCommerce si :",
-          "body": "Votre boutique se trouve dans l'un de ses dix pays et utilise la devise de ce pays, vous vendez depuis un iPad, un iPhone ou une tablette Android, acceptez les cartes via WooPayments ou Stripe et n'avez pas besoin d'un mode hors ligne, de plusieurs emplacements ou d'autres passerelles de paiement."
+          "body": "Votre boutique se trouve dans l'un de ses dix pays et utilise la devise de ce pays, vous vendez depuis un iPad, un iPhone ou une tablette Android, acceptez les cartes via WooPayments ou Stripe (uniquement WooPayments au Canada, en Australie et à Porto Rico) et n'avez pas besoin d'un mode hors ligne, de plusieurs emplacements ou d'autres passerelles de paiement."
         }
       },
       "faq": {
@@ -2368,7 +2368,7 @@
       },
       "footer": {
         "factsDated": "Faits sur le POS de WooCommerce vérifiés le 2026-10-06 à partir des propres pages de WooCommerce (sa documentation POS, sa page POS et la page des frais WooPayments), pays et appareils vérifiés à nouveau le 2027-01-01 ; les faits sur WCPOS proviennent de wcpos.com et portent sur WCPOS 2.0, publié le 2026-11-09, qui nécessite que l'application et le plugin soient tous deux en version 2.0.",
-        "corrections": "Vous repérez une erreur ? Écrivez à support@wcpos.com — nous corrigeons vite et consignons chaque modification."
+        "corrections": "Vous repérez une erreur ? Écrivez à support@wcpos.com — nous corrigeons vite."
       }
     },
     "square": {
@@ -2539,7 +2539,7 @@
       },
       "footer": {
         "factsDated": "Faits concernant Square vérifiés le 2026-10-06 et vérifiés à nouveau le 2026-11-18 à partir des propres pages de Square (sa page des frais, son annonce de tarifs et ses articles d'aide sur les paiements hors ligne, Tap to Pay, les appareils et la disponibilité internationale) ainsi que de la documentation de WooCommerce sur l'extension Square for WooCommerce ; les faits concernant WCPOS sont tirés de wcpos.com et docs.wcpos.com et portent sur WCPOS 2.0, publié le 2026-11-09, qui nécessite que l'application et le plugin soient tous deux en version 2.0.",
-        "corrections": "Vous repérez une erreur ? Écrivez à support@wcpos.com — nous corrigeons vite et consignons chaque modification."
+        "corrections": "Vous repérez une erreur ? Écrivez à support@wcpos.com — nous corrigeons vite."
       }
     },
     "jovvie": {
@@ -2652,7 +2652,7 @@
       },
       "footer": {
         "factsDated": "Les informations sur Jovvie datent du 2026-07-09, proviennent de nos propres recherches sur la concurrence et n’ont pas été revérifiées depuis ; consultez jovvie.com pour connaître les prix actuels avant de décider. Les informations sur WCPOS proviennent de wcpos.com, docs.wcpos.com et WordPress.org et portent sur WCPOS 2.0, publié le 2026-11-09, qui nécessite que l’application et le plugin soient tous deux en version 2.0.",
-        "corrections": "Vous repérez une erreur ? Écrivez à support@wcpos.com — nous corrigeons vite et consignons chaque modification."
+        "corrections": "Vous repérez une erreur ? Écrivez à support@wcpos.com — nous corrigeons vite."
       }
     },
     "vitepos": {
@@ -2794,7 +2794,7 @@
       },
       "footer": {
         "factsDated": "Les informations sur Vitepos ont été consultées sur vitepos.com et sa fiche WordPress.org le 2026-10-07 (voir les sources) ; consultez vitepos.com pour connaître les prix actuels avant de décider. Les informations sur WCPOS proviennent de wcpos.com, docs.wcpos.com et WordPress.org et portent sur WCPOS 2.0, publié le 2026-11-09, qui nécessite que l’application et le plugin soient tous deux en version 2.0.",
-        "corrections": "Vous repérez une erreur ? Écrivez à support@wcpos.com — nous corrigeons vite et consignons chaque modification."
+        "corrections": "Vous repérez une erreur ? Écrivez à support@wcpos.com — nous corrigeons vite."
       }
     },
     "yith": {
@@ -2939,7 +2939,7 @@
       },
       "footer": {
         "factsDated": "Les faits concernant YITH Point of Sale ont été consultés sur yithemes.com et docs.yithemes.com le 2026-10-07 (voir les Sources) ; consultez yithemes.com pour connaître le prix actuel avant de décider. Les faits concernant WCPOS proviennent de wcpos.com, docs.wcpos.com et WordPress.org et portent sur WCPOS 2.0, publié le 2026-11-09, qui nécessite que l’application et le plugin soient tous deux en version 2.0.",
-        "corrections": "Vous repérez une erreur ? Écrivez à support@wcpos.com — nous corrigeons vite et consignons chaque modification."
+        "corrections": "Vous repérez une erreur ? Écrivez à support@wcpos.com — nous corrigeons vite."
       }
     },
     "foosales": {
@@ -3085,7 +3085,7 @@
       },
       "footer": {
         "factsDated": "Les informations sur FooSales ont été consultées sur foosales.com, help.foosales.com et sa fiche App Store le 2026-10-07 (voir les sources) ; consultez foosales.com pour connaître les prix actuels avant de décider. Les informations sur WCPOS proviennent de wcpos.com, docs.wcpos.com et WordPress.org et portent sur WCPOS 2.0, publié le 2026-11-09, qui nécessite que l’application et le plugin soient tous deux en version 2.0.",
-        "corrections": "Vous repérez une erreur ? Écrivez à support@wcpos.com — nous corrigeons vite et consignons chaque modification."
+        "corrections": "Vous repérez une erreur ? Écrivez à support@wcpos.com — nous corrigeons vite."
       }
     }
   }

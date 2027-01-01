@@ -2215,7 +2215,7 @@
       },
       "footer": {
         "factsVerified": "Feiten geverifieerd op July 8, 2026 aan de hand van oliverpos.com/pricing, wordpress.org/plugins/woocommerce-pos/, wordpress.org/plugins/oliver-pos/ en wcpos.com. De feiten over WCPOS hebben betrekking op WCPOS 2.0, uitgebracht op 2026-11-09, waarvoor zowel de app als de plugin op versie 2.0 moeten staan.",
-        "corrections": "Een fout gezien? Mail naar support@wcpos.com — we corrigeren snel en leggen elke wijziging vast."
+        "corrections": "Een fout gezien? Mail naar support@wcpos.com — we corrigeren snel."
       }
     },
     "woocommerce": {
@@ -2230,7 +2230,7 @@
       "shortAnswer": {
         "title": "Het korte antwoord",
         "wcpos": "WCPOS werkt in elke moderne browser, als desktopapps voor Windows, macOS en Linux en als iOS- en Android-apps (bèta). Het is offline-first, de gratis versie heeft geen limieten op producten, bestellingen of klanten en Pro voegt beheer van meerdere winkels, integraties met pinterminals en de andere WooCommerce-betaalgateways van je winkel toe voor een eenmalige betaling, zonder dat functies ooit worden uitgeschakeld.",
-        "woocommerce": "De officiële POS van WooCommerce zit in de mobiele WooCommerce-app (“WooCommerce: Store & POS”). De POS-software is gratis, gemaakt door WooCommerce zelf en accepteert contant geld en kaarten via WooPayments of Stripe met een Bluetooth-kaartlezer. Hij werkt op tablets en iPhones, is beschikbaar voor winkels in tien landen, verkoopt geen abonnementen of downloadbare producten, heeft geen offline modus en ondersteunt nog geen meerdere locaties."
+        "woocommerce": "De officiële POS van WooCommerce zit in de mobiele WooCommerce-app (“WooCommerce: Store & POS”). De POS-software is gratis, gemaakt door WooCommerce zelf en accepteert contant geld en kaarten via WooPayments of Stripe (in Canada, Australië en Puerto Rico alleen WooPayments), met een Bluetooth-kaartlezer of, in sommige landen, met Tap to Pay op iPhone of een Android-telefoon als lezer. Hij werkt op tablets en iPhones, is beschikbaar voor winkels in tien landen, verkoopt geen abonnementen of downloadbare producten, heeft geen offline modus en ondersteunt nog geen meerdere locaties."
       },
       "glance": {
         "title": "In één oogopslag",
@@ -2261,12 +2261,12 @@
           "cardPayments": {
             "label": "Kaartbetalingen",
             "wcpos": "Gratis: contante verkopen en kaartverkopen via je eigen losse betaalterminal, geregistreerd bij de bestelling. Pro-terminalintegraties: Stripe Terminal, SumUp, PayPal Reader (Zettle), Square Terminal, Mollie Terminal, Mercado Pago, PayArc, Windcave; Vipps MobilePay via QR-code of push",
-            "woocommerce": "WooPayments of Stripe, met een Bluetooth-kaartlezer"
+            "woocommerce": "WooPayments of Stripe (in Canada, Australië en Puerto Rico alleen WooPayments), met een Bluetooth-kaartlezer of, in sommige landen, met Tap to Pay op iPhone of een Android-telefoon als lezer"
           },
           "gateways": {
             "label": "Betaalgateways",
             "wcpos": "Contant geld en kaarten via een aparte terminal in de gratis versie; de andere WooCommerce-betaalgateways van je winkel met Pro",
-            "woocommerce": "Contant geld, plus WooPayments of Stripe voor kaarten"
+            "woocommerce": "Contant geld, plus WooPayments of Stripe (in Canada, Australië en Puerto Rico alleen WooPayments) voor kaarten"
           },
           "fees": {
             "label": "Kaartkosten",
@@ -2297,7 +2297,7 @@
       },
       "payments": {
         "title": "Hoe werken kaartbetalingen?",
-        "woocommerce": "De POS van WooCommerce accepteert contant geld en kaarten via WooPayments of Stripe met een Bluetooth-kaartlezer die met de tablet is verbonden. Met WooPayments kosten kaartbetalingen ter plaatse minder dan online: in de Verenigde Staten 2.70% + $0.10 tegenover 2.90% + $0.30 online. Een kaartlezer kost $5.00 / £5.00 per actieve lezer per maand.",
+        "woocommerce": "De POS van WooCommerce accepteert contant geld en kaarten via WooPayments of Stripe (in Canada, Australië en Puerto Rico alleen WooPayments). Je hebt een Bluetooth-kaartlezer nodig, of Tap to Pay op iPhone, dat werkt in de Verenigde Staten (niet in Puerto Rico), het Verenigd Koninkrijk, Finland, Ierland, Luxemburg, Nederland, Nieuw-Zeeland en Singapore. In de Verenigde Staten, Canada en het Verenigd Koninkrijk kan een Android-telefoon dienen als kaartlezer voor een Android-tablet. Met WooPayments kosten kaartbetalingen ter plaatse minder dan online: in de Verenigde Staten 2.70% + $0.10 tegenover 2.90% + $0.30 online. Een kaartlezer kost $5.00 / £5.00 per actieve lezer per maand.",
         "wcpos": "WCPOS 2.0 heeft een eigen checkout: een betaalpaneel naast de winkelwagen accepteert contant geld, registreert kaartbetalingen die via een aparte terminal zijn verwerkt en kan één bestelling over meerdere betalingen verdelen. Met Pro kun je de andere WooCommerce-betaalgateways van je winkel aan de kassa inschakelen en integraties met pinterminals toevoegen voor Stripe Terminal, SumUp, PayPal Reader (Zettle), Square Terminal, Mollie Terminal, Mercado Pago, PayArc en Windcave, evenals Vipps MobilePay via QR-code of push, alle geïnstalleerd vanuit de extensiecatalogus. Tap to Pay op iPhone en Android zit nog niet in WCPOS; het volgt in een app-update. WCPOS ondersteunt geen WooPayments-betalingen ter plaatse."
       },
       "pricing": {
@@ -2317,7 +2317,7 @@
         "products": "Geen abonnementen of downloadbare producten.",
         "offline": "Geen offline modus: een actieve internetverbinding is nodig.",
         "multiLocation": "Nog geen ondersteuning voor meerdere locaties.",
-        "gateways": "Voor kaartbetalingen zijn WooPayments of Stripe nodig.",
+        "gateways": "Voor kaartbetalingen zijn WooPayments of Stripe (in Canada, Australië en Puerto Rico alleen WooPayments) nodig.",
         "outro": "WooCommerce blijft POS-functies toevoegen aan WooCommerce zelf, dus deze lijst zal waarschijnlijk korter worden — onderaan de pagina staat wanneer hij voor het laatst is gecontroleerd."
       },
       "woocommerceBetter": {
@@ -2326,17 +2326,17 @@
         "price": "De POS-software is gratis, zonder enige licentie — WCPOS Pro kost $129 of meer.",
         "official": "Hij is gemaakt door WooCommerce zelf, in de mobiele WooCommerce-app die je misschien al gebruikt om je winkel te beheren.",
         "wooPayments": "Ingebouwde WooPayments-betalingen ter plaatse tegen een lager tarief dan WooPayments online (in de Verenigde Staten 2.70% + $0.10 tegenover 2.90% + $0.30). WCPOS heeft geen WooPayments-integratie voor betalingen ter plaatse.",
-        "outro": "Als je winkel in een van zijn tien landen ligt en de valuta van dat land gebruikt, je vanaf een tablet of iPhone verkoopt, kaarten via WooPayments of Stripe accepteert en geen offline modus, meerdere locaties of abonnementen en downloadbare producten aan de kassa nodig hebt, is de POS van WooCommerce gratis software en misschien alles wat je nodig hebt."
+        "outro": "Als je winkel in een van zijn tien landen ligt en de valuta van dat land gebruikt, je vanaf een tablet of iPhone verkoopt, kaarten via WooPayments of Stripe (in Canada, Australië en Puerto Rico alleen WooPayments) accepteert en geen offline modus, meerdere locaties of abonnementen en downloadbare producten aan de kassa nodig hebt, is de POS van WooCommerce gratis software en misschien alles wat je nodig hebt."
       },
       "choose": {
         "title": "Welke moet je kiezen?",
         "wcpos": {
           "title": "Kies WCPOS als:",
-          "body": "Je winkel buiten de tien landen ligt die de POS van WooCommerce ondersteunt of niet de valuta van het eigen land gebruikt, je een kassa in een webbrowser of in desktopapps voor Windows, macOS en Linux wilt, offline contante verkopen wilt blijven afhandelen, meer dan één winkel runt, een andere betaalgateway dan WooPayments of Stripe gebruikt of pinterminals van SumUp, PayPal, Square, Mollie of Vipps MobilePay wilt."
+          "body": "Je winkel buiten de tien landen ligt die de POS van WooCommerce ondersteunt of niet de valuta van het eigen land gebruikt, je een kassa in een webbrowser of in desktopapps voor Windows, macOS en Linux wilt, offline contante verkopen wilt blijven afhandelen, meer dan één winkel runt, een andere betaalgateway dan WooPayments of Stripe (in Canada, Australië en Puerto Rico alleen WooPayments) gebruikt of pinterminals van SumUp, PayPal, Square, Mollie of Vipps MobilePay wilt."
         },
         "woocommerce": {
           "title": "Kies de POS van WooCommerce als:",
-          "body": "Je winkel in een van zijn tien landen ligt en de valuta van dat land gebruikt, je vanaf een iPad, iPhone of Android-tablet verkoopt, kaarten via WooPayments of Stripe accepteert en geen offline modus, meerdere locaties of andere betaalgateways nodig hebt."
+          "body": "Je winkel in een van zijn tien landen ligt en de valuta van dat land gebruikt, je vanaf een iPad, iPhone of Android-tablet verkoopt, kaarten via WooPayments of Stripe (in Canada, Australië en Puerto Rico alleen WooPayments) accepteert en geen offline modus, meerdere locaties of andere betaalgateways nodig hebt."
         }
       },
       "faq": {
@@ -2368,7 +2368,7 @@
       },
       "footer": {
         "factsDated": "Feiten over de POS van WooCommerce geverifieerd op 2026-10-06 aan de hand van WooCommerce's eigen pagina's (de POS-documentatie, de POS-pagina en de WooPayments-kostenpagina), landen en apparaten opnieuw gecontroleerd op 2027-01-01; WCPOS-feiten komen van wcpos.com en hebben betrekking op WCPOS 2.0, uitgebracht op 2026-11-09, waarvoor zowel de app als de plugin op versie 2.0 moeten staan.",
-        "corrections": "Een fout gezien? Mail naar support@wcpos.com — we corrigeren snel en leggen elke wijziging vast."
+        "corrections": "Een fout gezien? Mail naar support@wcpos.com — we corrigeren snel."
       }
     },
     "square": {
@@ -2539,7 +2539,7 @@
       },
       "footer": {
         "factsDated": "Feiten over Square op 2026-10-06 gecontroleerd en op 2026-11-18 opnieuw gecontroleerd aan de hand van de eigen pagina's van Square (de kostenpagina, de prijsaankondiging en helpartikelen over offline betalingen, Tap to Pay, apparaten en internationale beschikbaarheid) en de WooCommerce-documentatie voor de extensie Square for WooCommerce; WCPOS-feiten komen van wcpos.com en docs.wcpos.com en hebben betrekking op WCPOS 2.0, uitgebracht op 2026-11-09, waarvoor zowel de app als de plugin op versie 2.0 moeten staan.",
-        "corrections": "Een fout gezien? Mail naar support@wcpos.com — we corrigeren snel en leggen elke wijziging vast."
+        "corrections": "Een fout gezien? Mail naar support@wcpos.com — we corrigeren snel."
       }
     },
     "jovvie": {
@@ -2652,7 +2652,7 @@
       },
       "footer": {
         "factsDated": "De gegevens over Jovvie dateren van 2026-07-09, komen uit ons eigen onderzoek naar concurrenten en zijn sindsdien niet opnieuw gecontroleerd; kijk op jovvie.com voor de actuele prijzen voordat je beslist. De gegevens over WCPOS komen van wcpos.com, docs.wcpos.com en WordPress.org en hebben betrekking op WCPOS 2.0, uitgebracht op 2026-11-09, waarvoor zowel de app als de plugin op versie 2.0 moeten staan.",
-        "corrections": "Een fout gezien? Mail naar support@wcpos.com — we corrigeren snel en leggen elke wijziging vast."
+        "corrections": "Een fout gezien? Mail naar support@wcpos.com — we corrigeren snel."
       }
     },
     "vitepos": {
@@ -2794,7 +2794,7 @@
       },
       "footer": {
         "factsDated": "De feiten over Vitepos zijn op 2026-10-07 geraadpleegd op vitepos.com en de WordPress.org-vermelding (zie Bronnen); kijk op vitepos.com voor actuele prijzen voordat je beslist. De feiten over WCPOS komen van wcpos.com, docs.wcpos.com en WordPress.org en hebben betrekking op WCPOS 2.0, uitgebracht op 2026-11-09, waarvoor zowel de app als de plugin op versie 2.0 moeten staan.",
-        "corrections": "Een fout gezien? Mail naar support@wcpos.com — we corrigeren snel en leggen elke wijziging vast."
+        "corrections": "Een fout gezien? Mail naar support@wcpos.com — we corrigeren snel."
       }
     },
     "yith": {
@@ -2939,7 +2939,7 @@
       },
       "footer": {
         "factsDated": "De feiten over YITH Point of Sale zijn op 2026-10-07 geraadpleegd op yithemes.com en docs.yithemes.com (zie Bronnen); kijk op yithemes.com voor de actuele prijs voordat je beslist. De feiten over WCPOS komen van wcpos.com, docs.wcpos.com en WordPress.org en hebben betrekking op WCPOS 2.0, uitgebracht op 2026-11-09, waarvoor zowel de app als de plugin op versie 2.0 moeten staan.",
-        "corrections": "Een fout gezien? Mail naar support@wcpos.com — we corrigeren snel en leggen elke wijziging vast."
+        "corrections": "Een fout gezien? Mail naar support@wcpos.com — we corrigeren snel."
       }
     },
     "foosales": {
@@ -3085,7 +3085,7 @@
       },
       "footer": {
         "factsDated": "De feiten over FooSales zijn op 2026-10-07 geraadpleegd op foosales.com, help.foosales.com en de App Store-vermelding (zie Bronnen); kijk op foosales.com voor actuele prijzen voordat je beslist. De gegevens over WCPOS komen van wcpos.com, docs.wcpos.com en WordPress.org en hebben betrekking op WCPOS 2.0, uitgebracht op 2026-11-09, waarvoor zowel de app als de plugin op versie 2.0 moeten staan.",
-        "corrections": "Een fout gezien? Mail naar support@wcpos.com — we corrigeren snel en leggen elke wijziging vast."
+        "corrections": "Een fout gezien? Mail naar support@wcpos.com — we corrigeren snel."
       }
     }
   }

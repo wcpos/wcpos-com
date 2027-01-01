@@ -2215,7 +2215,7 @@
       },
       "footer": {
         "factsVerified": "Fakten geprüft am July 8, 2026 gegen oliverpos.com/pricing, wordpress.org/plugins/woocommerce-pos/, wordpress.org/plugins/oliver-pos/ und wcpos.com. Die WCPOS-Fakten beziehen sich auf WCPOS 2.0, veröffentlicht am 2026-11-09, wofür sowohl die App als auch das Plugin auf Version 2.0 sein müssen.",
-        "corrections": "Einen Fehler entdeckt? Schreiben Sie an support@wcpos.com — wir korrigieren schnell und protokollieren jede Änderung."
+        "corrections": "Einen Fehler entdeckt? Schreiben Sie an support@wcpos.com — wir korrigieren schnell."
       }
     },
     "woocommerce": {
@@ -2230,7 +2230,7 @@
       "shortAnswer": {
         "title": "Die kurze Antwort",
         "wcpos": "WCPOS läuft in jedem modernen Browser, als Desktop-App für Windows, macOS und Linux und als iOS- und Android-App (Beta). Es ist offline-first, die Gratis-Version hat keine Obergrenzen für Produkte, Bestellungen oder Kunden, und Pro ergänzt Multi-Store-Verwaltung, Kartenterminal-Integrationen und die anderen WooCommerce-Zahlungsgateways Ihres Shops gegen eine Einmalzahlung, nach der nichts abgeschaltet wird.",
-        "woocommerce": "Das offizielle POS von WooCommerce befindet sich in der mobilen WooCommerce-App (“WooCommerce: Store & POS”). Die POS-Software ist kostenlos, stammt von WooCommerce selbst und nimmt Bargeld sowie Kartenzahlungen über WooPayments oder Stripe mit einem Bluetooth-Kartenlesegerät an. Es läuft auf Tablets und iPhones, steht Shops in zehn Ländern zur Verfügung, verkauft weder Abonnements noch herunterladbare Produkte, hat keinen Offline-Modus und unterstützt mehrere Standorte noch nicht."
+        "woocommerce": "Das offizielle POS von WooCommerce befindet sich in der mobilen WooCommerce-App (“WooCommerce: Store & POS”). Die POS-Software ist kostenlos, stammt von WooCommerce selbst und nimmt Bargeld sowie Kartenzahlungen über WooPayments oder Stripe (in Kanada, Australien und Puerto Rico nur WooPayments) an, mit einem Bluetooth-Kartenlesegerät oder in einigen Ländern mit Tap to Pay auf dem iPhone oder einem Android-Smartphone als Lesegerät. Es läuft auf Tablets und iPhones, steht Shops in zehn Ländern zur Verfügung, verkauft weder Abonnements noch herunterladbare Produkte, hat keinen Offline-Modus und unterstützt mehrere Standorte noch nicht."
       },
       "glance": {
         "title": "Auf einen Blick",
@@ -2261,12 +2261,12 @@
           "cardPayments": {
             "label": "Kartenzahlungen",
             "wcpos": "Kostenlos: Barverkäufe sowie Kartenverkäufe über Ihr eigenes separates Zahlungsterminal, erfasst in der Bestellung. Pro-Terminal-Integrationen: Stripe Terminal, SumUp, PayPal Reader (Zettle), Square Terminal, Mollie Terminal, Mercado Pago, PayArc, Windcave; Vipps MobilePay per QR-Code oder Push",
-            "woocommerce": "WooPayments oder Stripe, mit einem Bluetooth-Kartenlesegerät"
+            "woocommerce": "WooPayments oder Stripe (in Kanada, Australien und Puerto Rico nur WooPayments), mit einem Bluetooth-Kartenlesegerät oder in einigen Ländern mit Tap to Pay auf dem iPhone oder einem Android-Smartphone als Lesegerät"
           },
           "gateways": {
             "label": "Zahlungsgateways",
             "wcpos": "Bargeld und Kartenzahlungen über ein separates Terminal in der kostenlosen Version; die anderen WooCommerce-Zahlungsgateways Ihres Shops mit Pro",
-            "woocommerce": "Bargeld sowie WooPayments oder Stripe für Kartenzahlungen"
+            "woocommerce": "Bargeld sowie WooPayments oder Stripe (in Kanada, Australien und Puerto Rico nur WooPayments) für Kartenzahlungen"
           },
           "fees": {
             "label": "Kartengebühren",
@@ -2297,7 +2297,7 @@
       },
       "payments": {
         "title": "Wie funktionieren Kartenzahlungen?",
-        "woocommerce": "Das POS von WooCommerce nimmt Bargeld an und akzeptiert Kartenzahlungen über WooPayments oder Stripe mit einem Bluetooth-Kartenlesegerät, das mit dem Tablet verbunden ist. Mit WooPayments kosten Kartenzahlungen vor Ort weniger als Online-Zahlungen: in den USA 2.70% + $0.10 gegenüber 2.90% + $0.30 online. Ein Kartenlesegerät kostet $5.00 / £5.00 pro aktivem Lesegerät und Monat.",
+        "woocommerce": "Das POS von WooCommerce nimmt Bargeld an und akzeptiert Kartenzahlungen über WooPayments oder Stripe (in Kanada, Australien und Puerto Rico nur WooPayments). Sie benötigen ein Bluetooth-Kartenlesegerät oder Tap to Pay auf dem iPhone, das in den Vereinigten Staaten (nicht in Puerto Rico), im Vereinigten Königreich, in Finnland, Irland, Luxemburg, den Niederlanden, Neuseeland und Singapur funktioniert. In den Vereinigten Staaten, Kanada und im Vereinigten Königreich kann ein Android-Smartphone als Kartenlesegerät für ein Android-Tablet dienen. Mit WooPayments kosten Kartenzahlungen vor Ort weniger als Online-Zahlungen: in den USA 2.70% + $0.10 gegenüber 2.90% + $0.30 online. Ein Kartenlesegerät kostet $5.00 / £5.00 pro aktivem Lesegerät und Monat.",
         "wcpos": "WCPOS 2.0 hat einen eigenen Bezahlvorgang: Ein Zahlungsbereich neben dem Warenkorb nimmt Bargeld an, erfasst Kartenzahlungen über ein separates Terminal und kann eine Bestellung auf mehrere Zahlungen aufteilen. Mit Pro können Sie die anderen WooCommerce-Zahlungsgateways Ihres Shops an der Kasse aktivieren und Kartenterminal-Integrationen für Stripe Terminal, SumUp, PayPal Reader (Zettle), Square Terminal, Mollie Terminal, Mercado Pago, PayArc und Windcave sowie Vipps MobilePay per QR-Code oder Push hinzufügen, die aus dem Erweiterungskatalog installiert werden. Tap to Pay auf iPhone und Android ist in WCPOS noch nicht verfügbar; es folgt in einem App-Update. WCPOS unterstützt keine WooPayments-Zahlungen vor Ort."
       },
       "pricing": {
@@ -2317,7 +2317,7 @@
         "products": "Keine Abonnements oder herunterladbaren Produkte.",
         "offline": "Kein Offline-Modus: Eine aktive Internetverbindung ist erforderlich.",
         "multiLocation": "Noch keine Unterstützung für mehrere Standorte.",
-        "gateways": "Kartenzahlungen benötigen WooPayments oder Stripe.",
+        "gateways": "Kartenzahlungen benötigen WooPayments oder Stripe (in Kanada, Australien und Puerto Rico nur WooPayments).",
         "outro": "WooCommerce fügt WooCommerce Core weiterhin POS-Funktionen hinzu; diese Liste dürfte also kürzer werden — am Ende der Seite steht, wann sie zuletzt geprüft wurde."
       },
       "woocommerceBetter": {
@@ -2326,17 +2326,17 @@
         "price": "Die POS-Software ist kostenlos, ganz ohne Lizenz — WCPOS Pro kostet $129 oder mehr.",
         "official": "Es stammt von WooCommerce selbst und befindet sich in der mobilen WooCommerce-App, die Sie womöglich bereits für Ihren Shop nutzen.",
         "wooPayments": "Native WooPayments-Zahlungen vor Ort zu einem niedrigeren Tarif als bei WooPayments online (in den USA 2.70% + $0.10 gegenüber 2.90% + $0.30). WCPOS bietet keine WooPayments-Integration für Zahlungen vor Ort.",
-        "outro": "Wenn Ihr Shop in einem der zehn Länder liegt und die Währung dieses Landes verwendet, Sie mit einem Tablet oder iPhone verkaufen, Karten über WooPayments oder Stripe annehmen und weder einen Offline-Modus noch mehrere Standorte oder Abonnements und herunterladbare Produkte an der Kasse benötigen, ist das POS von WooCommerce kostenlose Software und könnte alles sein, was Sie brauchen."
+        "outro": "Wenn Ihr Shop in einem der zehn Länder liegt und die Währung dieses Landes verwendet, Sie mit einem Tablet oder iPhone verkaufen, Karten über WooPayments oder Stripe (in Kanada, Australien und Puerto Rico nur WooPayments) annehmen und weder einen Offline-Modus noch mehrere Standorte oder Abonnements und herunterladbare Produkte an der Kasse benötigen, ist das POS von WooCommerce kostenlose Software und könnte alles sein, was Sie brauchen."
       },
       "choose": {
         "title": "Welches System sollten Sie wählen?",
         "wcpos": {
           "title": "Wählen Sie WCPOS, wenn:",
-          "body": "Ihr Shop außerhalb der zehn Länder liegt, die das POS von WooCommerce unterstützt, oder nicht die Währung seines Landes verwendet, Sie eine Kasse in einem Webbrowser oder in Desktop-Apps für Windows, macOS und Linux möchten, offline weiter Barverkäufe abwickeln möchten, mehr als einen Shop betreiben, ein anderes Zahlungsgateway als WooPayments oder Stripe verwenden oder Kartenterminals von SumUp, PayPal, Square, Mollie oder Vipps MobilePay möchten."
+          "body": "Ihr Shop außerhalb der zehn Länder liegt, die das POS von WooCommerce unterstützt, oder nicht die Währung seines Landes verwendet, Sie eine Kasse in einem Webbrowser oder in Desktop-Apps für Windows, macOS und Linux möchten, offline weiter Barverkäufe abwickeln möchten, mehr als einen Shop betreiben, ein anderes Zahlungsgateway als WooPayments oder Stripe (in Kanada, Australien und Puerto Rico nur WooPayments) verwenden oder Kartenterminals von SumUp, PayPal, Square, Mollie oder Vipps MobilePay möchten."
         },
         "woocommerce": {
           "title": "Wählen Sie das POS von WooCommerce, wenn:",
-          "body": "Ihr Shop in einem der zehn Länder liegt und die Währung dieses Landes verwendet, Sie mit einem iPad, iPhone oder Android-Tablet verkaufen, Karten über WooPayments oder Stripe annehmen und weder einen Offline-Modus noch mehrere Standorte oder andere Zahlungsgateways benötigen."
+          "body": "Ihr Shop in einem der zehn Länder liegt und die Währung dieses Landes verwendet, Sie mit einem iPad, iPhone oder Android-Tablet verkaufen, Karten über WooPayments oder Stripe (in Kanada, Australien und Puerto Rico nur WooPayments) annehmen und weder einen Offline-Modus noch mehrere Standorte oder andere Zahlungsgateways benötigen."
         }
       },
       "faq": {
@@ -2368,7 +2368,7 @@
       },
       "footer": {
         "factsDated": "Fakten zum POS von WooCommerce am 2026-10-06 anhand WooCommerce-eigener Seiten überprüft (POS-Dokumentation, POS-Seite und WooPayments-Gebührenseite), Länder und Geräte erneut geprüft am 2027-01-01; WCPOS-Fakten stammen von wcpos.com und beziehen sich auf WCPOS 2.0, veröffentlicht am 2026-11-09, wofür sowohl die App als auch das Plugin auf Version 2.0 sein müssen.",
-        "corrections": "Einen Fehler entdeckt? Schreiben Sie an support@wcpos.com — wir korrigieren schnell und protokollieren jede Änderung."
+        "corrections": "Einen Fehler entdeckt? Schreiben Sie an support@wcpos.com — wir korrigieren schnell."
       }
     },
     "square": {
@@ -2539,7 +2539,7 @@
       },
       "footer": {
         "factsDated": "Fakten zu Square am 2026-10-06 anhand Square-eigener Seiten überprüft (Gebührenseite, Preisankündigung und Hilfeartikel zu Offline-Zahlungen, Tap to Pay, Geräten und internationaler Verfügbarkeit) sowie anhand der WooCommerce-Dokumentation zur Erweiterung Square for WooCommerce, erneut geprüft am 2026-11-18; WCPOS-Fakten stammen von wcpos.com und docs.wcpos.com und beziehen sich auf WCPOS 2.0, veröffentlicht am 2026-11-09, wofür sowohl die App als auch das Plugin auf Version 2.0 sein müssen.",
-        "corrections": "Einen Fehler entdeckt? Schreiben Sie an support@wcpos.com — wir korrigieren schnell und protokollieren jede Änderung."
+        "corrections": "Einen Fehler entdeckt? Schreiben Sie an support@wcpos.com — wir korrigieren schnell."
       }
     },
     "jovvie": {
@@ -2652,7 +2652,7 @@
       },
       "footer": {
         "factsDated": "Die Fakten zu Jovvie stammen vom 2026-07-09 aus unserer eigenen Mitbewerberrecherche und wurden seither nicht erneut überprüft; prüfen Sie vor Ihrer Entscheidung die aktuellen Preise auf jovvie.com. Die Fakten zu WCPOS stammen von wcpos.com, docs.wcpos.com und WordPress.org und beziehen sich auf WCPOS 2.0, veröffentlicht am 2026-11-09, wofür sowohl die App als auch das Plugin auf Version 2.0 sein müssen.",
-        "corrections": "Einen Fehler entdeckt? Schreiben Sie an support@wcpos.com — wir korrigieren schnell und protokollieren jede Änderung."
+        "corrections": "Einen Fehler entdeckt? Schreiben Sie an support@wcpos.com — wir korrigieren schnell."
       }
     },
     "vitepos": {
@@ -2794,7 +2794,7 @@
       },
       "footer": {
         "factsDated": "Die Fakten zu Vitepos wurden am 2026-10-07 von vitepos.com und dessen WordPress.org-Eintrag abgerufen (siehe Quellen); prüfen Sie vor Ihrer Entscheidung die aktuellen Preise auf vitepos.com. Die Fakten zu WCPOS stammen von wcpos.com, docs.wcpos.com und WordPress.org und beziehen sich auf WCPOS 2.0, veröffentlicht am 2026-11-09, wofür sowohl die App als auch das Plugin auf Version 2.0 sein müssen.",
-        "corrections": "Einen Fehler entdeckt? Schreiben Sie an support@wcpos.com — wir korrigieren schnell und protokollieren jede Änderung."
+        "corrections": "Einen Fehler entdeckt? Schreiben Sie an support@wcpos.com — wir korrigieren schnell."
       }
     },
     "yith": {
@@ -2939,7 +2939,7 @@
       },
       "footer": {
         "factsDated": "Die Fakten zu YITH Point of Sale wurden am 2026-10-07 von yithemes.com und docs.yithemes.com abgerufen (siehe Quellen); prüfen Sie vor Ihrer Entscheidung den aktuellen Preis auf yithemes.com. Die Fakten zu WCPOS stammen von wcpos.com, docs.wcpos.com und WordPress.org und beziehen sich auf WCPOS 2.0, veröffentlicht am 2026-11-09, wofür sowohl die App als auch das Plugin auf Version 2.0 sein müssen.",
-        "corrections": "Einen Fehler entdeckt? Schreiben Sie an support@wcpos.com — wir korrigieren schnell und protokollieren jede Änderung."
+        "corrections": "Einen Fehler entdeckt? Schreiben Sie an support@wcpos.com — wir korrigieren schnell."
       }
     },
     "foosales": {
@@ -3085,7 +3085,7 @@
       },
       "footer": {
         "factsDated": "Die Fakten zu FooSales wurden am 2026-10-07 von foosales.com, help.foosales.com und seinem App Store-Eintrag abgerufen (siehe Quellen); prüfen Sie vor Ihrer Entscheidung die aktuellen Preise auf foosales.com. Die Fakten zu WCPOS stammen von wcpos.com, docs.wcpos.com und WordPress.org und beziehen sich auf WCPOS 2.0, veröffentlicht am 2026-11-09, wofür sowohl die App als auch das Plugin auf Version 2.0 sein müssen.",
-        "corrections": "Einen Fehler entdeckt? Schreiben Sie an support@wcpos.com — wir korrigieren schnell und protokollieren jede Änderung."
+        "corrections": "Einen Fehler entdeckt? Schreiben Sie an support@wcpos.com — wir korrigieren schnell."
       }
     }
   }

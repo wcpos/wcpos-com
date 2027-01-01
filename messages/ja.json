@@ -2215,7 +2215,7 @@
       },
       "footer": {
         "factsVerified": "事実確認：2026年7月8日、oliverpos.com/pricing、wordpress.org/plugins/woocommerce-pos/、wordpress.org/plugins/oliver-pos/、wcpos.com にて検証。WCPOSに関する情報は、2026-11-09にリリースされたWCPOS 2.0についてのものです。アプリとプラグインの両方がバージョン2.0である必要があります。",
-        "corrections": "誤りを見つけましたか？ support@wcpos.com までご連絡ください。迅速に修正し、すべての変更を記録します。"
+        "corrections": "誤りを見つけましたか？ support@wcpos.com までご連絡ください。迅速に修正します。"
       }
     },
     "woocommerce": {
@@ -2230,7 +2230,7 @@
       "shortAnswer": {
         "title": "結論を先に",
         "wcpos": "WCPOSはあらゆるモダンブラウザ、Windows、macOS、Linuxのデスクトップアプリ、iOSとAndroidのアプリ（ベータ版）で動作します。オフラインファーストで、無料版には商品・注文・顧客数の上限がありません。Proは買い切り価格で複数店舗管理、カード端末連携、店舗のその他のWooCommerce決済ゲートウェイの利用を追加し、期限が切れても機能は停止しません。",
-        "woocommerce": "WooCommerce公式POSはWooCommerceのモバイルアプリ（“WooCommerce: Store & POS”）内にあります。POSソフトウェアは無料で、WooCommerce自身が開発し、現金のほか、Bluetoothカードリーダーを使ってWooPaymentsまたはStripe経由のカード決済を受け付けます。タブレットとiPhoneで動作し、10か国の店舗で利用できます。サブスクリプション商品やダウンロード商品は販売できず、オフラインモードはなく、複数拠点にはまだ対応していません。"
+        "woocommerce": "WooCommerce公式POSはWooCommerceのモバイルアプリ（“WooCommerce: Store & POS”）内にあります。POSソフトウェアは無料で、WooCommerce自身が開発し、現金のほか、WooPaymentsまたはStripe（カナダ、オーストラリア、プエルトリコではWooPaymentsのみ）経由のカード決済を受け付けます。カードの読み取りにはBluetoothカードリーダーを使い、一部の国ではiPhoneのTap to Payや、リーダー代わりのAndroidスマートフォンも使えます。タブレットとiPhoneで動作し、10か国の店舗で利用できます。サブスクリプション商品やダウンロード商品は販売できず、オフラインモードはなく、複数拠点にはまだ対応していません。"
       },
       "glance": {
         "title": "ひと目でわかる比較",
@@ -2261,12 +2261,12 @@
           "cardPayments": {
             "label": "カード決済",
             "wcpos": "無料：現金販売と、お手持ちの単体型決済端末で受け付けたカード払いを注文に記録します。Proの端末連携：Stripe Terminal、SumUp、PayPal Reader (Zettle)、Square Terminal、Mollie Terminal、Mercado Pago、PayArc、Windcave；QRコードまたはプッシュ通知のVipps MobilePay",
-            "woocommerce": "WooPaymentsまたはStripe、Bluetoothカードリーダーを使用"
+            "woocommerce": "WooPaymentsまたはStripe（カナダ、オーストラリア、プエルトリコではWooPaymentsのみ）、Bluetoothカードリーダーを使用。一部の国ではiPhoneのTap to Payや、リーダー代わりのAndroidスマートフォンも使用可"
           },
           "gateways": {
             "label": "決済ゲートウェイ",
             "wcpos": "無料版では現金と別の端末でのカード決済。Proでは店舗のその他のWooCommerce決済ゲートウェイ",
-            "woocommerce": "現金のほか、カード決済にはWooPaymentsまたはStripe"
+            "woocommerce": "現金のほか、カード決済にはWooPaymentsまたはStripe（カナダ、オーストラリア、プエルトリコではWooPaymentsのみ）"
           },
           "fees": {
             "label": "カード手数料",
@@ -2297,7 +2297,7 @@
       },
       "payments": {
         "title": "カード決済はどのように機能しますか？",
-        "woocommerce": "WooCommerceのPOSは現金のほか、タブレットに接続したBluetoothカードリーダーを使い、WooPaymentsまたはStripe経由でカードを受け付けます。WooPaymentsの対面カード決済手数料はオンラインより低く、米国では対面が2.70% + $0.10、オンラインが2.90% + $0.30です。カードリーダーの費用は稼働中のリーダー1台につき月額$5.00 / £5.00です。",
+        "woocommerce": "WooCommerceのPOSは現金のほか、WooPaymentsまたはStripe（カナダ、オーストラリア、プエルトリコではWooPaymentsのみ）経由でカードを受け付けます。BluetoothカードリーダーまたはiPhoneのTap to Payが必要です。iPhoneのTap to Payは、米国（プエルトリコを除く）、英国、フィンランド、アイルランド、ルクセンブルク、オランダ、ニュージーランド、シンガポールで使えます。米国、カナダ、英国では、AndroidスマートフォンをAndroidタブレット用のカードリーダーとして使えます。WooPaymentsの対面カード決済手数料はオンラインより低く、米国では対面が2.70% + $0.10、オンラインが2.90% + $0.30です。カードリーダーの費用は稼働中のリーダー1台につき月額$5.00 / £5.00です。",
         "wcpos": "WCPOS 2.0には独自のチェックアウトがあります。カートの横の支払いパネルで現金を受け付け、別の端末で受け付けたカード決済を記録でき、1件の注文を複数の支払いに分けられます。Proでは、店舗のその他のWooCommerce決済ゲートウェイをレジで有効にし、Stripe Terminal、SumUp、PayPal Reader (Zettle)、Square Terminal、Mollie Terminal、Mercado Pago、PayArc、Windcave向けのカード端末連携に加え、QRコードまたはプッシュ通知のVipps MobilePayを追加できます。これらは拡張機能カタログからインストールします。iPhoneとAndroidでのTap to PayはWCPOSにはまだありません。今後のアプリのアップデートで追加されます。WCPOSはWooPaymentsの対面決済をサポートしません。"
       },
       "pricing": {
@@ -2317,7 +2317,7 @@
         "products": "サブスクリプション商品やダウンロード商品には非対応。",
         "offline": "オフラインモードなし：有効なインターネット接続が必要です。",
         "multiLocation": "複数拠点にはまだ対応していません。",
-        "gateways": "カード決済にはWooPaymentsまたはStripeが必要です。",
+        "gateways": "カード決済にはWooPaymentsまたはStripe（カナダ、オーストラリア、プエルトリコではWooPaymentsのみ）が必要です。",
         "outro": "WooCommerceはWooCommerce本体にPOS機能を追加し続けているため、このリストは短くなると予想されます。最後に確認した日付はページ下部に記載しています。"
       },
       "woocommerceBetter": {
@@ -2326,17 +2326,17 @@
         "price": "POSソフトウェアはライセンス料なしで無料です — WCPOS Proは$129以上かかります。",
         "official": "WooCommerce自身が開発しており、すでに店舗運営に利用しているかもしれないWooCommerceモバイルアプリ内で使えます。",
         "wooPayments": "WooPaymentsのネイティブな対面決済に対応し、手数料はWooPaymentsのオンライン決済より低額です（米国では対面が2.70% + $0.10、オンラインが2.90% + $0.30）。WCPOSにはWooPaymentsの対面決済連携はありません。",
-        "outro": "店舗が対応する10か国のいずれかにあり、その国の通貨を使用し、タブレットまたはiPhoneから販売してWooPaymentsまたはStripeでカードを受け付け、オフラインモード、複数拠点、レジでのサブスクリプション商品やダウンロード商品の販売が不要なら、WooCommerceのPOSは無料のソフトウェアであり、それだけで十分かもしれません。"
+        "outro": "店舗が対応する10か国のいずれかにあり、その国の通貨を使用し、タブレットまたはiPhoneから販売してWooPaymentsまたはStripe（カナダ、オーストラリア、プエルトリコではWooPaymentsのみ）でカードを受け付け、オフラインモード、複数拠点、レジでのサブスクリプション商品やダウンロード商品の販売が不要なら、WooCommerceのPOSは無料のソフトウェアであり、それだけで十分かもしれません。"
       },
       "choose": {
         "title": "どちらを選ぶべきか？",
         "wcpos": {
           "title": "WCPOSを選ぶべき場合：",
-          "body": "店舗がWooCommerceのPOSに対応する10か国以外にあるか、自国の通貨を使用していない、WebブラウザやWindows、macOS、Linuxのデスクトップアプリでレジを使いたい、オフラインでも現金販売を続けたい、複数の店舗を運営する、WooPaymentsまたはStripe以外の決済ゲートウェイを使う、またはSumUp、PayPal、Square、Mollie、Vipps MobilePayのカード端末を使いたい場合。"
+          "body": "店舗がWooCommerceのPOSに対応する10か国以外にあるか、自国の通貨を使用していない、WebブラウザやWindows、macOS、Linuxのデスクトップアプリでレジを使いたい、オフラインでも現金販売を続けたい、複数の店舗を運営する、WooPaymentsまたはStripe（カナダ、オーストラリア、プエルトリコではWooPaymentsのみ）以外の決済ゲートウェイを使う、またはSumUp、PayPal、Square、Mollie、Vipps MobilePayのカード端末を使いたい場合。"
         },
         "woocommerce": {
           "title": "WooCommerceのPOSを選ぶべき場合：",
-          "body": "店舗が対応する10か国のいずれかにあり、その国の通貨を使用し、iPad、iPhone、またはAndroidタブレットから販売し、WooPaymentsまたはStripeでカードを受け付け、オフラインモード、複数拠点、他の決済ゲートウェイが不要な場合。"
+          "body": "店舗が対応する10か国のいずれかにあり、その国の通貨を使用し、iPad、iPhone、またはAndroidタブレットから販売し、WooPaymentsまたはStripe（カナダ、オーストラリア、プエルトリコではWooPaymentsのみ）でカードを受け付け、オフラインモード、複数拠点、他の決済ゲートウェイが不要な場合。"
         }
       },
       "faq": {
@@ -2368,7 +2368,7 @@
       },
       "footer": {
         "factsDated": "WooCommerceのPOSに関する情報は2026-10-06にWooCommerce自身のページ（POSのドキュメント、POSのページ、WooPaymentsの手数料ページ）で確認済みです（国とデバイスは2027-01-01に再確認）。WCPOSの情報はwcpos.comに基づき、2026-11-09にリリースされたWCPOS 2.0についてのものです。アプリとプラグインの両方がバージョン2.0である必要があります。",
-        "corrections": "誤りを見つけましたか？ support@wcpos.com までご連絡ください。迅速に修正し、すべての変更を記録します。"
+        "corrections": "誤りを見つけましたか？ support@wcpos.com までご連絡ください。迅速に修正します。"
       }
     },
     "square": {
@@ -2539,7 +2539,7 @@
       },
       "footer": {
         "factsDated": "Squareに関する事実は2026-10-06にSquare自身のページ（手数料ページ、料金変更の発表、オフライン決済、Tap to Pay、デバイス、国際的な提供状況に関するヘルプ記事）およびSquare for WooCommerce拡張機能のWooCommerceドキュメントで確認し、2026-11-18に再確認しました。WCPOSに関する事実はwcpos.comとdocs.wcpos.comに基づき、2026-11-09にリリースされたWCPOS 2.0についてのものです。アプリとプラグインの両方がバージョン2.0である必要があります。",
-        "corrections": "誤りを見つけましたか？ support@wcpos.com までご連絡ください。迅速に修正し、すべての変更を記録します。"
+        "corrections": "誤りを見つけましたか？ support@wcpos.com までご連絡ください。迅速に修正します。"
       }
     },
     "jovvie": {
@@ -2652,7 +2652,7 @@
       },
       "footer": {
         "factsDated": "Jovvieに関する情報は2026-07-09時点の独自の競合調査に基づき、それ以降は再確認していません。判断する前にjovvie.comで現在の価格をご確認ください。WCPOSに関する情報はwcpos.com、docs.wcpos.com、WordPress.orgに基づき、2026-11-09にリリースされたWCPOS 2.0についてのものです。アプリとプラグインの両方がバージョン2.0である必要があります。",
-        "corrections": "誤りを見つけましたか？ support@wcpos.com までご連絡ください。迅速に修正し、すべての変更を記録します。"
+        "corrections": "誤りを見つけましたか？ support@wcpos.com までご連絡ください。迅速に修正します。"
       }
     },
     "vitepos": {
@@ -2794,7 +2794,7 @@
       },
       "footer": {
         "factsDated": "Viteposの情報は2026-10-07にvitepos.comとWordPress.orgの掲載ページで確認しました（「出典」を参照）。決める前に現在の価格をvitepos.comでご確認ください。WCPOSの情報はwcpos.com、docs.wcpos.com、WordPress.orgに基づき、2026-11-09にリリースされたWCPOS 2.0についてのものです。アプリとプラグインの両方がバージョン2.0である必要があります。",
-        "corrections": "誤りを見つけましたか？ support@wcpos.com までご連絡ください。迅速に修正し、すべての変更を記録します。"
+        "corrections": "誤りを見つけましたか？ support@wcpos.com までご連絡ください。迅速に修正します。"
       }
     },
     "yith": {
@@ -2939,7 +2939,7 @@
       },
       "footer": {
         "factsDated": "YITH Point of Saleの情報は2026-10-07にyithemes.comとdocs.yithemes.comで確認しました（「出典」を参照）。決める前に現在の価格をyithemes.comでご確認ください。WCPOSの情報はwcpos.com、docs.wcpos.com、WordPress.orgに基づき、2026-11-09にリリースされたWCPOS 2.0についてのものです。アプリとプラグインの両方がバージョン2.0である必要があります。",
-        "corrections": "誤りを見つけましたか？ support@wcpos.com までご連絡ください。迅速に修正し、すべての変更を記録します。"
+        "corrections": "誤りを見つけましたか？ support@wcpos.com までご連絡ください。迅速に修正します。"
       }
     },
     "foosales": {
@@ -3085,7 +3085,7 @@
       },
       "footer": {
         "factsDated": "FooSalesの情報は2026-10-07にfoosales.com、help.foosales.com、App Storeの掲載ページで確認しました（「出典」を参照）。決める前にfoosales.comで現在の価格をご確認ください。WCPOSに関する情報はwcpos.com、docs.wcpos.com、WordPress.orgに基づき、2026-11-09にリリースされたWCPOS 2.0についてのものです。アプリとプラグインの両方がバージョン2.0である必要があります。",
-        "corrections": "誤りを見つけましたか？ support@wcpos.com までご連絡ください。迅速に修正し、すべての変更を記録します。"
+        "corrections": "誤りを見つけましたか？ support@wcpos.com までご連絡ください。迅速に修正します。"
       }
     }
   }
