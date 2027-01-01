@@ -2147,7 +2147,7 @@
       "ratings": {
         "title": "Wie steht es um Bewertungen und Support?",
         "intro": "Durchschnittswerte hinken der Realität in beide Richtungen hinterher — lesen Sie die jüngsten Bewertungen beider Plugins.",
-        "wcpos": "WCPOS: 3,7 Sterne bei 81 Bewertungen — 50 mit fünf Sternen und 21 mit einem Stern. Die meisten Ein-Stern-Bewertungen stammen aus der Zeit vor dem Rewrite (2016 bis 2022) und aus der Startphase der v1.0 im Jahr 2023; wir führen ein öffentliches Protokoll darüber, was sie bemängelten und was sich geändert hat.",
+        "wcpos": "WCPOS: 3,7 Sterne bei 81 Bewertungen — 50 mit fünf Sternen und 21 mit einem Stern. Die meisten Ein-Stern-Bewertungen stammen aus der Zeit vor dem Rewrite (2016 bis 2022) und aus der Startphase der v1.0 im Jahr 2023.",
         "oliver": "Oliver: 4,3 Sterne bei 90 Bewertungen — doch die jüngsten Bewertungen (Februar bis Mai 2026) berichten von Bestellungen, die mit Nullwert in WooCommerce ankommen, von HTTP-500-Fehlern der Oliver-API bei der Einrichtung und von Support-Verzögerungen — ein Rezensent beschreibt eine Lösung nach sechs Wochen. Olivers Plugin blieb zudem ab etwa April 2025 ohne Updates, bevor die Entwicklung 2026 wieder aufgenommen wurde.",
         "activity": "Die Entwicklungsaktivität von WCPOS ist öffentlich: github.com/wcpos, mit laufend erscheinenden Updates — die Release-Historie ist der Beleg."
       },
