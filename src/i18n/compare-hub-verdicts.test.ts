@@ -21,7 +21,7 @@ const CARDS = ['oliverCard', 'woocommerceCard', 'squareCard', 'jovvieCard', 'vit
 
 const EN: Record<(typeof CARDS)[number], string> = {
   oliverCard: 'Oliver syncs your store to its cloud, and its free plan caps out at 20 products; WCPOS runs inside your WordPress site with no caps, and Pro is a one-time payment.',
-  woocommerceCard: "WooCommerce's own POS is free inside its mobile app, built for tablets in ten countries, with no offline mode; WCPOS runs in any browser and as desktop and mobile apps, and keeps taking cash sales offline.",
+  woocommerceCard: "WooCommerce's own POS is free inside its mobile app, for tablets and iPhones in ten countries, with no offline mode; WCPOS runs in any browser and as desktop and mobile apps, and keeps taking cash sales offline.",
   squareCard: "Sales made in Square's POS don't become WooCommerce orders, and their stock changes sync on a schedule (hourly by default); every WCPOS sale is a WooCommerce order.",
   jovvieCard: 'Jovvie charges a platform fee on each sale on top of its monthly plans; WCPOS charges no transaction fees, and Pro is a one-time payment.',
   viteposCard: 'Both have a free version; Vitepos adds restaurant and grocery modes, and WCPOS adds desktop apps for Windows, macOS and Linux and iOS and Android apps (beta).',

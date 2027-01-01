@@ -1958,7 +1958,7 @@
       },
       "woocommerceCard": {
         "title": "WCPOS vs WooCommerce's official POS",
-        "description": "WooCommerce's own POS is free inside its mobile app, built for tablets in ten countries, with no offline mode; WCPOS runs in any browser and as desktop and mobile apps, and keeps taking cash sales offline.",
+        "description": "WooCommerce's own POS is free inside its mobile app, for tablets and iPhones in ten countries, with no offline mode; WCPOS runs in any browser and as desktop and mobile apps, and keeps taking cash sales offline.",
         "cta": "Read the comparison"
       },
       "squareCard": {
@@ -2147,7 +2147,7 @@
       "ratings": {
         "title": "What about ratings and support?",
         "intro": "Averages lag reality in both directions — read the recent reviews on both plugins.",
-        "wcpos": "WCPOS: 3.7 stars across 81 reviews — 50 five-star and 21 one-star. Most of the one-star reviews date from the pre-rewrite era (2016 to 2022) and the v1.0 launch period in 2023; we keep a public log of what they said and what changed.",
+        "wcpos": "WCPOS: 3.7 stars across 81 reviews — 50 five-star and 21 one-star. Most of the one-star reviews date from the pre-rewrite era (2016 to 2022) and the v1.0 launch period in 2023.",
         "oliver": "Oliver: 4.3 stars across 90 reviews, but the most recent reviews (February to May 2026) report orders syncing into WooCommerce at zero value, HTTP 500 errors from Oliver's API during onboarding, and support delays — one reviewer describes a six-week resolution. Oliver's plugin also went without updates from roughly April 2025 before development resumed in 2026.",
         "activity": "Development activity is public for WCPOS: github.com/wcpos, with updates shipping continuously — the release history is the receipt."
       },
@@ -2230,11 +2230,11 @@
       "shortAnswer": {
         "title": "The short answer",
         "wcpos": "WCPOS runs in any modern browser, as desktop apps for Windows, macOS and Linux, and as iOS and Android apps (beta). It is offline-first, its free version has no caps on products, orders, or customers, and Pro adds multi-store management, card-terminal integrations and your store's other WooCommerce payment gateways for a one-time payment that never switches off.",
-        "woocommerce": "WooCommerce's official POS lives inside the WooCommerce mobile app (“WooCommerce: Store & POS”). The POS software is free, built by WooCommerce itself, and takes cash, plus cards through WooPayments or Stripe with a Bluetooth card reader. It is designed for tablets, is available to stores in ten countries, does not sell subscriptions or downloadable products, has no offline mode, and does not support multiple locations yet."
+        "woocommerce": "WooCommerce's official POS lives inside the WooCommerce mobile app (“WooCommerce: Store & POS”). The POS software is free, built by WooCommerce itself, and takes cash, plus cards through WooPayments or Stripe with a Bluetooth card reader. It runs on tablets and iPhones, is available to stores in ten countries, does not sell subscriptions or downloadable products, has no offline mode, and does not support multiple locations yet."
       },
       "glance": {
         "title": "At a glance",
-        "caption": "Facts about WooCommerce's official POS verified 2026-10-06 on woocommerce.com; WCPOS facts from wcpos.com/pro.",
+        "caption": "Facts about WooCommerce's official POS verified 2026-10-06 on woocommerce.com, countries and devices checked again 2027-01-01; WCPOS facts from wcpos.com/pro.",
         "colWcpos": "WCPOS",
         "colWoocommerce": "WooCommerce's official POS",
         "rows": {
@@ -2246,12 +2246,12 @@
           "devices": {
             "label": "Devices",
             "wcpos": "Web, desktop apps (Windows, macOS and Linux), iOS and Android apps (beta); unlimited devices and cashiers, one register in the free version, more with Pro",
-            "woocommerce": "Designed for tablets — iPad and Android tablets"
+            "woocommerce": "iPad, iPhone and Android tablets; not Android phones yet"
           },
           "countries": {
             "label": "Countries",
             "wcpos": "No country restriction",
-            "woocommerce": "10 countries: Australia, Canada, Finland, Ireland, Luxembourg, Netherlands, New Zealand, Singapore, UK, US — and the store must use that country's currency"
+            "woocommerce": "10 countries: Australia, Canada, Finland, Ireland, Luxembourg, Netherlands, New Zealand, Singapore, UK, US (including Puerto Rico) — and the store must use that country's currency"
           },
           "price": {
             "label": "Price",
@@ -2292,7 +2292,7 @@
       },
       "devices": {
         "title": "Where can you use it?",
-        "woocommerce": "WooCommerce's POS is a mode of the WooCommerce mobile app. WooCommerce describes it as designed for tablets — iPad and Android tablets — and it is available to stores in ten countries (Australia, Canada, Finland, Ireland, Luxembourg, the Netherlands, New Zealand, Singapore, the UK and the US) that use their country's own currency.",
+        "woocommerce": "WooCommerce's POS is a mode of the WooCommerce mobile app. It runs on iPad, iPhone and Android tablets, not on Android phones yet, and it is available to stores in ten countries (Australia, Canada, Finland, Ireland, Luxembourg, the Netherlands, New Zealand, Singapore, the UK and the US, including Puerto Rico) that use their country's own currency.",
         "wcpos": "WCPOS runs in any modern browser, as desktop apps for Windows, macOS and Linux, and as iOS and Android apps (beta), with unlimited devices and cashiers per license. Use the counter computer you already have, a tablet, or both."
       },
       "payments": {
@@ -2311,9 +2311,9 @@
       },
       "limits": {
         "title": "What WooCommerce's POS doesn't do (yet)",
-        "intro": "As verified on 2026-10-06, WooCommerce's POS has these limits:",
-        "tablets": "Designed for tablets: iPad and Android tablets.",
-        "countries": "Stores in ten countries only: Australia, Canada, Finland, Ireland, Luxembourg, the Netherlands, New Zealand, Singapore, the UK and the US, using that country's own currency.",
+        "intro": "As verified on 2026-10-06 (countries and devices checked again 2027-01-01), WooCommerce's POS has these limits:",
+        "tablets": "Not on Android phones yet: it runs on iPad, iPhone and Android tablets.",
+        "countries": "Stores in ten countries only: Australia, Canada, Finland, Ireland, Luxembourg, the Netherlands, New Zealand, Singapore, the UK and the US, including Puerto Rico, using that country's own currency.",
         "products": "No subscriptions or downloadable products.",
         "offline": "No offline mode: it needs an active internet connection.",
         "multiLocation": "No multi-location support yet.",
@@ -2326,7 +2326,7 @@
         "price": "Its POS software is free, with no license at all — WCPOS Pro costs $129 or more.",
         "official": "It is built by WooCommerce itself, inside the WooCommerce mobile app you may already use to run your store.",
         "wooPayments": "Native WooPayments in-person payments, at a lower rate than WooPayments online (in the US, 2.70% + $0.10 against 2.90% + $0.30). WCPOS has no WooPayments in-person integration.",
-        "outro": "If your store is in one of its ten countries and uses that country's currency, you sell from a tablet, take cards through WooPayments or Stripe, and don't need an offline mode, multiple locations, or subscriptions and downloadable products at the register, WooCommerce's POS is free software and may be all you need."
+        "outro": "If your store is in one of its ten countries and uses that country's currency, you sell from a tablet or iPhone, take cards through WooPayments or Stripe, and don't need an offline mode, multiple locations, or subscriptions and downloadable products at the register, WooCommerce's POS is free software and may be all you need."
       },
       "choose": {
         "title": "Which should you choose?",
@@ -2336,7 +2336,7 @@
         },
         "woocommerce": {
           "title": "Choose WooCommerce's POS if:",
-          "body": "Your store is in one of its ten countries and uses that country's currency, you sell from an iPad or Android tablet, take cards through WooPayments or Stripe, and don't need an offline mode, multiple locations, or other payment gateways."
+          "body": "Your store is in one of its ten countries and uses that country's currency, you sell from an iPad, iPhone or Android tablet, take cards through WooPayments or Stripe, and don't need an offline mode, multiple locations, or other payment gateways."
         }
       },
       "faq": {
@@ -2347,7 +2347,7 @@
         },
         "countries": {
           "question": "Which countries does WooCommerce's POS support?",
-          "answer": "As of 2026-10-06, stores in ten countries: Australia, Canada, Finland, Ireland, Luxembourg, the Netherlands, New Zealand, Singapore, the UK and the US. The store must also use that country's own currency. WCPOS has no country restriction."
+          "answer": "As of 2027-01-01, stores in ten countries: Australia, Canada, Finland, Ireland, Luxembourg, the Netherlands, New Zealand, Singapore, the UK and the US, including Puerto Rico. The store must also use that country's own currency. WCPOS has no country restriction."
         },
         "offline": {
           "question": "Does WooCommerce's POS work offline?",
@@ -2355,7 +2355,7 @@
         },
         "devices": {
           "question": "What devices does WooCommerce's POS run on?",
-          "answer": "WooCommerce describes its POS as designed for tablets — iPad and Android tablets — inside the WooCommerce mobile app. WCPOS runs in any modern browser, as desktop apps for Windows, macOS and Linux, and as iOS and Android apps (beta)."
+          "answer": "WooCommerce's POS runs on iPad, iPhone and Android tablets, inside the WooCommerce mobile app. It does not run on Android phones yet. WCPOS runs in any modern browser, as desktop apps for Windows, macOS and Linux, and as iOS and Android apps (beta)."
         },
         "tapToPay": {
           "question": "Does WCPOS support Tap to Pay?",
@@ -2367,7 +2367,7 @@
         }
       },
       "footer": {
-        "factsDated": "Facts about WooCommerce's POS verified 2026-10-06 against WooCommerce's own pages (its POS documentation, its POS page, and the WooPayments fees page); WCPOS facts are from wcpos.com and are for WCPOS 2.0, released 2026-11-09, which needs the app and the plugin both on version 2.0.",
+        "factsDated": "Facts about WooCommerce's POS verified 2026-10-06 against WooCommerce's own pages (its POS documentation, its POS page, and the WooPayments fees page), countries and devices checked again 2027-01-01; WCPOS facts are from wcpos.com and are for WCPOS 2.0, released 2026-11-09, which needs the app and the plugin both on version 2.0.",
         "corrections": "Spot an error? Email support@wcpos.com — we correct fast and log every change."
       }
     },
